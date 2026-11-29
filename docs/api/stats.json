@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-29T02:59:26Z",
- "fetched_at": "2026-11-29T02:59:26Z",
- "duration_seconds": 108.1,
+ "generated_at": "2026-11-29T11:49:46Z",
+ "fetched_at": "2026-11-29T11:49:46Z",
+ "duration_seconds": 186.8,
  "companies_total": 5577,
  "companies_by_source": {
   "greenhouse": 1235,
@@ -21,14 +21,12 @@
   "microsoft_program": 1,
   "eightfold": 1
  },
- "quarantined": 2138,
- "fetched_ok": 3298,
- "fetch_errors": 141,
+ "quarantined": 1896,
+ "fetched_ok": 3281,
+ "fetch_errors": 400,
  "errors_by_source": {
-  "workday": 124,
-  "ashby": 3,
-  "greenhouse": 1,
-  "workable": 13
+  "workday": 395,
+  "workable": 5
  },
  "fetched_ok_by_source": {
   "greenhouse": 1158,
@@ -36,7 +34,7 @@
   "ashby": 845,
   "smartrecruiters": 322,
   "rippling": 189,
-  "workday": 82,
+  "workday": 65,
   "workable": 103,
   "oracle": 164,
   "amazon": 1,
@@ -48,17 +46,17 @@
   "microsoft_program": 1,
   "eightfold": 1
  },
- "fetch_success_rate": 0.959,
- "fetch_success_rate_registry": 0.591,
- "snapshots_complete": 3209,
- "snapshots_partial": 89,
+ "fetch_success_rate": 0.891,
+ "fetch_success_rate_registry": 0.588,
+ "snapshots_complete": 3191,
+ "snapshots_partial": 90,
  "partial_by_reason": {
-  "result-cap": 89
+  "result-cap": 90
  },
  "degraded_fetches": 0,
- "roles_matched": 459,
- "dropped_no_year_in_title": 466,
- "dropped_offcycle_by_text": 84,
+ "roles_matched": 455,
+ "dropped_no_year_in_title": 456,
+ "dropped_offcycle_by_text": 83,
  "roles_cycle_inferred": 235,
  "roles_by_source": {
   "amazon": 16,
@@ -91,7 +89,7 @@
  "posted_date_coverage": 0.993,
  "enriched_this_run": 132,
  "enrichment_detail_fetches": 0,
- "purged_this_run": 2,
+ "purged_this_run": 1,
  "new_this_run": 0,
  "open_total": 1088,
  "detection_latency": {
@@ -102,8 +100,8 @@
   "basis": "roles published in the window with an exact source timestamp"
  },
  "posting_lifetime": {
-  "median_days": 23.0,
-  "sample_size": 564
+  "median_days": 23,
+  "sample_size": 563
  },
- "rendered_at": "2026-11-29T02:59:26Z"
+ "rendered_at": "2026-11-29T11:49:47Z"
 }
