@@ -14,6 +14,7 @@ roles came via SimplifyJobs.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -58,6 +59,31 @@ def _norm(text: str) -> str:
     return re.sub(r"[^a-z0-9]", "", (text or "").lower())
 
 
+def _title_key(title: str) -> str:
+    """A role title with seasons/years and punctuation removed, so the same role matches across job sites
+    ("Software Engineer Intern - Summer 2027" == "Software Engineer Intern")."""
+    t = (title or "").lower()
+    t = re.sub(r"\b(summer|fall|spring|winter)\s*'?\d{2,4}\b", " ", t)
+    t = re.sub(r"\b20\d\d\b", " ", t)
+    return re.sub(r"[^a-z0-9]", "", t)
+
+
+def _company_key(company: str) -> str:
+    m = re.match(r"[a-z0-9]+", re.sub(r"[^a-z0-9 ]", "", (company or "").lower()).strip())
+    return m.group(0) if m else ""
+
+
+def applied_key(company: str, title: str) -> str:
+    """Fingerprint of a role the owner already applied to (the list arrives hashed in APPLIED_KEYS, a repo
+    secret his machine maintains, so which companies he applied to never appears in this public repo)."""
+    return hashlib.sha256(f"{_company_key(company)}|{_title_key(title)}".encode()).hexdigest()[:16]
+
+
+def applied_keys() -> set[str]:
+    raw = os.environ.get("APPLIED_KEYS") or ""
+    return {k for k in re.split(r"[\s,]+", raw) if re.fullmatch(r"[0-9a-f]{16}", k)}
+
+
 def load_state() -> dict:
     try:
         with open(STATE_PATH, encoding="utf-8") as f:
@@ -75,8 +101,11 @@ def save_state(state: dict) -> None:
         f.write("\n")
 
 
-def select(listings: list[dict], cfg: dict, outage: set[str], store_data: dict) -> list[dict]:
-    """Roles on a blocked ATS that pass this fork's filters and aren't in the store."""
+def select(listings: list[dict], cfg: dict, outage: set[str], store_data: dict,
+           applied: set[str] | None = None) -> list[dict]:
+    """Roles on a blocked ATS that pass this fork's filters, aren't in the store, and that the owner
+    hasn't already applied to (same company + title, possibly on another job site)."""
+    applied = applied or set()
     hosts = tuple(h for src in outage for h in _HOSTS.get(src, ()))
     if not hosts:
         return []
@@ -106,6 +135,8 @@ def select(listings: list[dict], cfg: dict, outage: set[str], store_data: dict) 
         ):
             continue
         if _norm_url(url) in known_urls or (_norm(company), _norm(title)) in known_pairs:
+            continue
+        if applied_key(company, title) in applied:
             continue
         posted = item.get("date_posted")
         out.append({
@@ -145,7 +176,7 @@ def run(store_data: dict) -> str:
             listings += _fetch(url)
         except Exception as exc:  # noqa: BLE001 - side channel, never fatal
             return f"Simplify fetch failed ({type(exc).__name__})"
-    candidates = select(listings, cfg, outage, store_data)
+    candidates = select(listings, cfg, outage, store_data, applied_keys())
 
     state = load_state()
     first_run = not state.get("seeded")

@@ -183,6 +183,9 @@ jobs:
           APPLICANT_PROFILE_JSON: ${{ secrets.APPLICANT_PROFILE_JSON }}
           # Owner-only email of blocked-ATS roles via SimplifyJobs (fallback.py).
           KNOWN_OUTAGE_SOURCES: "workday"
+          # Hashed company+title of roles the owner already applied to (kept in sync by his machine); the
+          # fallback skips them so the same role on another job site isn't announced as new.
+          APPLIED_KEYS: ${{ secrets.APPLIED_KEYS }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: |

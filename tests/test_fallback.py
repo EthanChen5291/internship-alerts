@@ -77,3 +77,16 @@ def test_failed_send_is_retried_next_run(monkeypatch, tmp_path):
     monkeypatch.setattr(fallback.personal_alerts, "_post_email",
                         lambda subject, html: mail.append(subject))
     assert "emailed 1" in fallback.run({})
+
+
+def test_roles_already_applied_to_elsewhere_are_skipped():
+    key = fallback.applied_key("PayPal", "Software Engineer Intern - Summer 2027")
+    assert key == fallback.applied_key("PayPal Holdings", "Software Engineer Intern")
+    got = fallback.select([_item(1, company_name="PayPal", title="Software Engineer Intern"), _item(2)],
+                          CFG, {"workday"}, {}, applied={key})
+    assert [r["id"] for r in got] == ["simplify:2"]
+
+
+def test_applied_keys_parse_from_env(monkeypatch):
+    monkeypatch.setenv("APPLIED_KEYS", "0123456789abcdef, fedcba9876543210\nnot-a-key")
+    assert fallback.applied_keys() == {"0123456789abcdef", "fedcba9876543210"}
