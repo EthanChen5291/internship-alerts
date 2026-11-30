@@ -72,7 +72,18 @@
   "smartrecruiters:visa",
   "smartrecruiters:wayfair"
  ],
- "recent": [],
+ "recent": [
+  {
+   "category": "Data & ML/AI",
+   "company": "Texas Instruments",
+   "first_seen_at": "2026-11-30T19:03:30Z",
+   "id": "oracle:edbz.fa.us2.oraclecloud.com:25016332",
+   "location": "Dallas, TX, United States",
+   "season": "Not stated",
+   "title": "Systems Engineering Intern - Edge AI",
+   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016332"
+  }
+ ],
  "seeded": true,
  "sent_ids": [
   "amazon:amazon:10517567",
@@ -141,6 +152,7 @@
   "lever:zoox:8b32157b-ab44-4078-85ea-1d8d7b747a20",
   "oracle:ebgj.fa.us2.oraclecloud.com:253297",
   "oracle:ebgj.fa.us2.oraclecloud.com:253299",
+  "oracle:edbz.fa.us2.oraclecloud.com:25016332",
   "oracle:edbz.fa.us2.oraclecloud.com:25016336",
   "oracle:edbz.fa.us2.oraclecloud.com:25016339",
   "oracle:jpmc.fa.oraclecloud.com:210774061",
@@ -158,5 +170,5 @@
   "smartrecruiters:ServiceNow:744000161594249",
   "smartrecruiters:ServiceNow:744000162827365"
  ],
- "updated_at": "2026-11-30T18:36:39Z"
+ "updated_at": "2026-11-30T19:03:30Z"
 }
