@@ -1,46 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "oracle:ibqbjb.fa.ocs.oraclecloud.com:158336",
-      "oracle:ibwujb.fa.ocs.oraclecloud.com:11320",
-      "oracle:ibwujb.fa.ocs.oraclecloud.com:11321",
-      "oracle:edbz.fa.us2.oraclecloud.com:25016332",
-      "smartrecruiters:BoschGroup:744000164349935",
-      "smartrecruiters:BoschGroup:744000164350259",
-      "smartrecruiters:BoschGroup:744000164346496",
-      "greenhouse:gusto:8415853",
-      "smartrecruiters:Intuitive:744000164381059",
-      "greenhouse:snorkelai:6275141004",
-      "smartrecruiters:Solidigm:744000164417609",
-      "greenhouse:uberfreight:5476043008"
-    ],
-    "telegram": [
-      "oracle:ibqbjb.fa.ocs.oraclecloud.com:158336",
-      "oracle:ibwujb.fa.ocs.oraclecloud.com:11320",
-      "oracle:ibwujb.fa.ocs.oraclecloud.com:11321",
-      "oracle:edbz.fa.us2.oraclecloud.com:25016332",
-      "smartrecruiters:BoschGroup:744000164349935",
-      "smartrecruiters:BoschGroup:744000164350259",
-      "smartrecruiters:BoschGroup:744000164346496",
-      "greenhouse:gusto:8415853",
-      "smartrecruiters:Intuitive:744000164381059",
-      "greenhouse:snorkelai:6275141004",
-      "smartrecruiters:Solidigm:744000164417609",
-      "greenhouse:uberfreight:5476043008"
-    ],
-    "personal_email": [
-      "oracle:ibqbjb.fa.ocs.oraclecloud.com:158336",
-      "oracle:ibwujb.fa.ocs.oraclecloud.com:11320",
-      "oracle:ibwujb.fa.ocs.oraclecloud.com:11321",
-      "oracle:edbz.fa.us2.oraclecloud.com:25016332",
-      "smartrecruiters:BoschGroup:744000164349935",
-      "smartrecruiters:BoschGroup:744000164350259",
-      "smartrecruiters:BoschGroup:744000164346496",
-      "greenhouse:gusto:8415853",
-      "smartrecruiters:Intuitive:744000164381059",
-      "greenhouse:snorkelai:6275141004",
-      "smartrecruiters:Solidigm:744000164417609",
-      "greenhouse:uberfreight:5476043008"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
