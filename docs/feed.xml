@@ -5,8 +5,88 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-11-30T12:13:09Z</updated>
+  <updated>2026-12-01T03:04:45Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:158336</id>
+    <title>Honeywell: Intern Bachelors Software Engineer 🇺🇸</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158336"/>
+    <updated>2026-12-01T03:04:45Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Des Moines, IA, United States · $20/hr · C# · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11321</id>
+    <title>Ralliant: Software Platform Engineering Intern (Summer 2027) 🇺🇸</title>
+    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321"/>
+    <updated>2026-12-01T03:04:45Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Beaverton, OR, United States · Python, Java, C++, C#, Git · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25016332</id>
+    <title>Texas Instruments: Systems Engineering Intern - Edge AI</title>
+    <link href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016332"/>
+    <updated>2026-12-01T03:04:45Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Dallas, TX, United States · Python, MATLAB · H-1B track record: ~234 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000164349935</id>
+    <title>Bosch: Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000164349935"/>
+    <updated>2026-12-01T03:04:45Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Atlanta, GA, United States · Python, JavaScript, LLMs · H-1B track record: ~188 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000164350259</id>
+    <title>Bosch: Video Production Intern - AI &amp; Automation - Summer 2027 - Diablo Tools</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000164350259"/>
+    <updated>2026-12-01T03:04:45Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Atlanta, GA, United States · LLMs · H-1B track record: ~188 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000164346496</id>
+    <title>Bosch: Creative Intern - AI + Automation - Summer 2027 - Diablo Tools</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000164346496"/>
+    <updated>2026-12-01T03:04:45Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Atlanta, GA, United States · Python, JavaScript, LLMs · H-1B track record: ~188 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:gusto:8415853</id>
+    <title>Gusto: Software Engineer Internship (Summer 2027)</title>
+    <link href="https://job-boards.greenhouse.io/gusto/jobs/8415853"/>
+    <updated>2026-12-01T03:04:45Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · New York, NY - Hybrid; San Francisco, CA - Hybrid · $58.65/hr · Python, Java, Go, TypeScript, JavaScript · H-1B track record: ~42 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:snorkelai:6275141004</id>
+    <title>Snorkel AI: Research Internship — Human AI Systems</title>
+    <link href="https://job-boards.greenhouse.io/snorkelai/jobs/6275141004"/>
+    <updated>2026-12-01T03:04:45Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · San Francisco, CA (Hybrid) · LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Solidigm:744000164417609</id>
+    <title>Solidigm: AI Software Engineer Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Solidigm/744000164417609"/>
+    <updated>2026-12-01T03:04:45Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · San Jose, CA, United States · Python, C++, Rust, PyTorch, TensorFlow · H-1B track record: ~60 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:uberfreight:5476043008</id>
+    <title>Uber Freight: Software Engineer Intern - Summer 2027 🛂</title>
+    <link href="https://job-boards.greenhouse.io/uberfreight/jobs/5476043008"/>
+    <updated>2026-12-01T03:04:45Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Chicago, IL 60607, United States · Python, Java, C++, Ruby, React · sponsorship: no-sponsorship</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:vrtx:/job/Boston-MA/Summer-Intern-2027--Digital-Pathology-and-AI-Validation_REQ-31421</id>
     <title>Vertex Pharmaceuticals: Summer Intern 2027, Digital Pathology and AI Validation 🛂</title>
@@ -313,11 +393,59 @@
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:bandwidth:8414426</id>
-    <title>Bandwidth: Software Engineer Intern - Summer 2027</title>
+    <title>Bandwidth: Software Engineer Intern (Programmable Voice) - Summer 2027</title>
     <link href="https://job-boards.greenhouse.io/bandwidth/jobs/8414426"/>
     <updated>2026-11-27T00:21:55Z</updated>
     <category term="Summer 2027"/>
-    <summary>7 openings · Summer 2027 · Software · Raleigh, NC · Java, AWS, Docker, Terraform · H-1B track record: ~18 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Raleigh, NC · Java, AWS, Docker, Terraform · H-1B track record: ~18 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:bandwidth:8414430</id>
+    <title>Bandwidth: Software Engineer Intern (Emergency Services) - Summer 2027</title>
+    <link href="https://job-boards.greenhouse.io/bandwidth/jobs/8414430"/>
+    <updated>2026-11-27T00:21:55Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Raleigh, NC · Java, AWS · H-1B track record: ~18 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:bandwidth:8414436</id>
+    <title>Bandwidth: Software Engineer Intern (Trust) - Summer 2027</title>
+    <link href="https://job-boards.greenhouse.io/bandwidth/jobs/8414436"/>
+    <updated>2026-11-27T00:21:55Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Raleigh, NC · H-1B track record: ~18 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:bandwidth:8414440</id>
+    <title>Bandwidth: Software Engineer Intern (Numbers) - Summer 2027</title>
+    <link href="https://job-boards.greenhouse.io/bandwidth/jobs/8414440"/>
+    <updated>2026-11-27T00:21:55Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Raleigh, NC · Java, AWS, Kubernetes · H-1B track record: ~18 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:bandwidth:8414444</id>
+    <title>Bandwidth: Software Engineer Intern (Voice) - Summer 2027</title>
+    <link href="https://job-boards.greenhouse.io/bandwidth/jobs/8414444"/>
+    <updated>2026-11-27T00:21:55Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Raleigh, NC · Java, AWS, Git · H-1B track record: ~18 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:bandwidth:8414448</id>
+    <title>Bandwidth: Software Engineer Intern (Accounts) - Summer 2027</title>
+    <link href="https://job-boards.greenhouse.io/bandwidth/jobs/8414448"/>
+    <updated>2026-11-27T00:21:55Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Raleigh, NC · Python, Java, TypeScript, JavaScript, React · H-1B track record: ~18 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:bandwidth:8414452</id>
+    <title>Bandwidth: Software Engineer Intern (Billing) - Summer 2027</title>
+    <link href="https://job-boards.greenhouse.io/bandwidth/jobs/8414452"/>
+    <updated>2026-11-27T00:21:55Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Raleigh, NC · Java, SQL, AWS, Terraform, Git · H-1B track record: ~18 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:biohub:8400682</id>
@@ -678,133 +806,5 @@
     <updated>2026-11-27T00:21:55Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · New York, NY, United States · Python, SQL, Linux, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:hdow.fa.us6.oraclecloud.com:250648</id>
-    <title>Cantor Fitzgerald: Cantor 2027 Technology Infrastructure &amp; Automation Internship</title>
-    <link href="https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250648"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York, NY, United States · Python, Bash, LLMs, AWS, GCP</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11153</id>
-    <title>Ralliant: Software Engineering Intern (Summer 2027)</title>
-    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11153"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>4 openings · Summer 2027 · Software · Beaverton, OR, United States · Python, C++, Linux, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11154</id>
-    <title>Ralliant: Software Design Engineer Intern (Summer 2027)</title>
-    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Beaverton, OR, United States · C++, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11324</id>
-    <title>Ralliant: Software Engineering (AI Building) Intern (Summer 2027)</title>
-    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Beaverton, OR, United States · Python</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:rippling:forterra:988bc637-2b57-4e15-b594-b2bb4b545395</id>
-    <title>Forterra: 2027 Intern - Software</title>
-    <link href="https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Clarksburg, MD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:BEUMERGroup1:744000163483739</id>
-    <title>BEUMER Group: AI Development Intern</title>
-    <link href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000163483739"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Somerset, New Jersey, United States · $25/hr · Python, SQL, LLMs, Azure, Kubernetes</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:LLNL:3743990016984696</id>
-    <title>Lawrence Livermore National Laboratory (LLNL): Cybersecurity Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027 🇺🇸</title>
-    <link href="https://jobs.smartrecruiters.com/LLNL/3743990016984696"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Livermore, CA, United States · Python, Java, C++, MATLAB, Docker · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:LLNL:3743990016985486</id>
-    <title>Lawrence Livermore National Laboratory (LLNL): Computing Undergraduate Student Intern: DevOps Internship Program - Summer 2027</title>
-    <link href="https://jobs.smartrecruiters.com/LLNL/3743990016985486"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Livermore, CA, United States · LLMs, Kubernetes, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:LinkedIn3:744000161930950</id>
-    <title>LinkedIn: Systems &amp; Infrastructure Engineer Intern, Masters - Summer 2027 (Mountain View, CA)</title>
-    <link href="https://jobs.smartrecruiters.com/LinkedIn3/744000161930950"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Mountain View, CA, United States (Hybrid) · Python, Java, C++, C#, Ruby · H-1B track record: ~1.6k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:LinkedIn3:744000162628808</id>
-    <title>LinkedIn: AI/ML Engineer Intern, Master's - Summer 2027 (Mountain View, CA)</title>
-    <link href="https://jobs.smartrecruiters.com/LinkedIn3/744000162628808"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Mountain View, CA, United States (Hybrid) · Hadoop · H-1B track record: ~1.6k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:ServiceNow:744000162827365</id>
-    <title>ServiceNow: Security Software Engineer Intern</title>
-    <link href="https://jobs.smartrecruiters.com/ServiceNow/744000162827365"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Kirkland, Washington, United States · $58.96/hr · Python, Java, JavaScript, SQL, LLMs · H-1B track record: ~849 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workable:connectprep:9F465A2E1A</id>
-    <title>ConnectPrep: Data Analyst Internship 🇺🇸</title>
-    <link href="https://apply.workable.com/connectprep/j/9F465A2E1A/"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Washington, District of Columbia, United States (Remote) · Python, SQL, Pandas, Tableau · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workable:digital-control:AB9A181560</id>
-    <title>Digital Control: Software Engineering Intern</title>
-    <link href="https://apply.workable.com/digital-control/j/AB9A181560/"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Kent, Washington, United States · $27/hr · Python, C++, Bash, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workable:falcomm:41F139E6F7</id>
-    <title>Falcomm: AI/ML Software Engineer Graduate Intern - AI/CAD Integration 🇺🇸</title>
-    <link href="https://apply.workable.com/falcomm/j/41F139E6F7/"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Atlanta, Georgia, United States · Python, Bash, PyTorch, TensorFlow, scikit-learn · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workable:falcomm:64D0E86EFE</id>
-    <title>Falcomm: AI/ML Software Engineer Undergraduate Intern - AI/CAD Integration 🇺🇸</title>
-    <link href="https://apply.workable.com/falcomm/j/64D0E86EFE/"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Atlanta, Georgia, United States · Python, Bash, PyTorch, TensorFlow, scikit-learn · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:cmu:/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1</id>
-    <title>Cmu: AI Engineer Intern - Mission Innovation Lab (Summer 2027) 🛂</title>
-    <link href="https://cmu.wd115.myworkdayjobs.com/sei/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Pittsburgh, PA · Python, Java, C++, PyTorch, TensorFlow · sponsorship: no-sponsorship</summary>
   </entry>
 </feed>
