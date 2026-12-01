@@ -833,9 +833,10 @@
       "greenhouse:bandwidth:8414440",
       "greenhouse:bandwidth:8414444",
       "greenhouse:bandwidth:8414448",
-      "greenhouse:bandwidth:8414452"
+      "greenhouse:bandwidth:8414452",
+      "greenhouse:bandwidth:8432223"
      ],
-     "count": 7
+     "count": 8
     }
    }
   },
@@ -2528,6 +2529,7 @@
       "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ229141",
       "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ229142",
       "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ229143",
+      "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023",
       "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-Network-Engineering-Internship_RQ228934-2",
       "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Cybersecurity-Associate-Internship_RQ228929-2",
       "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Generative-AI-Software-Development-Internship_RQ228933-1",
@@ -2548,7 +2550,7 @@
       "workday:gdit:/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Agencies--Cybersecurity-_RQ230273",
       "workday:gdit:/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275"
      ],
-     "count": 26
+     "count": 27
     }
    }
   },
@@ -2982,9 +2984,10 @@
       "oracle:ibqbjb.fa.ocs.oraclecloud.com:155558",
       "oracle:ibqbjb.fa.ocs.oraclecloud.com:155561",
       "oracle:ibqbjb.fa.ocs.oraclecloud.com:155562",
-      "oracle:ibqbjb.fa.ocs.oraclecloud.com:158088"
+      "oracle:ibqbjb.fa.ocs.oraclecloud.com:158088",
+      "oracle:ibqbjb.fa.ocs.oraclecloud.com:158336"
      ],
-     "count": 8
+     "count": 9
     }
    }
   },
@@ -3679,6 +3682,7 @@
     "Summer 2027": {
      "first_posted": "2026-11-19",
      "role_ids": [
+      "greenhouse:lucidmotors:5290758007",
       "greenhouse:lucidmotors:5290904007",
       "greenhouse:lucidmotors:5290911007",
       "greenhouse:lucidmotors:5290919007",
@@ -3687,7 +3691,7 @@
       "greenhouse:lucidmotors:5290925007",
       "greenhouse:lucidmotors:5290947007"
      ],
-     "count": 7
+     "count": 8
     }
    }
   },
@@ -4024,6 +4028,19 @@
       "oracle:hckd.fa.us2.oraclecloud.com:2040172"
      ],
      "count": 1
+    }
+   }
+  },
+  "moloco": {
+   "name": "Moloco",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-01",
+     "role_ids": [
+      "greenhouse:moloco:8220100003",
+      "greenhouse:moloco:8220103003"
+     ],
+     "count": 2
     }
    }
   },
@@ -5052,6 +5069,7 @@
     "Summer 2027": {
      "first_posted": "2026-11-19",
      "role_ids": [
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11150",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11153",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11154",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11167",
@@ -5061,7 +5079,7 @@
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11321",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11324"
      ],
-     "count": 8
+     "count": 9
     }
    }
   },
@@ -7026,5 +7044,5 @@
    }
   }
  },
- "updated_at": "2026-12-01T03:04:45Z"
+ "updated_at": "2026-12-01T20:59:58Z"
 }

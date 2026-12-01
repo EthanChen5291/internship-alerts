@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-01T03:04:45Z",
- "data_as_of": "2026-12-01T03:04:45Z",
- "rendered_at": "2026-12-01T03:04:45Z",
+ "generated_at": "2026-12-01T20:59:58Z",
+ "data_as_of": "2026-12-01T20:59:58Z",
+ "rendered_at": "2026-12-01T20:59:58Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -1270,7 +1270,7 @@
    "expected": "2026-08-31",
    "days_until": -92,
    "status": "open",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164349935",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164346496",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -1898,6 +1898,25 @@
    "days_until": -88,
    "status": "open",
    "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/AI-Automation-Intern---Summer-2027_R202682342",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-04"
+   }
+  },
+  {
+   "company": "ENFOS",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-04",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-04",
+   "days_until": -88,
+   "status": "open",
+   "url": "https://apply.workable.com/enfos-inc/j/CA15908E0A/",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -2621,6 +2640,25 @@
    "status": "open",
    "url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Durham-NC/Intern---Network-Infrastructure---Automation-Engineering_2632795",
    "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-14"
+   }
+  },
+  {
+   "company": "Robinhood",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-14",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-14",
+   "days_until": -78,
+   "status": "open",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+   "note": "opens fall",
    "provenance": {
     "type": "engine-observed",
     "cycle": "Summer 2027",
@@ -4775,25 +4813,6 @@
    }
   },
   {
-   "company": "Formulary Financial",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-08",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-08",
-   "days_until": -23,
-   "status": "open",
-   "url": "https://jobs.ashbyhq.com/formulary/bbc4fef5-3cff-4879-89bc-65aba1214b04",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-08"
-   }
-  },
-  {
    "company": "Illumio",
    "last_cycle_posted": "",
    "posted_on": "2026-11-09",
@@ -5288,25 +5307,6 @@
    }
   },
   {
-   "company": "Digital Control",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-25",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-25",
-   "days_until": -6,
-   "status": "open",
-   "url": "https://apply.workable.com/digital-control/j/AB9A181560/",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-25"
-   }
-  },
-  {
    "company": "Vertex Pharmaceuticals",
    "last_cycle_posted": "",
    "posted_on": "2026-11-25",
@@ -5361,6 +5361,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-30"
+   }
+  },
+  {
+   "company": "Moloco",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-01",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-01"
    }
   },
   {
@@ -8363,25 +8382,6 @@
    }
   },
   {
-   "company": "ENFOS",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-04",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-04",
-   "days_until": -88,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-04"
-   }
-  },
-  {
    "company": "Dropbox",
    "last_cycle_posted": "",
    "posted_on": "2026-09-07",
@@ -8850,25 +8850,6 @@
    "status": "dropped",
    "url": "",
    "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-14"
-   }
-  },
-  {
-   "company": "Robinhood",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-14",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-14",
-   "days_until": -78,
-   "status": "dropped",
-   "url": "",
-   "note": "opens fall",
    "provenance": {
     "type": "engine-observed",
     "cycle": "Summer 2027",
@@ -9997,6 +9978,25 @@
    }
   },
   {
+   "company": "Formulary Financial",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-08",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-08",
+   "days_until": -23,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-08"
+   }
+  },
+  {
    "company": "Hunt Oil Company",
    "last_cycle_posted": "",
    "posted_on": "2026-11-10",
@@ -10052,7 +10052,26 @@
     "cycle": "Summer 2027",
     "observed_on": "2026-11-11"
    }
+  },
+  {
+   "company": "Digital Control",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-25",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-25",
+   "days_until": -6,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-25"
+   }
   }
  ],
- "count": 529
+ "count": 530
 }

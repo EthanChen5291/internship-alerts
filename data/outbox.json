@@ -1,7 +1,43 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "workable:enfos-inc:CA15908E0A",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11150",
+      "oracle:edbz.fa.us2.oraclecloud.com:25020328",
+      "greenhouse:bandwidth:8432223",
+      "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023",
+      "greenhouse:lucidmotors:5290758007",
+      "greenhouse:moloco:8220103003",
+      "greenhouse:moloco:8220100003",
+      "greenhouse:robinhood:8142959",
+      "workday:rockwellautomation:/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1",
+      "greenhouse:sharkninjaoperatingllc:4730382006"
+    ],
+    "telegram": [
+      "workable:enfos-inc:CA15908E0A",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11150",
+      "oracle:edbz.fa.us2.oraclecloud.com:25020328",
+      "greenhouse:bandwidth:8432223",
+      "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023",
+      "greenhouse:lucidmotors:5290758007",
+      "greenhouse:moloco:8220103003",
+      "greenhouse:moloco:8220100003",
+      "greenhouse:robinhood:8142959",
+      "workday:rockwellautomation:/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1",
+      "greenhouse:sharkninjaoperatingllc:4730382006"
+    ],
+    "personal_email": [
+      "workable:enfos-inc:CA15908E0A",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11150",
+      "oracle:edbz.fa.us2.oraclecloud.com:25020328",
+      "greenhouse:bandwidth:8432223",
+      "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023",
+      "greenhouse:lucidmotors:5290758007",
+      "greenhouse:moloco:8220103003",
+      "greenhouse:moloco:8220100003",
+      "greenhouse:robinhood:8142959",
+      "workday:rockwellautomation:/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1",
+      "greenhouse:sharkninjaoperatingllc:4730382006"
+    ]
   }
 }
