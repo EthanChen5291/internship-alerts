@@ -74,6 +74,16 @@
  ],
  "recent": [
   {
+   "category": "Software",
+   "company": "Robinhood",
+   "first_seen_at": "2026-12-01T08:05:46Z",
+   "id": "greenhouse:robinhood:8417735",
+   "location": "Menlo Park, CA",
+   "season": "Summer 2027",
+   "title": "Software Engineering Intern, iOS (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
+  },
+  {
    "category": "Data & ML/AI",
    "company": "Texas Instruments",
    "first_seen_at": "2026-11-30T19:03:30Z",
@@ -132,6 +142,7 @@
   "greenhouse:mongodb:8346138",
   "greenhouse:pinterest:7838577",
   "greenhouse:pinterest:8138090",
+  "greenhouse:robinhood:8417735",
   "greenhouse:scaleai:4730845005",
   "greenhouse:scaleai:4735665005",
   "greenhouse:stripe:8333074",
@@ -170,5 +181,5 @@
   "smartrecruiters:ServiceNow:744000161594249",
   "smartrecruiters:ServiceNow:744000162827365"
  ],
- "updated_at": "2026-12-01T08:00:37Z"
+ "updated_at": "2026-12-01T08:05:46Z"
 }
