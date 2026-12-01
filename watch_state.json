@@ -74,6 +74,16 @@
  ],
  "recent": [
   {
+   "category": "Data & ML/AI",
+   "company": "Texas Instruments",
+   "first_seen_at": "2026-12-01T19:43:34Z",
+   "id": "oracle:edbz.fa.us2.oraclecloud.com:25020328",
+   "location": "Dallas, TX, United States",
+   "season": "Not stated",
+   "title": "Machine Learning Research Engineering Intern - Kilby Labs",
+   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020328"
+  },
+  {
    "category": "Software",
    "company": "Robinhood",
    "first_seen_at": "2026-12-01T08:05:46Z",
@@ -166,6 +176,7 @@
   "oracle:edbz.fa.us2.oraclecloud.com:25016332",
   "oracle:edbz.fa.us2.oraclecloud.com:25016336",
   "oracle:edbz.fa.us2.oraclecloud.com:25016339",
+  "oracle:edbz.fa.us2.oraclecloud.com:25020328",
   "oracle:jpmc.fa.oraclecloud.com:210774061",
   "oracle:jpmc.fa.oraclecloud.com:210800354",
   "rippling:rippling:f9de04c3-e2c5-41f9-8e46-a0684707f89d",
@@ -181,5 +192,5 @@
   "smartrecruiters:ServiceNow:744000161594249",
   "smartrecruiters:ServiceNow:744000162827365"
  ],
- "updated_at": "2026-12-01T19:38:58Z"
+ "updated_at": "2026-12-01T19:43:34Z"
 }
