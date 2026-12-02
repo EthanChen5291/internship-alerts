@@ -5512,9 +5512,10 @@
     "Summer 2027": {
      "first_posted": "2026-11-03",
      "role_ids": [
-      "greenhouse:samsungresearchamericainternship:8927216002"
+      "greenhouse:samsungresearchamericainternship:8927216002",
+      "greenhouse:samsungresearchamericainternship:8962812002"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -7044,5 +7045,5 @@
    }
   }
  },
- "updated_at": "2026-12-01T20:59:58Z"
+ "updated_at": "2026-12-02T16:45:20Z"
 }

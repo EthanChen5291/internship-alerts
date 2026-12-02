@@ -5,23 +5,79 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-01T20:59:58Z</updated>
+  <updated>2026-12-02T16:45:20Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
   <entry>
-    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11150</id>
-    <title>Ralliant: Software Architecture Intern (Summer 2027)</title>
-    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150"/>
-    <updated>2026-12-01T20:59:58Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Beaverton, OR, United States · C++, Linux, Git</summary>
+    <id>urn:intern-engine:ashby:blacksmith:0536033c-4e6a-4aa5-8418-d412a4ae6374</id>
+    <title>Blacksmith: Software Engineering Intern</title>
+    <link href="https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374"/>
+    <updated>2026-12-02T16:45:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · New York City · $80 per hour · Python, C++, Rust, TypeScript, Git</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25020328</id>
-    <title>Texas Instruments: Machine Learning Research Engineering Intern - Kilby Labs</title>
-    <link href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020328"/>
-    <updated>2026-12-01T20:59:58Z</updated>
+    <id>urn:intern-engine:ashby:cocodelivery:16c75d81-08af-4d95-8dfe-15fc0516b57a</id>
+    <title>Coco Robotics: ML Engineer Internship</title>
+    <link href="https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a"/>
+    <updated>2026-12-02T16:45:20Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Dallas, TX, United States · Python, C++, PyTorch, LLMs · H-1B track record: ~234 approvals (FY2022–2023)</summary>
+    <summary>Not stated · Data &amp; ML/AI · LA · $300 – $400 per day • Estimated 8 hours a day · C++, PyTorch, Computer Vision</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000164668000</id>
+    <title>Intuitive Surgical: AI Solutions Engineering Intern, Global Operations</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000164668000"/>
+    <updated>2026-12-02T16:45:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States · Python, SQL, LLMs, Flask, Git · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000164668929</id>
+    <title>Intuitive Surgical: Software Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000164668929"/>
+    <updated>2026-12-02T16:45:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Sunnyvale, CA, United States · Python, C++ · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000164668489</id>
+    <title>Intuitive Surgical: Embedded Software Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000164668489"/>
+    <updated>2026-12-02T16:45:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Sunnyvale, CA, United States · Python, C++, Linux · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:minitab:8222281003</id>
+    <title>Minitab: DevOps Software Engineering Intern</title>
+    <link href="https://job-boards.greenhouse.io/minitab/jobs/8222281003"/>
+    <updated>2026-12-02T16:45:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · State College, Pennsylvania, United States · Python, Bash, Azure, Kubernetes, Docker</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:samsungsemiconductor:8221383003</id>
+    <title>Samsung: Intern, AI Storage Systems Engineering</title>
+    <link href="https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003"/>
+    <updated>2026-12-02T16:45:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · San Jose, California, United States · Python, C++, Bash, LLMs, CUDA</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8962812002</id>
+    <title>Samsung Research America: 2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication</title>
+    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8962812002"/>
+    <updated>2026-12-02T16:45:20Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 · Python, C++, MATLAB · H-1B track record: ~98 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:zyngaearlycareers:6255473004</id>
+    <title>Zynga: AI Production Intern</title>
+    <link href="https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255473004"/>
+    <updated>2026-12-02T16:45:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Austin, TX; New York, NY · $37–$45/hr · H-1B track record: ~26 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:bandwidth:8432223</id>
@@ -40,14 +96,6 @@
     <summary>Summer 2027 · Software · Newark, CA · Python, AWS, Terraform</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:moloco:8220103003</id>
-    <title>Moloco: Machine Learning Engineer Intern (2027 Summer U.S.)</title>
-    <link href="https://job-boards.greenhouse.io/moloco/jobs/8220103003"/>
-    <updated>2026-12-01T20:59:58Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Menlo Park, California, United States; Seattle, Washington, United States · TensorFlow, GCP, Kubernetes · H-1B track record: ~18 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:moloco:8220100003</id>
     <title>Moloco: Software Engineer Intern (2027 Summer U.S.)</title>
     <link href="https://job-boards.greenhouse.io/moloco/jobs/8220100003"/>
@@ -56,12 +104,12 @@
     <summary>Summer 2027 · Software · Menlo Park, California, United States; Seattle, Washington, United States · Java, C++, Rust · H-1B track record: ~18 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:rockwellautomation:/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1</id>
-    <title>Rockwell Automation: Intern, Software Engineer</title>
-    <link href="https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1"/>
+    <id>urn:intern-engine:greenhouse:moloco:8220103003</id>
+    <title>Moloco: Machine Learning Engineer Intern (2027 Summer U.S.)</title>
+    <link href="https://job-boards.greenhouse.io/moloco/jobs/8220103003"/>
     <updated>2026-12-01T20:59:58Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Milwaukee, Wisconsin, United States · H-1B track record: ~90 approvals (FY2022–2023)</summary>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Menlo Park, California, United States; Seattle, Washington, United States · TensorFlow, GCP, Kubernetes · H-1B track record: ~18 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:sharkninjaoperatingllc:4730382006</id>
@@ -70,6 +118,30 @@
     <updated>2026-12-01T20:59:58Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Needham, MA, United States · Python, SQL, LLMs, AWS, Tableau</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25020328</id>
+    <title>Texas Instruments: Machine Learning Research Engineering Intern - Kilby Labs</title>
+    <link href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020328"/>
+    <updated>2026-12-01T20:59:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Dallas, TX, United States · Python, C++, PyTorch, LLMs · H-1B track record: ~234 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11150</id>
+    <title>Ralliant: Software Architecture Intern (Summer 2027)</title>
+    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150"/>
+    <updated>2026-12-01T20:59:58Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Beaverton, OR, United States · C++, Linux, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:rockwellautomation:/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1</id>
+    <title>Rockwell Automation: Intern, Software Engineer</title>
+    <link href="https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1"/>
+    <updated>2026-12-01T20:59:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Milwaukee, Wisconsin, United States · H-1B track record: ~90 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:gusto:8415853</id>
@@ -734,77 +806,5 @@
     <updated>2026-11-27T00:21:55Z</updated>
     <category term="Fall 2026"/>
     <summary>Fall 2026 · Software · St. Louis, MO · Python, Java, C++, C#, TypeScript</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:truveta:6249810004</id>
-    <title>Truveta: Winter Software Engineering Intern 🛂</title>
-    <link href="https://job-boards.greenhouse.io/truveta/jobs/6249810004"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Winter 2027"/>
-    <summary>Winter 2027 · Software · Seattle, WA · $20/hr · Python, Java, C# · sponsorship: no-sponsorship · status: closed · H-1B track record: ~18 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:epwealth:6f92e3ad-ab55-44bf-b2d6-395cdd4dc7a9</id>
-    <title>EP Wealth Advisors: Cybersecurity Intern</title>
-    <link href="https://jobs.lever.co/epwealth/6f92e3ad-ab55-44bf-b2d6-395cdd4dc7a9"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Torrance CA · $25/hr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:epwealth:b9b8ce36-70e5-495e-8ec2-f06456b5851b</id>
-    <title>EP Wealth Advisors: Data AI Engineering Intern</title>
-    <link href="https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Torrance CA · $25/hr · Python, SQL, LLMs, Git, Snowflake</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:exowatt:86589116-72a5-44f1-893a-1c688d15f2cf</id>
-    <title>Exowatt: Software &amp; AI Spring Intern (Austin, TX)</title>
-    <link href="https://jobs.lever.co/exowatt/86589116-72a5-44f1-893a-1c688d15f2cf"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Spring 2027"/>
-    <summary>Spring 2027 · Data &amp; ML/AI · Austin, TX · LLMs · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:exowatt:ec23e694-6716-450d-bfbb-276ca8da3d1c</id>
-    <title>Exowatt: Robotics &amp; Physical AI Spring Intern (Miami)</title>
-    <link href="https://jobs.lever.co/exowatt/ec23e694-6716-450d-bfbb-276ca8da3d1c"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Spring 2027"/>
-    <summary>Spring 2027 · Data &amp; ML/AI · Miami, FL · Python, C++, LLMs, Computer Vision, ROS · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:momsmeals:77331b7f-4efc-488d-a6af-584788e3d1b0</id>
-    <title>Mom's Meals: Software Quality Assurance (QA) Intern</title>
-    <link href="https://jobs.lever.co/momsmeals/77331b7f-4efc-488d-a6af-584788e3d1b0"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Ankeny, IA · SQL</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:questanalytics:8e5758b7-6945-4c22-9f89-3d029ca9716f</id>
-    <title>Quest Analytics: Software Engineer Intern - C#, ASP.NET - Summer 2027 in Kansas City 🛂</title>
-    <link href="https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Overland Park, KS · C#, Java, C++, JavaScript, SQL · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:tri:3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476</id>
-    <title>Toyota Research Institute: Automated Driving Advanced Development Intern, Machine Learning Research (Cambridge)</title>
-    <link href="https://jobs.lever.co/tri/3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Cambridge, MA · $58/hr · Python, PyTorch · H-1B track record: ~10 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:veeva:4738ae75-9f7b-4082-b129-69fb82f6d7b2</id>
-    <title>Veeva Systems: Intern Software Engineer (Summer 2027) 🛂</title>
-    <link href="https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Massachusetts - Boston · $35/hr · Python, Java, Rust, TypeScript, JavaScript · sponsorship: no-sponsorship · H-1B track record: ~86 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

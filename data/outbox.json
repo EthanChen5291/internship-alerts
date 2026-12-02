@@ -1,7 +1,40 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "ashby:blacksmith:0536033c-4e6a-4aa5-8418-d412a4ae6374",
+      "ashby:cocodelivery:16c75d81-08af-4d95-8dfe-15fc0516b57a",
+      "greenhouse:ensco:5467125008",
+      "smartrecruiters:Intuitive:744000164668000",
+      "smartrecruiters:Intuitive:744000164668929",
+      "smartrecruiters:Intuitive:744000164668489",
+      "greenhouse:minitab:8222281003",
+      "greenhouse:samsungsemiconductor:8221383003",
+      "greenhouse:samsungresearchamericainternship:8962812002",
+      "greenhouse:zyngaearlycareers:6255473004"
+    ],
+    "telegram": [
+      "ashby:blacksmith:0536033c-4e6a-4aa5-8418-d412a4ae6374",
+      "ashby:cocodelivery:16c75d81-08af-4d95-8dfe-15fc0516b57a",
+      "greenhouse:ensco:5467125008",
+      "smartrecruiters:Intuitive:744000164668000",
+      "smartrecruiters:Intuitive:744000164668929",
+      "smartrecruiters:Intuitive:744000164668489",
+      "greenhouse:minitab:8222281003",
+      "greenhouse:samsungsemiconductor:8221383003",
+      "greenhouse:samsungresearchamericainternship:8962812002",
+      "greenhouse:zyngaearlycareers:6255473004"
+    ],
+    "personal_email": [
+      "ashby:blacksmith:0536033c-4e6a-4aa5-8418-d412a4ae6374",
+      "ashby:cocodelivery:16c75d81-08af-4d95-8dfe-15fc0516b57a",
+      "greenhouse:ensco:5467125008",
+      "smartrecruiters:Intuitive:744000164668000",
+      "smartrecruiters:Intuitive:744000164668929",
+      "smartrecruiters:Intuitive:744000164668489",
+      "greenhouse:minitab:8222281003",
+      "greenhouse:samsungsemiconductor:8221383003",
+      "greenhouse:samsungresearchamericainternship:8962812002",
+      "greenhouse:zyngaearlycareers:6255473004"
+    ]
   }
 }
