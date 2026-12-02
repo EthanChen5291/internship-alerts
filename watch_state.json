@@ -75,6 +75,16 @@
  "recent": [
   {
    "category": "Data & ML/AI",
+   "company": "Atlassian",
+   "first_seen_at": "2026-12-02T19:23:20Z",
+   "id": "atlassian:atlassian:27403",
+   "location": "San Francisco, United States",
+   "season": "Summer 2027",
+   "title": "Financial Data Analyst Intern, 2027 Summer U.S.",
+   "url": "https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job?mode=apply"
+  },
+  {
+   "category": "Data & ML/AI",
    "company": "Texas Instruments",
    "first_seen_at": "2026-12-01T19:43:34Z",
    "id": "oracle:edbz.fa.us2.oraclecloud.com:25020328",
@@ -129,6 +139,7 @@
   "atlassian:atlassian:26268",
   "atlassian:atlassian:26272",
   "atlassian:atlassian:26843",
+  "atlassian:atlassian:27403",
   "eightfold:netflix:790318904468",
   "greenhouse:affirm:8011590003",
   "greenhouse:airbnb:8360478",
@@ -192,5 +203,5 @@
   "smartrecruiters:ServiceNow:744000161594249",
   "smartrecruiters:ServiceNow:744000162827365"
  ],
- "updated_at": "2026-12-02T19:18:30Z"
+ "updated_at": "2026-12-02T19:23:20Z"
 }
