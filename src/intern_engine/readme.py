@@ -221,12 +221,12 @@ def _company_count() -> tuple[int, int]:
 
 def _raw_feed_url() -> str:
     """The feed served straight from the repo (no Pages dependency)."""
-    return f"https://raw.githubusercontent.com/{config.repo_slug()}/main/docs/feed.xml"
+    return config.raw_feed_url()
 
 
 def _email_subscribe_url() -> str:
     """One-click feed-to-email signup, prefilled with our feed."""
-    return f"https://feedrabbit.com/subscriptions/new?url={quote(_raw_feed_url(), safe='')}"
+    return config.feed_email_url()
 
 
 def _header(cfg: dict, total_open: int, companies: int, new_week: int,
@@ -252,11 +252,9 @@ def _header(cfg: dict, total_open: int, companies: int, new_week: int,
     cycles = config.cycles(cfg)
     cycles_phrase = " and ".join(cycles)
     pages = config.pages_base()
-    alerts_link = (
-        f"**[✉️ Email alerts]({pages}/#subscribe)**"
-        if config.signup_endpoint(cfg)
-        else "**[🔔 Personal alerts](PERSONAL_SETUP.md)**"
-    )
+    signup = config.signup_endpoint(cfg)
+    email_url = f"{pages}/#subscribe" if signup else _email_subscribe_url()
+    alerts_link = f"**[✉️ Email alerts]({email_url})**"
 
     repo = config.repo_slug()
     stats_url = quote(f"{pages}/api/stats.json", safe="")
@@ -266,18 +264,18 @@ def _header(cfg: dict, total_open: int, companies: int, new_week: int,
     return [
         '<div align="center">',
         "",
-        "# 🎓 Summer 2027 Tech Internships",
+        f"# 🎓 {cycles_phrase} Tech Internships ({region})",
         "",
-        "**A self-updating engine that tracks tech internships so you don't have "
-        "to.**",
+        "**A self-updating engine that reads thousands of company job boards "
+        "and keeps one live list of tech internships, so you don't have to.**",
         "",
         f"[![CI](https://img.shields.io/github/actions/workflow/status/{repo}/ci.yml"
         f"?branch=main&label=tests&style=flat-square&color=3fb950)]"
         f"(https://github.com/{repo}/actions/workflows/ci.yml)&nbsp;"
         f"[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles"
         f"&query=open_total&url={stats_url}&color=2f81f7&style=flat-square)]({pages}/)&nbsp;"
-        "![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950"
-        "?style=flat-square)&nbsp;"
+        "![Refreshed](https://img.shields.io/badge/refreshed-several%20times%20a%20day"
+        "-3fb950?style=flat-square)&nbsp;"
         f"[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)]"
         f"({pages}/feed.xml)",
         "",
@@ -290,40 +288,41 @@ def _header(cfg: dict, total_open: int, companies: int, new_week: int,
          "postings whose cycle isn't stated (listed separately, never mixed in)._"
          if stated is not None and inferred is not None else ""),
         "",
-        f"**[🖥️ Live dashboard]({pages}/)** · "
+        f"**[🖥️ Live dashboard]({pages}/)** · {alerts_link} · "
         f"**[📡 RSS]({pages}/feed.xml)** · "
-        f"**[⚙️ JSON API]({pages}/api/jobs.json)** · {alerts_link}",
+        f"**[📊 CSV]({pages}/internships.csv)** · "
+        f"**[⚙️ JSON API]({pages}/api/jobs.json)**",
         "",
         "</div>",
         "",
         "> [!TIP]",
-        "> **⭐ Star this repo** to save it and get updates when new roles are added.",
+        "> **⭐ Star this repo** to save it and come back when new roles are added.",
         "",
-        "Instead of refreshing a dozen career pages by hand, it reads company "
-        "hiring feeds directly and keeps one live list — newest roles on top, "
-        "refreshed automatically throughout the day.",
+        "## Start here",
         "",
-        (
-            f"**🔔 New roles in your inbox:** [subscribe by email]({pages}/#subscribe) "
-            "- one email a day, only when new internships actually appeared, "
-            f"unsubscribe from any email in two clicks. (Prefer RSS-to-email? "
-            f"[Feedrabbit works too]({_email_subscribe_url()}).)"
-            if config.signup_endpoint(cfg)
-            else "**🔔 Personal instant alerts:** this fork can email one private "
-                 "destination after every successful 30-minute scan. See "
-                 "[PERSONAL_SETUP.md](PERSONAL_SETUP.md)."
-        ),
+        "| If you want to… | Use |",
+        "|---|---|",
+        f"| Search and filter every open role (skills, remote, sponsorship, H-1B "
+        f"history) and star the ones you like | **[Live dashboard]({pages}/)** |",
+        (f"| Get new roles in your inbox | **[Email alerts]({email_url})** — "
+         "confirm your address once, unsubscribe from any email |"
+         if signup else
+         f"| Get new roles in your inbox | **[Email alerts]({email_url})** — one "
+         "click, sent by Feedrabbit (a free RSS-to-email service), unsubscribe "
+         "from any email |"),
+        f"| Follow in an RSS reader, Slack or Discord | **[RSS feed]({pages}/feed.xml)** |",
+        f"| Get a reminder before big companies open applications | "
+        f"**[Drop Radar calendar]({pages}/radar.ics)** (Google / Apple Calendar) |",
+        f"| Track applications in a spreadsheet | **[CSV]({pages}/internships.csv)** "
+        "(Excel / Google Sheets) |",
+        f"| Build on the data | **[JSON API]({pages}/api/jobs.json)** · "
+        f"[stats]({pages}/api/stats.json) |",
+        "| Instant alerts to your own inbox, plus a resume tailored to each role | "
+        "**[Run your own copy](PERSONAL_SETUP.md)** (free, about 15 minutes) |",
+        "",
+        "Or just scroll: the full list is below, **newest posting on top**.",
         "",
         "---",
-        "",
-        "## What this is",
-        "",
-        "This is an engine, not a hand-kept list. It polls company career feeds "
-        "every 30 minutes, finds the internships, removes duplicates, and "
-        "rebuilds this page on its own.",
-        "",
-        "Every link comes straight from the source — so it's real and current, "
-        "not a stale list someone forgot to update. Speed matters.",
         "",
         "## What makes this different",
         "",
@@ -332,65 +331,41 @@ def _header(cfg: dict, total_open: int, companies: int, new_week: int,
         # lines each and the distinguishing word was buried mid-sentence.
         "| | |",
         "|---|---|",
-        "| 📅 **[Drop Radar](#drop-radar)** | A forecast of **what's coming**. "
-        "Each marquee company's typical opening window, replaced by the real "
-        "drop date the moment the engine catches it live. Windows are estimates "
-        "and labelled as such; only dates the engine saw itself are marked "
-        "verified. |",
-        "| 🛂 **Visa intel, computed** | 🇺🇸 / 🛂 flags detected automatically from "
+        "| ⚙️ **An engine, not a hand-kept list** | It reads company hiring feeds "
+        "directly (Greenhouse, Lever, Ashby, Workday, SmartRecruiters and more), "
+        f"{companies:,} job boards from {(employers or companies):,} employers, "
+        "removes duplicates, and rebuilds this page on its own several times a "
+        "day. Every link goes straight to the employer's posting. |",
+        "| 📆 **A real posted date** | Taken from the job portal itself wherever "
+        "the portal states one, so newest-first actually means newest. Roles "
+        "with no published date show a dash instead of a guess. |",
+        "| 🛂 **Visa info, computed** | 🇺🇸 / 🛂 flags detected automatically from "
         "every job description, plus ✓ for employers with a real H-1B track "
-        "record (USCIS data, FY2022-23 — a history, not a promise). The big "
-        "lists crowdsource this by hand; here it's code. Most postings say "
-        "nothing either way, and those show as unknown rather than guessed. |",
-        "| 📆 **A real date on nearly every role** | Taken from the job portal "
-        "itself wherever the portal states one, so newest-first actually means "
-        "newest. The exact coverage figure is printed at the bottom of this "
-        "page every run. |",
-        "| 🧰 **Skill tags + pay, extracted** | Every posting's text is scanned "
-        "for the stack it wants (Python, C++, PyTorch, …) and the pay it "
-        f"states — searchable on the [dashboard]({pages}/), and included in the "
-        "CSV and API. |",
-        f"| 🔔 **Alerts your way** | [Email digests]({pages}/#subscribe) or "
-        f"[RSS]({pages}/feed.xml) — point any reader, or a Slack/Discord RSS "
-        f"integration, at it. Plus a [live dashboard]({pages}/) with search, "
-        "filters, and a saved-roles list that never leaves your browser. |",
-        f"| ⚙️ **An engine, not a spreadsheet** | {companies:,} job-board "
-        f"endpoints ({(employers or companies):,} distinct employers; some run "
-        "more than one board) polled every 30 minutes across 12 ATS platforms. "
-        "Full source and tests in this repo. |",
+        "record (USCIS data — a history, not a promise). Postings that say "
+        "nothing either way show as unknown rather than guessed. |",
+        "| 📅 **[Drop Radar](#drop-radar)** | When each big company usually opens "
+        "applications. Estimates are labelled as estimates; only dates the "
+        "engine saw itself are marked verified. |",
+        "| 🧰 **Skills and pay, extracted** | Each posting is scanned for the "
+        "stack it wants (Python, C++, PyTorch, …) and the pay it states — "
+        f"searchable on the [dashboard]({pages}/) and included in the CSV and "
+        "API. |",
+        "| 🔍 **Checkable** | Every rule is in the code, 600+ tests run on every "
+        "change, and each refresh must pass an accuracy check before it "
+        "publishes. [METHODOLOGY.md](METHODOLOGY.md) explains every label. |",
         "",
         "## Scope",
         "",
         "| | |",
         "|---|---|",
-        "| **Roles** | Software Engineering, Data Science & Machine Learning "
-        "(and closely related technical internships) |",
+        "| **Roles** | Software engineering, ML / AI and data engineering, "
+        "security, and quant internships and co-ops |",
         f"| **Region** | {region}"
         + (" (primary), with a separate International section"
            if config.include_international(cfg) else "")
         + " |",
-        f"| **Cycles** | {cycles_phrase} |",
-        "",
-        "## About",
-        "",
-        "I'm an international student studying in the United States, so I built "
-        "this for the search I'm doing myself. The list is US roles only for "
-        "now — that's where I'm searching.",
-        "",
-        "Use it to spot roles early and apply before they fill up. Being first "
-        "genuinely helps.",
-        "",
-        "## Where this is going",
-        "",
-        "I'm building this in the open and adding to it as it grows.",
-        "",
-        "**Recently shipped:** email alerts · the Drop Radar · auto-detected "
-        "sponsorship flags · the live dashboard",
-        "",
-        "**Next up:** personalized alerts (pick your categories) · per-company "
-        "hiring pages · a ghost-posting detector",
-        "",
-        "If it helps you, a star means a lot and tells me to keep going.",
+        f"| **Cycles** | {cycles_phrase}, plus recent postings that don't name a "
+        "cycle (kept in their own section) |",
         "",
         "## How to use",
         "",
@@ -482,13 +457,25 @@ def _footer() -> list[str]:
         "wrong country, wrong cycle, closed role, bad sponsorship flag. Those "
         "reports usually fix a rule, which fixes every other role too.",
         "",
-        "Also here: [PRIVACY.md](PRIVACY.md) (what the email list stores — an "
-        "address and nothing else) · [SECURITY.md](SECURITY.md) · "
-        "[ARCHITECTURE.md](ARCHITECTURE.md) · [MIT licensed](LICENSE).",
+        "Also here: [PRIVACY.md](PRIVACY.md) (nothing about you is collected "
+        "here) · [SECURITY.md](SECURITY.md) · "
+        "[ARCHITECTURE.md](ARCHITECTURE.md) · [ROADMAP.md](ROADMAP.md) · "
+        "[MIT licensed](LICENSE).",
         "",
-        "Built by one student with AI assistance, in the open. The part that "
-        "matters isn't who typed it — it's that the rules, the tests, and every "
-        "run's output are all public and checkable.",
+        "## Credits",
+        "",
+        "Maintained by [Ethan Chen](https://github.com/EthanChen5291). The core "
+        "engine (connectors, cycle classifier, dashboard and Drop Radar) was "
+        "created by [Shah Zain](https://github.com/zshah101) in the open-source "
+        "[Automated List of Tech Internships](https://github.com/zshah101/"
+        "Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships), with "
+        "contributions from Himesh Ahuja, and is used here under its MIT license.",
+        "",
+        "This edition adds instant personal email alerts, a big-company fast lane "
+        "that checks Google, Apple, Amazon, Atlassian and others every few "
+        "minutes, Google / Apple / Atlassian / Microsoft connectors, underclassman "
+        "program alerts, resume tailoring for each role, and competition and "
+        "eligibility estimates.",
         "",
         "## Note on dates",
         "",

@@ -108,3 +108,26 @@ def test_no_text_and_no_signal_are_distinct_verdicts(monkeypatch, tmp_path, caps
     output = capsys.readouterr().out
     assert "NO-TEXT (1)" in output
     assert "NO-SIGNAL (1)" in output
+
+
+def test_known_outage_roles_are_set_aside_not_counted_as_failures(monkeypatch, tmp_path):
+    ok = _record("greenhouse:acme:1")
+    blocked = dict(_record("workday:big:1"), source="workday")
+    data = {ok["id"]: ok, blocked["id"]: blocked}
+    seen = {}
+
+    saved = _setup(monkeypatch, tmp_path, data, {
+        ok["id"]: audit.TextResult("OK", "This is a Summer 2027 internship."),
+    })
+
+    async def fake_texts(jobs, _companies):
+        seen["ids"] = [j.id for j in jobs]
+        return {ok["id"]: audit.TextResult("OK", "This is a Summer 2027 internship.")}
+
+    monkeypatch.setattr(audit, "_texts_for", fake_texts)
+    monkeypatch.setenv("KNOWN_OUTAGE_SOURCES", "workday")
+    monkeypatch.setattr(sys, "argv", ["audit_seasons.py", "--apply"])
+    audit.main()  # would exit 2 (coverage 50%) if the blocked role counted
+    assert seen["ids"] == [ok["id"]]
+    assert saved[ok["id"]]["season_audit_verdict"] == "confirmed"
+    assert "season_audit_verdict" not in saved[blocked["id"]]

@@ -1,82 +1,75 @@
-# Roadmap & Features
+# Roadmap
 
-What's built, and what's next. **Want to help? Pick anything under "To build" and open a pull request** (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+What works today, and what's next. Want to help? Pick anything under **Next** and
+open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 Difficulty: 🟢 easy · 🟡 medium · 🔴 hard
 
----
+## Working today
 
-## ✅ Done (working right now)
+**Coverage**
+- Reads about 5,600 job boards from about 5,200 employers across Greenhouse, Lever,
+  Ashby, Workday, SmartRecruiters, Oracle, Rippling, Workable, Breezy, Recruitee and
+  Eightfold, plus the career sites of Amazon, Google, Apple, Atlassian and Microsoft's
+  student programs.
+- Fetches every board concurrently with retries, backoff, per-host rate limits, and a
+  circuit breaker that quarantines dead boards and retries them later.
+- Discovers new employers daily from public datasets.
 
-- [x] Watches **thousands of companies** across **11 job platforms** (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Oracle, Amazon, Rippling, Workable, Breezy, Recruitee)
-- [x] Fetches them all at once (**async**) with auto-retries, backoff, and rate limits
-- [x] **Circuit breaker** — dead job boards get quarantined with exponential backoff and retried automatically (no wasted requests, self-healing)
-- [x] Finds **brand-new** jobs, removes **duplicates**, and merges every platform into one clean format
-- [x] Keeps only **real, dated US tech internships** (Summer 2027 / Fall 2026)
-- [x] 🛂 **Visa-sponsorship flags, auto-detected** — reads every matched job's description and marks "no sponsorship" / "US citizens only" (the big lists do this by hand; we compute it)
-- [x] **Real posted dates** from Greenhouse `first_published` + Workday detail pages, frozen so they never shift
-- [x] **Salary capture** where the ATS exposes it (Ashby / Lever / Breezy) → CSV, API, dashboard
-- [x] **Updates itself every 2 hours** via GitHub Actions — no laptop needed
-- [x] Auto-builds the **README list** + a **CSV** you can open in Excel/Sheets
-- [x] **RSS/Atom feed** (`docs/feed.xml`) — instant alerts in any RSS app, zero infra
-- [x] **JSON API** (`docs/api/jobs.json`) — build on the data without scraping
-- [x] **Discord alerts** (optional webhook) the moment a run finds new roles
-- [x] **Live dashboard** (GitHub Pages) with search, filters, an **"F-1 friendly" toggle**, and a run-history chart
-- [x] Saves everything to a real **database** (Postgres / Supabase) with analytics views
-- [x] **Quality gate** — hides junk / no-name companies
-- [x] **Auto-discovers** new companies weekly from public datasets (both Workday URL shapes, Oracle site numbers, 6 datasets + README mining)
-- [x] **Tests** (65) + linting (ruff) + CI so changes don't break things
+**Accuracy**
+- A cycle is listed only when the employer states it; recent postings that name no
+  cycle get their own section instead of a guess.
+- Real posted dates from each portal, frozen so they never shift.
+- Sponsorship flags (🇺🇸 / 🛂) read from every posting, and a ✓ for employers with a
+  USCIS H-1B track record.
+- Skill and pay extraction from posting text.
+- Every publish passes `tools/verify_accuracy.py`; a weekly audit re-checks
+  undated roles against their posting text.
+- 600+ tests, ruff and actionlint on every change.
 
----
+**Ways to use it**
+- README list, [live dashboard](https://ethanchen5291.github.io/internship-alerts/)
+  with search, filters and saved roles, CSV, JSON API, and an Atom feed.
+- Email alerts through Feedrabbit (RSS-to-email), plus Discord and Telegram hooks.
+- Drop Radar: when each big company usually opens applications, as a calendar feed.
+- Run your own copy for instant alerts, a big-company fast lane checked every few
+  minutes, underclassman program alerts, and resumes tailored to each role
+  ([PERSONAL_SETUP.md](PERSONAL_SETUP.md)).
 
-## 🚧 To build (grab one!)
+## Known limitations
 
-### More jobs (coverage)
-- [ ] 🟢 Add more companies — just add names to `data/candidates.json`
-- [ ] 🟢 Turn the **International** section back on and tidy it up (already coded, just gated off)
-- [ ] 🟢 Add a **"New Grad"** section (not just internships)
-- [ ] 🟡 Add more platforms — **Jobvite**, **iCIMS**, or **Eightfold** connectors (copy one in `src/intern_engine/connectors/`)
-- [ ] 🔴 Add the big sites (**Google, Microsoft, Apple, TikTok, Tesla**) — they block bots, so this is hard
+- **Workday** has blocked automated reads since 2026-11-16, so most Workday-hosted
+  roles are missing from the public list until that changes. Personal alerts fill
+  the gap from SimplifyJobs' public listings.
+- **GitHub's scheduler** runs the 30-minute update only a few times a day in
+  practice. The fast lane is the workaround for time-sensitive companies.
+- **One cycle at a time**: a bare "2027" in a title can only be assigned when one
+  tracked cycle has that year.
 
-### Nicer list (presentation)
-- [ ] 🟢 Better filters — catch more real tech roles, drop more fakes (`src/intern_engine/filters.py`)
-- [ ] 🟢 Show the **salary** column in the README table (already captured in CSV/API/dashboard)
-- [ ] 🟢 Add **state / country** tags to each row
-- [x] ~~Trend charts~~ — **shipped**: postings-per-week chart (README + dashboard) + median posting-lifetime metric
-- [x] ~~Drop Radar~~ — **shipped**: "when does each company usually post?" — last cycle's first-post dates projected onto this cycle, with live posted/waiting status
+## Next
 
-### AI features 🧠
-- [ ] 🟡 **Skill tagger** — AI reads each job and tags the skills it wants (Python, React, SQL…)
-- [ ] 🟡 **Resume match** — AI scores how well a job fits your resume (0–100)
-- [ ] 🟡 **One-line summaries** — AI writes a quick "what this role actually is"
-- [ ] 🔴 **Chat with the jobs (RAG)** — ask in plain English, get answers from our own data
+**Coverage**
+- 🟢 Add companies to `data/candidates.json`.
+- 🟡 Jobvite and iCIMS connectors (copy one in `src/intern_engine/connectors/`).
+- 🔴 A Workday path that survives its bot protection.
 
-### The F-1 edge 🛂
-- [x] ~~Visa-sponsorship tags~~ — **shipped**: auto-detected from posting text (🇺🇸 / 🛂 flags + "F-1 friendly" dashboard filter)
-- [x] ~~H-1B disclosure cross-check~~ — **shipped**: ✓ badge from the USCIS Employer Data Hub (10+ recent approvals), with a "proven sponsors" dashboard filter
+**Accuracy**
+- 🟡 Assign bare-year titles when two cycles share a year (e.g. Summer and Fall 2027),
+  using the posting text.
+- 🟢 Teach the sponsorship classifier phrasings it misses (add a test, add the pattern).
 
-### Alerts 🔔
-- [x] ~~RSS feed~~ — **shipped**: `docs/feed.xml` works with any RSS app / Slack / Discord RSS bot
-- [x] ~~Discord webhook~~ — **shipped**: set the `DISCORD_WEBHOOK_URL` secret
-- [x] ~~Email alerts~~ — **shipped**: native signup on the dashboard (our own list, Supabase + RLS), daily digests via Brevo, one-click unsubscribe
-- [ ] 🟡 **SMS** alerts
+**Product**
+- 🟡 A hosted email list with double opt-in (the Supabase schema in `db/` is ready).
+- 🟡 Per-company pages: every open role and past opening dates.
+- 🟡 A ghost-posting detector for roles that stay up long after they're filled.
+- 🟢 State tags on each row.
 
-### The real product 🌐
-- [ ] 🟡 **FastAPI** — a simple API to serve the data (`/jobs`, `/companies`, `/stats`)
-- [ ] 🔴 **Website** (Next.js) with search + filters + pages
-- [ ] 🔴 **User accounts** — save jobs + track applications on a Kanban board
+## Good first issues
 
-### Under the hood ⚙️
-- [ ] 🟡 Put the **database schema in the repo** (so it's version-controlled, not just in Supabase)
-- [ ] 🟡 **Conditional requests** (ETag / If-Modified-Since) to skip unchanged boards entirely
-- [ ] 🔴 **Task queue** (Celery/Redis) — only if we ever scale way up
+1. **Add companies**: add names to `data/candidates.json`, then run
+   `python run.py harvest` and `python run.py update`.
+2. **Improve the filters** in `src/intern_engine/filters.py` (what counts as a tech
+   internship).
+3. **Improve the sponsorship classifier** in `src/intern_engine/sponsorship.py`.
 
----
-
-## 🌟 Good first issues (start here if you're new)
-1. **Add companies** to `data/candidates.json`, then run `python run.py harvest` and `python run.py update`.
-2. **Improve the filters** in `src/intern_engine/filters.py` (what counts as a tech internship).
-3. **Improve the sponsorship classifier** in `src/intern_engine/sponsorship.py` — find a phrasing it misses, add a test, add the pattern.
-
-## How to contribute
-Fork → make your change → run `python -m pytest` (all green) → open a PR. Details in [CONTRIBUTING.md](CONTRIBUTING.md). Questions? Open an issue.
+Questions? Open an issue.

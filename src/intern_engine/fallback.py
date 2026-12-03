@@ -2,9 +2,9 @@
 
 While a source is listed in KNOWN_OUTAGE_SOURCES (today: Workday, whose
 Cloudflare has rejected the engine's client since 2026-11-16), the engine can't
-see new roles on those boards. This module fills that gap for the fork owner's
+see new roles on those boards. This module fills that gap for the owner's
 own alert email only: it reads SimplifyJobs' public listings.json, keeps
-roles hosted on the blocked ATS that pass this fork's own filters, and emails
+roles hosted on the blocked ATS that pass this copy's own filters, and emails
 the ones not already sent.
 
 Nothing here touches the store, the README, the dashboard or the public list,
@@ -103,7 +103,7 @@ def save_state(state: dict) -> None:
 
 def select(listings: list[dict], cfg: dict, outage: set[str], store_data: dict,
            applied: set[str] | None = None) -> list[dict]:
-    """Roles on a blocked ATS that pass this fork's filters, aren't in the store, and that the owner
+    """Roles on a blocked ATS that pass this copy's filters, aren't in the store, and that the owner
     hasn't already applied to (same company + title, possibly on another job site)."""
     applied = applied or set()
     hosts = tuple(h for src in outage for h in _HOSTS.get(src, ()))

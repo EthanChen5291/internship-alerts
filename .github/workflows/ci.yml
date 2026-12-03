@@ -49,4 +49,8 @@ jobs:
           # CI validates artifact identity/arithmetic without making a code PR
           # expire merely because its last real fetch is more than 12h old.
           ALLOW_STALE_STATS: "1"
+          # Same exemption the publishing workflows use: Workday has blocked
+          # our fetches since 2026-11-16, and one blocked ATS must not fail
+          # every code change. A new outage anywhere else still fails.
+          KNOWN_OUTAGE_SOURCES: "workday"
         run: python tools/verify_accuracy.py

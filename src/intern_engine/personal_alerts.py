@@ -1,8 +1,8 @@
-"""Instant alerts for a personal fork (optional, best-effort).
+"""Instant alerts for one owner's copy of the engine (optional, best-effort).
 
-The upstream project has a public, double-opt-in daily digest. A personal fork
-does not need a subscriber database: one configured destination can receive the
-same newly-published roles immediately. Email uses Brevo.
+The optional hosted signup (mailer.py) sends a daily digest to a subscriber
+list. A personal copy needs no subscriber database: one configured destination
+receives newly-published roles immediately. Email uses Brevo.
 
 Each sender follows the outbox contract: return only role ids that were sent or
 can never be sent. Transient failures remain queued for the next workflow run.

@@ -32,7 +32,16 @@ import httpx
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
 
-from intern_engine import config, enrich, filters, models, paths, sponsorship, store  # noqa: E402
+from intern_engine import (  # noqa: E402
+    config,
+    enrich,
+    fallback,
+    filters,
+    models,
+    paths,
+    sponsorship,
+    store,
+)
 from intern_engine.models import Job  # noqa: E402
 from intern_engine.net import HostLimiter, Net  # noqa: E402
 from intern_engine.pipeline import CONNECTORS, USER_AGENT  # noqa: E402
@@ -117,6 +126,16 @@ def main() -> None:
 
     data = store.load(paths.JOBS_PATH)
     inferred = [r for r in data.values() if r.get("is_open") and r.get("season_inferred")]
+    # An ATS that is blocking us (KNOWN_OUTAGE_SOURCES) can't return posting
+    # text, so its roles would count as fetch failures and abort the whole
+    # audit. Set them aside untouched, the same way the registry gate judges a
+    # known outage apart, and audit everything else.
+    outage = fallback.outage_sources()
+    skipped = [r for r in inferred if (r.get("source") or "").lower() in outage]
+    inferred = [r for r in inferred if (r.get("source") or "").lower() not in outage]
+    if skipped:
+        print(f"Skipping {len(skipped)} roles on known-outage sources "
+              f"({', '.join(sorted(outage))}); they keep their current labels.")
     with open(paths.COMPANIES_PATH, encoding="utf-8") as f:
         companies = json.load(f)
     print(f"Auditing {len(inferred)} open inferred roles against posting text…")

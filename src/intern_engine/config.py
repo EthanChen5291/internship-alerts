@@ -17,6 +17,7 @@ from __future__ import annotations
 import json
 import os
 import re
+from urllib.parse import quote
 
 from . import paths
 
@@ -38,7 +39,7 @@ class ConfigError(RuntimeError):
     so malformed files are deliberately fatal.
     """
 
-_FALLBACK_REPO = "zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"
+_FALLBACK_REPO = "EthanChen5291/internship-alerts"
 
 
 def repo_slug() -> str:
@@ -60,6 +61,21 @@ def pages_base() -> str:
     """The GitHub Pages base URL serving docs/ (dashboard, feed, JSON API)."""
     owner, _, name = repo_slug().partition("/")
     return f"https://{owner.lower()}.github.io/{name}"
+
+
+def raw_feed_url() -> str:
+    """The Atom feed served straight from the repo (no Pages dependency)."""
+    return f"https://raw.githubusercontent.com/{repo_slug()}/main/docs/feed.xml"
+
+
+def feed_email_url() -> str:
+    """One-click RSS-to-email signup (Feedrabbit), prefilled with this feed.
+
+    Email alerts that need no server of our own: Feedrabbit holds the address
+    and sends the digest, so this repo never stores anyone's email.
+    """
+    return ("https://feedrabbit.com/subscriptions/new?url="
+            + quote(raw_feed_url(), safe=""))
 
 _GLOBAL_TOKENS = {"global", "international", "worldwide", "any", "all"}
 _US_TOKENS = {"us", "usa", "united states", "u.s.", "america"}

@@ -384,11 +384,37 @@ def _radar_section(store_data: dict, cfg: dict, data_as_of: datetime | None = No
 """
 
 
+def _alerts_without_signup() -> str:
+    """Alerts that need no subscriber database of our own.
+
+    Without a configured signup backend the dashboard still owes visitors a
+    way to hear about new roles (the README links here as #subscribe). Every
+    option below works today: RSS-to-email through Feedrabbit, the raw feed,
+    and the Drop Radar calendar. Nothing here collects an address.
+    """
+    email = escape(config.feed_email_url())
+    return f"""
+  <div class="signup" id="subscribe">
+    <h2>📬 Get new roles by email</h2>
+    <p class="muted" style="margin:4px 0 10px">One click sets up an email digest
+    of new internships through <strong>Feedrabbit</strong>, a free RSS-to-email
+    service. Your address goes to Feedrabbit, not to this site, and every email
+    has an unsubscribe link.</p>
+    <p style="margin:0 0 10px"><a class="ics" href="{email}" target="_blank"
+      rel="noopener">✉️ Email me new roles</a></p>
+    <p class="muted" style="margin:0">Prefer something else?
+    <a href="feed.xml">RSS feed</a> for any reader, Slack or Discord ·
+    <a href="radar.ics">calendar of expected opening dates</a> ·
+    <a href="https://github.com/{escape(config.repo_slug())}/blob/main/PERSONAL_SETUP.md">run
+    your own copy</a> for instant alerts.</p>
+  </div>"""
+
+
 def _signup_section(cfg: dict) -> str:
     """Privacy-preserving double-opt-in request through a narrow RPC."""
     endpoint = config.signup_endpoint(cfg)
     if not endpoint:
-        return ""
+        return _alerts_without_signup()
     url, key = endpoint
     return f"""
   <div class="signup" id="subscribe">
@@ -474,10 +500,10 @@ def generate(store_data: dict, stats: dict) -> None:
     html_doc = f"""<!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Internship Engine - Live Dashboard</title>
-<meta name="description" content="Summer 2027 & Fall 2026 tech internships, refreshed every 30 minutes. Auto-detected visa sponsorship flags, proven H-1B sponsor badges, email alerts.">
-<meta property="og:title" content="Internship Engine - Live Dashboard">
-<meta property="og:description" content="{len(open_jobs)} open tech internships, refreshed every 30 minutes. Visa-sponsorship flags + proven H-1B sponsor badges for international students.">
+<title>{escape(" & ".join(config.cycles(cfg)))} Tech Internships - Live Dashboard</title>
+<meta name="description" content="{escape(" & ".join(config.cycles(cfg)))} tech internships read straight from employer job boards, refreshed several times a day. Visa sponsorship flags, H-1B sponsor badges, email alerts.">
+<meta property="og:title" content="{escape(" & ".join(config.cycles(cfg)))} Tech Internships - Live Dashboard">
+<meta property="og:description" content="{len(open_jobs)} open tech internships, refreshed several times a day. Search by skill, filter by remote and visa sponsorship, get email alerts.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <link rel="alternate" type="application/atom+xml" title="New internships" href="feed.xml">
@@ -763,7 +789,8 @@ def generate(store_data: dict, stats: dict) -> None:
     <h1>{escape(region)} tech internships</h1>
     <p class="sub">Read straight from {stats.get('companies_total', 0):,} employer
     job boards. Data as of {escape(updated)}.</p>
-    <p class="links"><a href="feed.xml">RSS</a> · <a href="api/jobs.json">JSON API</a>
+    <p class="links"><a href="#subscribe">✉️ Email alerts</a> ·
+    <a href="feed.xml">RSS</a> · <a href="api/jobs.json">JSON API</a>
     · <a href="internships.csv">CSV</a> ·
     <a href="https://github.com/{escape(repo)}">source</a> ·
     <a href="https://github.com/{escape(repo)}/blob/main/METHODOLOGY.md">methodology</a></p>

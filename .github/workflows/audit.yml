@@ -43,6 +43,8 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Re-audit inferred cycles against posting text
+        env:
+          KNOWN_OUTAGE_SOURCES: "workday"
         run: python tools/audit_seasons.py --apply
 
       # The audit rewrites cycles in the store, so README/CSV/API/dashboard are
@@ -54,7 +56,10 @@ jobs:
       - name: Verify accuracy before publishing
         env:
           MIN_OPEN_ROLES: "60"
-          MAX_STATS_AGE_HOURS: "2"
+          # The audit fetches no boards, so its stats are whatever the last
+          # update wrote; GitHub runs that update only a few times a day.
+          MAX_STATS_AGE_HOURS: "24"
+          KNOWN_OUTAGE_SOURCES: "workday"
         run: python tools/verify_accuracy.py
 
       - name: Commit & push if changed

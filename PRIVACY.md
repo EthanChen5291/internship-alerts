@@ -1,75 +1,53 @@
 # Privacy
 
-Short version: the only personal data this project holds is an email address,
-only if you typed it into the subscribe box, and you can delete it in one click.
+Short version: this site collects nothing about you. There are no accounts, no
+cookies, no analytics, and no email list stored by this project.
 
 ## The dashboard
 
-The dashboard is a static file served by GitHub Pages. It sets no cookies, loads
-no third-party scripts, and runs no analytics. I don't know who visits it.
+The dashboard is a static page served by GitHub Pages. It sets no cookies, loads
+no third-party scripts, and runs no analytics.
 
 **Saved roles** (the ★ button) are stored in your browser's `localStorage`.
-They never leave your device — not to me, not to anyone. Clearing site data
-removes them. That's also why they don't sync across devices: there's no account
-because there's no server holding your list.
+They never leave your device. Clearing site data removes them, and they don't
+sync across devices because there is no server holding your list.
+
+**Tailored resumes** (the **Resume** link on each role) run entirely in your
+browser. The resume JSON you load is kept in `localStorage` only if you choose
+to; it is never uploaded.
 
 ## Email alerts
 
-If you subscribe:
+The **Email me new roles** button hands you to
+[Feedrabbit](https://feedrabbit.com), a free RSS-to-email service, with this
+project's public feed filled in. Your email address goes to Feedrabbit, not to
+this project, and Feedrabbit's own privacy policy applies. Every email it sends
+has an unsubscribe link.
 
-**What's stored** — your email address, a random unsubscribe token, and the
-timestamp you signed up. Nothing else. No name, no school, no IP, no resume.
-
-**Where** — a Supabase (Postgres) database. Row-level security allows anonymous
-`INSERT` only; the list cannot be read by the public key that the dashboard
-ships. The schema and policies are in [`db/schema.sql`](db/schema.sql) so you
-can check that claim rather than trust it.
-
-**What it's used for** — one daily digest of new internships, when there are
-new internships. Nothing else. Never sold, never shared, never used to market
-anything.
-
-**Who else sees it** — [Brevo](https://www.brevo.com/) delivers the mail, so
-they process your address as part of sending. That's the entire third-party
-surface.
-
-**Unsubscribing** — every email carries an unsubscribe link, plus the standard
-`List-Unsubscribe` header so your mail client shows its own unsubscribe button.
-The link opens a page with a single confirm button; that button deletes your
-row immediately. The confirm step exists because corporate mail scanners fetch
-every link in an incoming message, and a page that unsubscribed on load meant
-those scanners silently removed people who never opened the email. No
-re-engagement sequence, no win-back email, no "are you sure you want to leave"
-beyond that one click.
-
-**Retention** — until you unsubscribe. Then it's gone; I don't keep a
-suppression list.
-
-**Known limitation — single opt-in.** Signup does not currently send a
-confirmation email, so in principle someone could type *your* address into the
-form. If a digest arrives that you didn't ask for, the unsubscribe link in it
-removes the address immediately and permanently — one confirm click and
-it's gone; no follow-up. Double opt-in is the correct fix and is planned; until it ships,
-this is the honest description of what the form does.
-
-**Committed state** — the repo commits `data/mail_state.json` so scheduled runs
-share delivery state. It contains counts, a cursor, and SHA-256 *hashes* of
-addresses whose last delivery failed. Never plaintext addresses.
+If you [run your own copy](PERSONAL_SETUP.md), alerts go from your own Brevo
+account to your own inbox, configured through your own GitHub Actions secrets.
+Nothing about that setup is shared with this repository.
 
 ## Job data
 
-Everything about jobs comes from employers' public job boards. No personal data
-of any applicant is involved at any point. I don't republish full posting
-descriptions — only classifications derived from them (cycle, sponsorship
-verdict, skill tags, pay when stated).
+Everything about jobs comes from employers' public job boards. No applicant data
+is involved at any point. Full posting descriptions are not republished, only
+classifications derived from them (cycle, sponsorship verdict, skill tags, pay
+when stated).
 
-## Requests
+## Committed state
 
-Email shahzain.zeza@gmail.com to ask what's stored about you or to have it
-deleted. Since the only thing stored is your email address, the unsubscribe link
-already does the deletion — but ask if you'd rather I confirm it.
+The repo commits a few small state files so scheduled runs agree with each
+other (`data/mail_state.json`, `data/outbox.json`). They hold counts, cursors and
+role ids, never plaintext email addresses.
+
+## Questions
+
+Open an [issue](../../issues) for anything privacy-related, or use
+[private vulnerability reporting](../../security/advisories/new) if it shouldn't
+be public.
 
 ## Changes
 
-Material changes to this document will be noted in the repo's commit history,
+Material changes to this document are recorded in the repo's commit history,
 which is public and permanent.

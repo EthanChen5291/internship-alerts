@@ -1,6 +1,6 @@
 # Architecture
 
-[![CI](https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/actions/workflows/ci.yml/badge.svg)](https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/actions/workflows/ci.yml)
+[![CI](https://github.com/EthanChen5291/internship-alerts/actions/workflows/ci.yml/badge.svg)](https://github.com/EthanChen5291/internship-alerts/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11-blue)
 ![async](https://img.shields.io/badge/I%2FO-async%20httpx-success)
 
@@ -105,7 +105,7 @@ off, and a partial snapshot is never allowed to close anything. Roughly 90 of
 | `src/intern_engine/enrich.py` | Fetches posting text for new matched roles; backfills exact dates. |
 | `src/intern_engine/trends.py` | Weekly posting-volume chart + median posting-lifetime metric. |
 | `src/intern_engine/radar.py` | Drop Radar: last cycle's first-post dates projected onto this cycle. |
-| `src/intern_engine/mailer.py` | Daily email digests to our own subscriber list (Brevo, opt-in). |
+| `src/intern_engine/mailer.py` | Daily email digests to a hosted subscriber list (Brevo, opt-in; off unless Supabase is configured). |
 | `src/intern_engine/health.py` | Circuit breaker: quarantines repeatedly-failing boards, self-heals. |
 | `src/intern_engine/harvester.py` | Probes candidate slugs across 7 ATS, merges hits into the registry. |
 | `src/intern_engine/discover.py` | Mines public datasets/READMEs for ATS tokens at scale. |

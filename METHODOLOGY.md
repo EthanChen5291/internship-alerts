@@ -14,8 +14,8 @@ There are no aggregator links, no scraped third-party lists, and no roles copied
 from other GitHub repos. The **Apply** link is the employer's URL.
 
 One exception, outside the list: while an ATS blocks the engine (named in
-`KNOWN_OUTAGE_SOURCES`; Workday since 2026-11-16), the fork owner's own alert
-email also carries that ATS's roles from SimplifyJobs' public listings,
+`KNOWN_OUTAGE_SOURCES`; Workday since 2026-11-16), personal alert
+emails ([PERSONAL_SETUP.md](PERSONAL_SETUP.md)) also carries that ATS's roles from SimplifyJobs' public listings,
 labelled "via Simplify" (`fallback.py`). Those roles never enter the store,
 the README, the dashboard or the feeds.
 

@@ -71,6 +71,20 @@ class TestEvidenceSplit:
 
 
 class TestMultiCycleRendering:
+    """Behaviour with two tracked cycles, independent of the live scope."""
+
+    @pytest.fixture(autouse=True)
+    def _two_cycles(self, monkeypatch):
+        real = readme.config.load_config
+
+        def two_cycle_config(*args, **kwargs):
+            cfg = dict(real(*args, **kwargs))
+            cfg["cycles"] = ["Summer 2027", "Fall 2026"]
+            cfg["section_limits"] = {"Summer 2027": 300, "Fall 2026": 150}
+            return cfg
+
+        monkeypatch.setattr(readme.config, "load_config", two_cycle_config)
+
     def test_role_appears_under_every_cycle_it_states(self, outputs):
         store = {"a": _rec("a", title="SWE Internship (Fall 2026/Summer 2027)",
                            season="Summer 2027",
