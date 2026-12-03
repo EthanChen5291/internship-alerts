@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://ethanchen5291.github.io/internship-alerts/feed.xml</id>
-  <title>Summer 2027 &amp; Fall 2026 Tech Internships — new roles</title>
+  <title>Summer 2027 Tech Internships — new roles</title>
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
@@ -24,44 +24,12 @@
     <summary>Not stated · Data &amp; ML/AI · LA · $300 – $400 per day • Estimated 8 hours a day · C++, PyTorch, Computer Vision</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:Intuitive:744000164668000</id>
-    <title>Intuitive Surgical: AI Solutions Engineering Intern, Global Operations</title>
-    <link href="https://jobs.smartrecruiters.com/Intuitive/744000164668000"/>
-    <updated>2026-12-02T16:45:20Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States · Python, SQL, LLMs, Flask, Git · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Intuitive:744000164668929</id>
-    <title>Intuitive Surgical: Software Engineering Intern</title>
-    <link href="https://jobs.smartrecruiters.com/Intuitive/744000164668929"/>
-    <updated>2026-12-02T16:45:20Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Sunnyvale, CA, United States · Python, C++ · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Intuitive:744000164668489</id>
-    <title>Intuitive Surgical: Embedded Software Engineering Intern</title>
-    <link href="https://jobs.smartrecruiters.com/Intuitive/744000164668489"/>
-    <updated>2026-12-02T16:45:20Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Sunnyvale, CA, United States · Python, C++, Linux · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:minitab:8222281003</id>
     <title>Minitab: DevOps Software Engineering Intern</title>
     <link href="https://job-boards.greenhouse.io/minitab/jobs/8222281003"/>
     <updated>2026-12-02T16:45:20Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · State College, Pennsylvania, United States · Python, Bash, Azure, Kubernetes, Docker</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:samsungsemiconductor:8221383003</id>
-    <title>Samsung: Intern, AI Storage Systems Engineering</title>
-    <link href="https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003"/>
-    <updated>2026-12-02T16:45:20Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · San Jose, California, United States · Python, C++, Bash, LLMs, CUDA</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8962812002</id>
@@ -72,12 +40,44 @@
     <summary>Summer 2027 · Data &amp; ML/AI · 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 · Python, C++, MATLAB · H-1B track record: ~98 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:greenhouse:samsungsemiconductor:8221383003</id>
+    <title>Samsung: Intern, AI Storage Systems Engineering</title>
+    <link href="https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003"/>
+    <updated>2026-12-02T16:45:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · San Jose, California, United States · Python, C++, Bash, LLMs, CUDA</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:greenhouse:zyngaearlycareers:6255473004</id>
     <title>Zynga: AI Production Intern</title>
     <link href="https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255473004"/>
     <updated>2026-12-02T16:45:20Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Austin, TX; New York, NY · $37–$45/hr · H-1B track record: ~26 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000164668000</id>
+    <title>Intuitive Surgical: AI Solutions Engineering Intern, Global Operations</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000164668000"/>
+    <updated>2026-12-02T16:45:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States · Python, SQL, LLMs, Flask, Git · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000164668489</id>
+    <title>Intuitive Surgical: Embedded Software Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000164668489"/>
+    <updated>2026-12-02T16:45:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Sunnyvale, CA, United States · Python, C++, Linux · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000164668929</id>
+    <title>Intuitive Surgical: Software Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000164668929"/>
+    <updated>2026-12-02T16:45:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Sunnyvale, CA, United States · Python, C++ · H-1B track record: ~14 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:bandwidth:8432223</id>
@@ -803,8 +803,8 @@
     <id>urn:intern-engine:greenhouse:studentprogram:5286753007</id>
     <title>Esri: Software Development Engineer Internship - St. Louis, MO</title>
     <link href="https://job-boards.greenhouse.io/studentprogram/jobs/5286753007"/>
-    <updated>2026-11-27T00:21:55Z</updated>
+    <updated>2026-12-03T03:37:07Z</updated>
     <category term="Fall 2026"/>
-    <summary>Fall 2026 · Software · St. Louis, MO · Python, Java, C++, C#, TypeScript</summary>
+    <summary>Fall 2026 · Software · St. Louis, MO · Python, Java, C++, C#, TypeScript · status: closed</summary>
   </entry>
 </feed>
