@@ -5,8 +5,80 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-02T16:45:20Z</updated>
+  <updated>2026-12-03T03:45:51Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:atlassian:atlassian:27403</id>
+    <title>Atlassian: Financial Data Analyst Intern, 2027 Summer U.S.</title>
+    <link href="https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job?mode=apply"/>
+    <updated>2026-12-03T03:45:51Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, United States · $53/hr · SQL · H-1B track record: ~217 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:esrtreit:fd0e14b8-26a3-4bd7-926c-a62f6c6c1340</id>
+    <title>Empire State Realty Trust: Network &amp; Infrastructure Intern</title>
+    <link href="https://jobs.lever.co/esrtreit/fd0e14b8-26a3-4bd7-926c-a62f6c6c1340"/>
+    <updated>2026-12-03T03:45:51Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · New York, New York, United States · 22 USD/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:396828</id>
+    <title>Mayo Clinic: Intern- Computational Pathology and AI 🛂</title>
+    <link href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828"/>
+    <updated>2026-12-03T03:45:51Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Rochester, MN, United States · Java, C++, SQL, Angular · sponsorship: no-sponsorship · H-1B track record: ~585 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:blackrock:/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339</id>
+    <title>BlackRock: 2027 CUNY Sophomore Internship Program - Technology - Software Engineering - New York</title>
+    <link href="https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339"/>
+    <updated>2026-12-03T03:45:51Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · New York, NY</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000164843655</id>
+    <title>Bosch: AI Research Intern</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000164843655"/>
+    <updated>2026-12-03T03:45:51Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Pittsburgh, PA, United States · Python, PyTorch, Computer Vision · H-1B track record: ~188 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:firstpremier:/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1</id>
+    <title>First PREMIER Bank: PREMIER Software Development Internship</title>
+    <link href="https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1"/>
+    <updated>2026-12-03T03:45:51Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Sioux Falls, SD</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:gofundme:8438752</id>
+    <title>GoFundMe: Machine Learning Engineer Intern, Summer 2027</title>
+    <link href="https://job-boards.greenhouse.io/gofundme/jobs/8438752"/>
+    <updated>2026-12-03T03:45:51Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · SQL, PyTorch, scikit-learn, LLMs, AWS · H-1B track record: ~11 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:podium81:8396524</id>
+    <title>Podium: Software Engineering Intern</title>
+    <link href="https://job-boards.greenhouse.io/podium81/jobs/8396524"/>
+    <updated>2026-12-03T03:45:51Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Lehi, Utah · Python, Java, TypeScript, JavaScript, Ruby</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8969975002</id>
+    <title>Samsung Research America: 2027 Summer Intern, AI Wireless Research</title>
+    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002"/>
+    <updated>2026-12-03T03:45:51Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Berkeley Heights, New Jersey, United States · Python, PyTorch, TensorFlow, scikit-learn, Pandas · H-1B track record: ~98 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:ashby:blacksmith:0536033c-4e6a-4aa5-8418-d412a4ae6374</id>
     <title>Blacksmith: Software Engineering Intern</title>
@@ -136,6 +208,14 @@
     <summary>Summer 2027 · Software · Beaverton, OR, United States · C++, Linux, Git</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023</id>
+    <title>General Dynamics Information Technology: GDIT Summer Internship Program - Summer 2027 AI/ML Software Development and Engineering Internship 🇺🇸</title>
+    <link href="https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023"/>
+    <updated>2026-12-01T20:59:58Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · USA LA Bossier City · Python, SQL, PyTorch, TensorFlow, scikit-learn · sponsorship: citizens-only · H-1B track record: ~28 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:workday:rockwellautomation:/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1</id>
     <title>Rockwell Automation: Intern, Software Engineer</title>
     <link href="https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1"/>
@@ -163,9 +243,9 @@
     <id>urn:intern-engine:greenhouse:uberfreight:5476043008</id>
     <title>Uber Freight: Software Engineer Intern - Summer 2027 🛂</title>
     <link href="https://job-boards.greenhouse.io/uberfreight/jobs/5476043008"/>
-    <updated>2026-12-01T03:04:45Z</updated>
+    <updated>2026-12-03T03:45:51Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Chicago, IL 60607, United States · Python, Java, C++, Ruby, React · sponsorship: no-sponsorship</summary>
+    <summary>Summer 2027 · Software · Chicago, IL 60607, United States · Python, Java, C++, Ruby, React · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25016332</id>
@@ -726,85 +806,5 @@
     <updated>2026-11-27T00:21:55Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Cincinnati, Ohio, United States · SQL, AWS, Docker, Git, Airflow</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:queracomputinginc:5493521008</id>
-    <title>QuEra Computing: Site Reliability Engineer Co-op</title>
-    <link href="https://job-boards.greenhouse.io/queracomputinginc/jobs/5493521008"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Spring 2027"/>
-    <summary>Spring 2027 · Software · Boston, MA, USA · Python, Bash, Kubernetes, Docker, Linux · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:samsungsemiconductor:8208494003</id>
-    <title>Samsung: Intern, Architecture Research Engineer (MoE Placement for Serving at Scale)</title>
-    <link href="https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · San Jose, California, United States · PyTorch, LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:samsungsemiconductor:8208600003</id>
-    <title>Samsung: Intern, Architecture Research Engineer (Agentic AI Workload Characterization)</title>
-    <link href="https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · San Jose, California, United States · PyTorch, LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:scoutspace:5489231008</id>
-    <title>Scout Space: Computer Vision (AI/ML) Engineering Intern (Summer 2027) 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/scoutspace/jobs/5489231008"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Reston, VA - Remote · $30/hr · Computer Vision, Python · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:sharkninjaoperatingllc:4725867006</id>
-    <title>SharkNinja: Summer 2027: Software Development Test Engineering Co-op(May to August)</title>
-    <link href="https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725867006"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Needham, MA, United States · $30/hr · Python, Java, JavaScript, Node.js, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:studentinternships:4454673009</id>
-    <title>ISO New England: Student Internship - Market Data Analyst 🛂</title>
-    <link href="https://job-boards.greenhouse.io/studentinternships/jobs/4454673009"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Holyoke, Massachusetts, United States · sponsorship: no-sponsorship · H-1B track record: ~10 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:studentinternships:4455610009</id>
-    <title>ISO New England: Student Internship - Operations Process Automation Developer 🛂</title>
-    <link href="https://job-boards.greenhouse.io/studentinternships/jobs/4455610009"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Holyoke, Massachusetts, United States · Python, C#, SQL, MATLAB · sponsorship: no-sponsorship · H-1B track record: ~10 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:studentinternships:4455645009</id>
-    <title>ISO New England: Student Internship - Cyber Adversary Defense Optimization 🛂</title>
-    <link href="https://job-boards.greenhouse.io/studentinternships/jobs/4455645009"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Holyoke, Massachusetts, United States · Python · sponsorship: no-sponsorship · H-1B track record: ~10 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:studentinternships:4456494009</id>
-    <title>ISO New England: Student Internship - AI Assisted Modeling of Energy Storage 🛂</title>
-    <link href="https://job-boards.greenhouse.io/studentinternships/jobs/4456494009"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Holyoke, Massachusetts, United States · Python, PyTorch, TensorFlow, scikit-learn, Pandas · sponsorship: no-sponsorship · H-1B track record: ~10 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:studentprogram:5286753007</id>
-    <title>Esri: Software Development Engineer Internship - St. Louis, MO</title>
-    <link href="https://job-boards.greenhouse.io/studentprogram/jobs/5286753007"/>
-    <updated>2026-12-03T03:37:07Z</updated>
-    <category term="Fall 2026"/>
-    <summary>Fall 2026 · Software · St. Louis, MO · Python, Java, C++, C#, TypeScript · status: closed</summary>
   </entry>
 </feed>

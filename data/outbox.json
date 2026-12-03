@@ -1,7 +1,40 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "atlassian:atlassian:27403",
+      "lever:esrtreit:fd0e14b8-26a3-4bd7-926c-a62f6c6c1340",
+      "oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:396828",
+      "greenhouse:affirm:8008645003",
+      "workday:blackrock:/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339",
+      "smartrecruiters:BoschGroup:744000164843655",
+      "workday:firstpremier:/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
+      "greenhouse:gofundme:8438752",
+      "greenhouse:podium81:8396524",
+      "greenhouse:samsungresearchamericainternship:8969975002"
+    ],
+    "telegram": [
+      "atlassian:atlassian:27403",
+      "lever:esrtreit:fd0e14b8-26a3-4bd7-926c-a62f6c6c1340",
+      "oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:396828",
+      "greenhouse:affirm:8008645003",
+      "workday:blackrock:/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339",
+      "smartrecruiters:BoschGroup:744000164843655",
+      "workday:firstpremier:/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
+      "greenhouse:gofundme:8438752",
+      "greenhouse:podium81:8396524",
+      "greenhouse:samsungresearchamericainternship:8969975002"
+    ],
+    "personal_email": [
+      "atlassian:atlassian:27403",
+      "lever:esrtreit:fd0e14b8-26a3-4bd7-926c-a62f6c6c1340",
+      "oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:396828",
+      "greenhouse:affirm:8008645003",
+      "workday:blackrock:/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339",
+      "smartrecruiters:BoschGroup:744000164843655",
+      "workday:firstpremier:/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
+      "greenhouse:gofundme:8438752",
+      "greenhouse:podium81:8396524",
+      "greenhouse:samsungresearchamericainternship:8969975002"
+    ]
   }
 }
