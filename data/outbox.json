@@ -1,7 +1,28 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "lever:diamondfoundry:dbc873fa-215c-4eaf-b571-49eb34f47a85",
+      "oracle:eeho.fa.us2.oraclecloud.com:352642",
+      "greenhouse:cariadinc:5500796008",
+      "greenhouse:gofundme:8380406",
+      "greenhouse:langanengineeringandenvironmentalservicesllc:4451342009",
+      "smartrecruiters:Solidigm:744000165085689"
+    ],
+    "telegram": [
+      "lever:diamondfoundry:dbc873fa-215c-4eaf-b571-49eb34f47a85",
+      "oracle:eeho.fa.us2.oraclecloud.com:352642",
+      "greenhouse:cariadinc:5500796008",
+      "greenhouse:gofundme:8380406",
+      "greenhouse:langanengineeringandenvironmentalservicesllc:4451342009",
+      "smartrecruiters:Solidigm:744000165085689"
+    ],
+    "personal_email": [
+      "lever:diamondfoundry:dbc873fa-215c-4eaf-b571-49eb34f47a85",
+      "oracle:eeho.fa.us2.oraclecloud.com:352642",
+      "greenhouse:cariadinc:5500796008",
+      "greenhouse:gofundme:8380406",
+      "greenhouse:langanengineeringandenvironmentalservicesllc:4451342009",
+      "smartrecruiters:Solidigm:744000165085689"
+    ]
   }
 }

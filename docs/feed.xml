@@ -5,8 +5,56 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-03T03:45:51Z</updated>
+  <updated>2026-12-03T18:46:11Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:lever:diamondfoundry:dbc873fa-215c-4eaf-b571-49eb34f47a85</id>
+    <title>Diamond Foundry: Front End Engineering Team Intern</title>
+    <link href="https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85"/>
+    <updated>2026-12-03T18:46:11Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Bay Area, California · 35–45 USD/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:352642</id>
+    <title>Oracle: OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027</title>
+    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642"/>
+    <updated>2026-12-03T18:46:11Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Nashville, TN, United States · $74.1k–$148.3k/yr · Kubernetes</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:cariadinc:5500796008</id>
+    <title>CARIAD: Contract - Intern Engineer, I VLA Triage &amp;  Infrastructure Optimization</title>
+    <link href="https://job-boards.greenhouse.io/cariadinc/jobs/5500796008"/>
+    <updated>2026-12-03T18:46:11Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Mountain View, CA · Python, C++, PyTorch, Linux, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:gofundme:8380406</id>
+    <title>GoFundMe: Software Engineer Intern, Summer 2027</title>
+    <link href="https://job-boards.greenhouse.io/gofundme/jobs/8380406"/>
+    <updated>2026-12-03T18:46:11Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · San Francisco, CA · Python, Java, TypeScript, JavaScript, Swift · H-1B track record: ~11 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:langanengineeringandenvironmentalservicesllc:4451342009</id>
+    <title>Langan Engineering &amp; Environmental Services: Intern/Co-op - Cyber Security (Spring &amp; Summer 2027)</title>
+    <link href="https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451342009"/>
+    <updated>2026-12-03T18:46:11Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · Parsippany, NJ</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Solidigm:744000165085689</id>
+    <title>Solidigm: AI Software Engineer Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Solidigm/744000165085689"/>
+    <updated>2026-12-03T18:46:11Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Longmont, , United States · Python, C++, Rust, PyTorch, TensorFlow · H-1B track record: ~60 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:atlassian:atlassian:27403</id>
     <title>Atlassian: Financial Data Analyst Intern, 2027 Summer U.S.</title>
@@ -67,9 +115,9 @@
     <id>urn:intern-engine:workday:blackrock:/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339</id>
     <title>BlackRock: 2027 CUNY Sophomore Internship Program - Technology - Software Engineering - New York</title>
     <link href="https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339"/>
-    <updated>2026-12-03T03:45:51Z</updated>
+    <updated>2026-12-03T18:43:42Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York, NY</summary>
+    <summary>Summer 2027 · Software · New York, NY · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:firstpremier:/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1</id>
@@ -758,53 +806,5 @@
     <updated>2026-11-27T00:21:55Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Newark, CA · Python, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lucidmotors:5290947007</id>
-    <title>Lucid Motors: Intern, Motor Control Software Development and Validation Engineer, Summer 2027</title>
-    <link href="https://lucidmotors.com/careers/search/5290947007?gh_jid=5290947007"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Newark, CA · MATLAB, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:minitab:8200708003</id>
-    <title>Minitab: Software Engineering Intern</title>
-    <link href="https://job-boards.greenhouse.io/minitab/jobs/8200708003"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · State College, Pennsylvania, United States · Python, C++, C#, JavaScript, React</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:mongodb:8346138</id>
-    <title>MongoDB: 2027 - AI and People Transformation Intern, NYC</title>
-    <link href="https://www.mongodb.com/careers/job/?gh_jid=8346138"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · New York City · AWS, GCP, Azure, MongoDB · H-1B track record: ~106 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:oscar:8407472</id>
-    <title>Oscar Health: Software Engineering Intern</title>
-    <link href="https://oscarhealth.com/careers/jobs?gh_jid=8407472"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · New York, New York, United States · $57/hr · Python, Java, C++, JavaScript, Ruby</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:pacificfusion:4505668009</id>
-    <title>Pacific Fusion: Summer 2027 HPC/DevOps Engineering Intern</title>
-    <link href="https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Leandro, CA · Python, Bash, AWS, Terraform, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:patientpointinviteonly:4755910005</id>
-    <title>PatientPoint: Data Engineer Intern</title>
-    <link href="https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Cincinnati, Ohio, United States · SQL, AWS, Docker, Git, Airflow</summary>
   </entry>
 </feed>

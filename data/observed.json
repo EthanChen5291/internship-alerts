@@ -2717,9 +2717,10 @@
     "Summer 2027": {
      "first_posted": "2026-12-02",
      "role_ids": [
+      "greenhouse:gofundme:8380406",
       "greenhouse:gofundme:8438752"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -3570,6 +3571,18 @@
       "workday:labcorp:/job/Durham-NC/Intern---Software-Developer_2632330"
      ],
      "count": 4
+    }
+   }
+  },
+  "langan engineering environmental services": {
+   "name": "Langan Engineering & Environmental Services",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-10-22",
+     "role_ids": [
+      "greenhouse:langanengineeringandenvironmentalservicesllc:4451342009"
+     ],
+     "count": 1
     }
    }
   },
@@ -4658,6 +4671,18 @@
       "ashby:opengov:d036cfd6-5a01-41ed-af73-78fc32854849"
      ],
      "count": 2
+    }
+   }
+  },
+  "oracle": {
+   "name": "Oracle",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-03",
+     "role_ids": [
+      "oracle:eeho.fa.us2.oraclecloud.com:352642"
+     ],
+     "count": 1
     }
    }
   },
@@ -7089,5 +7114,5 @@
    }
   }
  },
- "updated_at": "2026-12-03T03:45:51Z"
+ "updated_at": "2026-12-03T18:46:11Z"
 }

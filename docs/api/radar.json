@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-03T03:45:51Z",
- "data_as_of": "2026-12-03T03:45:51Z",
- "rendered_at": "2026-12-03T03:47:17Z",
+ "generated_at": "2026-12-03T18:46:11Z",
+ "data_as_of": "2026-12-03T18:46:11Z",
+ "rendered_at": "2026-12-03T18:46:11Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -2818,25 +2818,6 @@
    }
   },
   {
-   "company": "Relay",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-16",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-16",
-   "days_until": -78,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/relaypro/jobs/8180836",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-16"
-   }
-  },
-  {
    "company": "Church & Dwight",
    "last_cycle_posted": "",
    "posted_on": "2026-09-17",
@@ -3209,25 +3190,6 @@
    "days_until": -65,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/muonspace/jobs/5247725007",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-29"
-   }
-  },
-  {
-   "company": "National Life",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-29",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-29",
-   "days_until": -65,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403876009",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -4178,6 +4140,25 @@
    "days_until": -42,
    "status": "open",
    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Graduate_R1081128",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-22"
+   }
+  },
+  {
+   "company": "Langan Engineering & Environmental Services",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-22",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-22",
+   "days_until": -42,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451342009",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -5307,25 +5288,6 @@
    }
   },
   {
-   "company": "BlackRock",
-   "last_cycle_posted": "",
-   "posted_on": "2026-12-02",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-12-02",
-   "days_until": -1,
-   "status": "open",
-   "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339",
-   "note": "summer analyst, early spring",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-12-02"
-   }
-  },
-  {
    "company": "GoFundMe",
    "last_cycle_posted": "",
    "posted_on": "2026-12-02",
@@ -5361,6 +5323,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-12-02"
+   }
+  },
+  {
+   "company": "Oracle",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-03",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-03",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642",
+   "note": "fall university recruiting",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-03"
    }
   },
   {
@@ -6820,25 +6801,6 @@
    "provenance": {
     "type": "verified-window",
     "url": "https://www.okta.com/company/careers/",
-    "verified_at": "2026-07-21"
-   }
-  },
-  {
-   "company": "Oracle",
-   "last_cycle_posted": "",
-   "posted_on": "",
-   "precision": "month",
-   "rolling": false,
-   "confidence": "window",
-   "source": "known",
-   "expected": "2026-09-01",
-   "days_until": -93,
-   "status": "waiting",
-   "url": "",
-   "note": "fall university recruiting",
-   "provenance": {
-    "type": "verified-window",
-    "url": "https://careers.oracle.com/",
     "verified_at": "2026-07-21"
    }
   },
@@ -9047,6 +9009,25 @@
    }
   },
   {
+   "company": "Relay",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-16",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-16",
+   "days_until": -78,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-16"
+   }
+  },
+  {
    "company": "Rendezvous Robotics",
    "last_cycle_posted": "",
    "posted_on": "2026-09-16",
@@ -9333,6 +9314,25 @@
   },
   {
    "company": "Enova",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-29",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-29",
+   "days_until": -65,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-29"
+   }
+  },
+  {
+   "company": "National Life",
    "last_cycle_posted": "",
    "posted_on": "2026-09-29",
    "precision": "day",
@@ -10128,7 +10128,26 @@
     "cycle": "Summer 2027",
     "observed_on": "2026-11-30"
    }
+  },
+  {
+   "company": "BlackRock",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-02",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-02",
+   "days_until": -1,
+   "status": "dropped",
+   "url": "",
+   "note": "summer analyst, early spring",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-02"
+   }
   }
  ],
- "count": 533
+ "count": 534
 }
