@@ -5,11 +5,19 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-03T18:46:11Z</updated>
+  <updated>2026-12-04T09:56:14Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
   <entry>
+    <id>urn:intern-engine:amazon:amazon:10619681</id>
+    <title>Amazon: Software Engineering Intern</title>
+    <link href="https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern"/>
+    <updated>2026-12-04T09:56:14Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · San Francisco, California, USA · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:greenhouse:cariadinc:5500796008</id>
-    <title>CARIAD: Contract - Intern Engineer, I VLA Triage &amp;  Infrastructure Optimization</title>
+    <title>CARIAD: Contract - Intern Engineer, I VLA Triage &amp;  Infrastructure Optimization / ​No Relocation Assistance, Must Be Able To Start Right Away</title>
     <link href="https://job-boards.greenhouse.io/cariadinc/jobs/5500796008"/>
     <updated>2026-12-03T18:46:11Z</updated>
     <category term="Not stated"/>
@@ -491,17 +499,17 @@
     <id>urn:intern-engine:smartrecruiters:ServiceNow:744000155345689</id>
     <title>ServiceNow: AI Engineering - Software Engineer Internships - Summer 2027 (Masters)</title>
     <link href="https://jobs.smartrecruiters.com/ServiceNow/744000155345689"/>
-    <updated>2026-11-27T04:15:49Z</updated>
+    <updated>2026-12-04T09:56:14Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Santa Clara, CALIFORNIA, United States (Hybrid) · $58.96/hr · Python, Java, LLMs, React, Node.js · H-1B track record: ~849 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Santa Clara, CALIFORNIA, United States (Hybrid) · $58.96/hr · Python, Java, LLMs, React, Node.js · status: closed · H-1B track record: ~849 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:ServiceNow:744000155345889</id>
     <title>ServiceNow: AI Engineering - Assoc Software Engineer Internships - Summer 2027 (Bachelors)</title>
     <link href="https://jobs.smartrecruiters.com/ServiceNow/744000155345889"/>
-    <updated>2026-11-27T04:15:49Z</updated>
+    <updated>2026-12-04T09:56:14Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Santa Clara, CALIFORNIA, United States (Hybrid) · $55.56/hr · Python, Java, LLMs, React, Node.js · H-1B track record: ~849 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Santa Clara, CALIFORNIA, United States (Hybrid) · $55.56/hr · Python, Java, LLMs, React, Node.js · status: closed · H-1B track record: ~849 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:Solidigm:744000147613769</id>
@@ -643,9 +651,9 @@
     <id>urn:intern-engine:greenhouse:airbnb:8360478</id>
     <title>Airbnb: Software Engineering Intern (BS/MS)</title>
     <link href="https://careers.airbnb.com/positions/8360478?gh_jid=8360478"/>
-    <updated>2026-11-27T00:21:55Z</updated>
+    <updated>2026-12-04T09:56:14Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Francisco, California · Java, C++, JavaScript, SQL, Swift · H-1B track record: ~317 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · San Francisco, California · Java, C++, JavaScript, SQL, Swift · status: closed · H-1B track record: ~317 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:andurilindustries:5274037007</id>
@@ -798,13 +806,5 @@
     <updated>2026-11-27T00:21:55Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Newark, CA · Python, C++, PyTorch, TensorFlow, scikit-learn</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lucidmotors:5290925007</id>
-    <title>Lucid Motors: Intern, Software QA Engineer, Infotainment, Summer 2027</title>
-    <link href="https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Newark, CA · Python, Linux</summary>
   </entry>
 </feed>
