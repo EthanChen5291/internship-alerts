@@ -5,15 +5,47 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-04T09:56:14Z</updated>
+  <updated>2026-12-04T18:57:20Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:159301</id>
+    <title>Honeywell: Full Stack Data Engineer (Masters Coop)</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159301"/>
+    <updated>2026-12-04T18:57:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Atlanta, GA, United States · Python, Java, C++</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:podium-automation:6dc6b245-29ff-4ba5-97b9-c7c535426aa8</id>
+    <title>Podium Automation: Software Engineer Intern (Summer 2027)</title>
+    <link href="https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8"/>
+    <updated>2026-12-04T18:57:20Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · New York City · TypeScript, SQL, AWS, Docker, Terraform</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:sonatype:304ed253-5aa5-446d-b644-491cf80d28eb</id>
+    <title>Sonatype: Software Engineer Intern - 2027 Summer 🛂</title>
+    <link href="https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb"/>
+    <updated>2026-12-04T18:57:20Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Atlanta, GA - Hybrid · Python, Java, JavaScript, SQL, Ruby · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:dlhcorporation:5316431007</id>
+    <title>DLH: AI &amp; Technology Support Intern (Job 1552)</title>
+    <link href="https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007"/>
+    <updated>2026-12-04T18:57:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · United States - Remote · $25–$38/hr · Python, Java, JavaScript, LLMs, Flask</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10619681</id>
     <title>Amazon: Software Engineering Intern</title>
     <link href="https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern"/>
     <updated>2026-12-04T09:56:14Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · San Francisco, California, USA · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
+    <summary>7 openings · Not stated · Software · San Francisco, California, USA · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:cariadinc:5500796008</id>
@@ -774,37 +806,5 @@
     <updated>2026-11-27T00:21:55Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Newark, CA · Python, C++, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lucidmotors:5290911007</id>
-    <title>Lucid Motors: Intern, Software Engineer, SDET, Summer 2027</title>
-    <link href="https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Newark, CA · Python</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lucidmotors:5290919007</id>
-    <title>Lucid Motors: Intern, AI &amp; Data (Applied AI/Machine Learning), Summer 2027</title>
-    <link href="https://lucidmotors.com/careers/search/5290919007?gh_jid=5290919007"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Newark, CA · Python, SQL, PyTorch, TensorFlow, scikit-learn</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lucidmotors:5290921007</id>
-    <title>Lucid Motors: Intern, Infotainment Software, Summer 2027</title>
-    <link href="https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Newark, CA · Java, C++, Kotlin, Linux, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lucidmotors:5290923007</id>
-    <title>Lucid Motors: Intern, AI/ML, Vehicle Infotainment, Summer 2027</title>
-    <link href="https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Newark, CA · Python, C++, PyTorch, TensorFlow, scikit-learn</summary>
   </entry>
 </feed>

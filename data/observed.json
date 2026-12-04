@@ -4955,6 +4955,18 @@
     }
    }
   },
+  "podium automation": {
+   "name": "Podium Automation",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-03",
+     "role_ids": [
+      "ashby:podium-automation:6dc6b245-29ff-4ba5-97b9-c7c535426aa8"
+     ],
+     "count": 1
+    }
+   }
+  },
   "poet": {
    "name": "POET",
    "cycles": {
@@ -5145,9 +5157,10 @@
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11266",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11320",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11321",
-      "oracle:ibwujb.fa.ocs.oraclecloud.com:11324"
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11324",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11383"
      ],
-     "count": 9
+     "count": 10
     }
    }
   },
@@ -5958,6 +5971,18 @@
      "role_ids": [
       "lever:solopulseco:00fbde18-a387-4c9f-97d4-77059aec7b56"
      ]
+    }
+   }
+  },
+  "sonatype": {
+   "name": "Sonatype",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-03",
+     "role_ids": [
+      "lever:sonatype:304ed253-5aa5-446d-b644-491cf80d28eb"
+     ],
+     "count": 1
     }
    }
   },
@@ -7114,5 +7139,5 @@
    }
   }
  },
- "updated_at": "2026-12-04T09:56:14Z"
+ "updated_at": "2026-12-04T18:57:20Z"
 }

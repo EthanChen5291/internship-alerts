@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T09:56:14Z",
- "data_as_of": "2026-12-04T09:56:14Z",
- "rendered_at": "2026-12-04T09:56:14Z",
+ "generated_at": "2026-12-04T18:57:20Z",
+ "data_as_of": "2026-12-04T18:57:20Z",
+ "rendered_at": "2026-12-04T18:57:21Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -2222,25 +2222,6 @@
    "status": "open",
    "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009",
    "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-09"
-   }
-  },
-  {
-   "company": "Rocket Lab",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-09",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-09",
-   "days_until": -86,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989722003",
-   "note": "fall opening",
    "provenance": {
     "type": "engine-observed",
     "cycle": "Summer 2027",
@@ -4509,25 +4490,6 @@
    }
   },
   {
-   "company": "Lumbermen's",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-05",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-05",
-   "days_until": -29,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/lumbermens/jobs/5474346008",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-05"
-   }
-  },
-  {
    "company": "NBCUniversal",
    "last_cycle_posted": "",
    "posted_on": "2026-11-05",
@@ -5022,25 +4984,6 @@
    }
   },
   {
-   "company": "Scout Space",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-19",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-19",
-   "days_until": -15,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/scoutspace/jobs/5489231008",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-19"
-   }
-  },
-  {
    "company": "Biohub",
    "last_cycle_posted": "",
    "posted_on": "2026-11-20",
@@ -5243,6 +5186,44 @@
    "status": "open",
    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642",
    "note": "fall university recruiting",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-03"
+   }
+  },
+  {
+   "company": "Podium Automation",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-03",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-03",
+   "days_until": -1,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-03"
+   }
+  },
+  {
+   "company": "Sonatype",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-03",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-03",
+   "days_until": -1,
+   "status": "open",
+   "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb",
+   "note": "",
    "provenance": {
     "type": "engine-observed",
     "cycle": "Summer 2027",
@@ -8477,6 +8458,25 @@
    }
   },
   {
+   "company": "Rocket Lab",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-09",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-09",
+   "days_until": -86,
+   "status": "dropped",
+   "url": "",
+   "note": "fall opening",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-09"
+   }
+  },
+  {
    "company": "Hudl",
    "last_cycle_posted": "",
    "posted_on": "2026-09-10",
@@ -9959,6 +9959,25 @@
    }
   },
   {
+   "company": "Lumbermen's",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-05",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-05",
+   "days_until": -29,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-05"
+   }
+  },
+  {
    "company": "L.L.Bean",
    "last_cycle_posted": "",
    "posted_on": "2026-11-06",
@@ -10092,6 +10111,25 @@
    }
   },
   {
+   "company": "Scout Space",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-19",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-19",
+   "days_until": -15,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-19"
+   }
+  },
+  {
    "company": "Digital Control",
    "last_cycle_posted": "",
    "posted_on": "2026-11-25",
@@ -10149,5 +10187,5 @@
    }
   }
  ],
- "count": 534
+ "count": 536
 }
