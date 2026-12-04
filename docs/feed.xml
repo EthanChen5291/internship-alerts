@@ -8,22 +8,6 @@
   <updated>2026-12-03T18:46:11Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
   <entry>
-    <id>urn:intern-engine:lever:diamondfoundry:dbc873fa-215c-4eaf-b571-49eb34f47a85</id>
-    <title>Diamond Foundry: Front End Engineering Team Intern</title>
-    <link href="https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85"/>
-    <updated>2026-12-03T18:46:11Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Bay Area, California · 35–45 USD/hr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:352642</id>
-    <title>Oracle: OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027</title>
-    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642"/>
-    <updated>2026-12-03T18:46:11Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Nashville, TN, United States · $74.1k–$148.3k/yr · Kubernetes</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:cariadinc:5500796008</id>
     <title>CARIAD: Contract - Intern Engineer, I VLA Triage &amp;  Infrastructure Optimization</title>
     <link href="https://job-boards.greenhouse.io/cariadinc/jobs/5500796008"/>
@@ -46,6 +30,22 @@
     <updated>2026-12-03T18:46:11Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Security · Parsippany, NJ</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:diamondfoundry:dbc873fa-215c-4eaf-b571-49eb34f47a85</id>
+    <title>Diamond Foundry: Front End Engineering Team Intern</title>
+    <link href="https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85"/>
+    <updated>2026-12-03T18:46:11Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Bay Area, California · 35–45 USD/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:352642</id>
+    <title>Oracle: OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027</title>
+    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642"/>
+    <updated>2026-12-03T18:46:11Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Nashville, TN, United States · $74.1k–$148.3k/yr · Kubernetes</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:Solidigm:744000165085689</id>
