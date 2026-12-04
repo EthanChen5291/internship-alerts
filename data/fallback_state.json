@@ -11,9 +11,11 @@
   "simplify:037d751e-e964-4164-ad1e-5cd1b7b6cb57",
   "simplify:04c78092-3f94-4e7e-a5f8-754e0bfa3a4b",
   "simplify:05ba4f72-d516-407f-b16e-f3ebd51a6c1d",
+  "simplify:06372494-a064-40a7-8c24-9ac8b0c381ed",
   "simplify:078a0d59-f760-49ed-85e4-bee8ad39b32e",
   "simplify:08a7b32c-c0ec-4cad-b92b-e6e3c027b7d7",
   "simplify:0b64074c-ffc5-470d-99d6-59384260efd5",
+  "simplify:0bdc204b-b384-47e0-a000-c153b92520c6",
   "simplify:0be8e15f-d658-490f-b69c-70da47baeb51",
   "simplify:0d7de9f1-ab29-4d17-998f-41d56c74b639",
   "simplify:0d7f3334-a2be-4353-86dc-4628c5717a0c",
@@ -73,6 +75,7 @@
   "simplify:4e073760-48f3-439e-ba80-07bb70e5b6de",
   "simplify:4edf0f90-682a-46d8-b1c3-0b640372e7dd",
   "simplify:5083f980-f378-47f2-9737-61eb9fbeeac0",
+  "simplify:56078e96-cea7-4dc4-a285-c79e13e91786",
   "simplify:5a144b1c-3ccb-4181-9154-5f01d4375f68",
   "simplify:5a520635-ec7f-4867-add0-a06b434d8203",
   "simplify:5b58ee77-e8de-4139-8c62-ca2bdc041bb0",
@@ -152,6 +155,7 @@
   "simplify:a9b15888-79e1-4d34-b682-700189ca37f3",
   "simplify:ad11f524-0929-491f-9aaa-55d13ed77160",
   "simplify:aebb523a-9619-4c64-9e37-32778713a349",
+  "simplify:af768959-b110-4ecf-84f3-6c1148591f6b",
   "simplify:af9cd863-b956-4618-a0ec-e4d7d7f8056a",
   "simplify:b0e0dc49-a912-453a-adaa-9778ac12d391",
   "simplify:b2bf07f0-f50a-48d6-ac3b-6772ca6de63a",
@@ -196,10 +200,12 @@
   "simplify:e41fbb04-5d3a-4afb-bf00-859f48e0a2aa",
   "simplify:e4d5b49b-34d0-46d7-9e4a-94eef0443516",
   "simplify:e81af904-d391-49fc-b148-91f9fe6b1c40",
+  "simplify:e9e2ec9c-5503-428a-8e79-a1f6cbd3fedd",
   "simplify:ea8c5ebd-a6c4-49ff-9dac-f3532c41737a",
   "simplify:ee03f6e5-4ee4-4045-9664-e38ffc7617bd",
   "simplify:ee7c7524-9f03-4556-a197-bdf877a10f55",
   "simplify:f00e8399-0777-4e56-b2cb-0fd0631a0655",
+  "simplify:f087940e-a5b0-4548-a6bc-e189b1848910",
   "simplify:f1261251-8510-4ae7-9b97-a5e245799187",
   "simplify:f3ce032f-3da7-469e-99e8-99c6b50ddb73",
   "simplify:f51d810c-dbb6-4276-b0e4-4b178fbd4947",
@@ -209,5 +215,5 @@
   "simplify:f9d7fa44-35cd-4fdf-bec6-b2bcb6eae18d",
   "simplify:fb049a47-cda8-435c-9a40-8bc357652e68"
  ],
- "updated_at": "2026-12-03T18:46:57Z"
+ "updated_at": "2026-12-04T09:56:59Z"
 }
