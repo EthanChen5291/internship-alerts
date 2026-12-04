@@ -77,6 +77,36 @@
   {
    "category": "Software",
    "company": "Amazon",
+   "first_seen_at": "2026-12-04T18:48:09Z",
+   "id": "amazon:amazon:10621266",
+   "location": "San Francisco, California, USA",
+   "season": "Not stated",
+   "title": "Software Engineering Intern",
+   "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern"
+  },
+  {
+   "category": "Software",
+   "company": "Amazon",
+   "first_seen_at": "2026-12-04T18:48:09Z",
+   "id": "amazon:amazon:10621265",
+   "location": "San Francisco, California, USA",
+   "season": "Not stated",
+   "title": "Software Engineering Intern",
+   "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern"
+  },
+  {
+   "category": "Software",
+   "company": "Amazon",
+   "first_seen_at": "2026-12-04T18:48:09Z",
+   "id": "amazon:amazon:10621264",
+   "location": "San Francisco, California, USA",
+   "season": "Not stated",
+   "title": "Software Engineering Intern",
+   "url": "https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern"
+  },
+  {
+   "category": "Software",
+   "company": "Amazon",
    "first_seen_at": "2026-12-04T18:42:55Z",
    "id": "amazon:amazon:10621263",
    "location": "San Francisco, California, USA",
@@ -186,6 +216,9 @@
   "amazon:amazon:10619681",
   "amazon:amazon:10621262",
   "amazon:amazon:10621263",
+  "amazon:amazon:10621264",
+  "amazon:amazon:10621265",
+  "amazon:amazon:10621266",
   "ashby:notion:27090d0f-07d3-419b-adaa-837b5e22f947",
   "ashby:notion:3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
   "ashby:notion:43ffba97-b64a-4c6a-ac13-c803253c9413",
@@ -258,5 +291,5 @@
   "smartrecruiters:ServiceNow:744000161594249",
   "smartrecruiters:ServiceNow:744000162827365"
  ],
- "updated_at": "2026-12-04T18:42:55Z"
+ "updated_at": "2026-12-04T18:48:09Z"
 }
