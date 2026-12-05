@@ -5,15 +5,39 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-04T18:57:20Z</updated>
+  <updated>2026-12-05T01:51:09Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
   <entry>
-    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:159301</id>
-    <title>Honeywell: Full Stack Data Engineer (Masters Coop)</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159301"/>
-    <updated>2026-12-04T18:57:20Z</updated>
+    <id>urn:intern-engine:ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e</id>
+    <title>Starfish Space: Software Engineering Intern 🇺🇸</title>
+    <link href="https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e"/>
+    <updated>2026-12-05T01:51:09Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Tukwila, Washington · $1.2K – $1.4K per week • Multiple Ranges · Python, C++ · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:gelbergroup:4734092006</id>
+    <title>Gelber Group: Infrastructure Internship (Part-Time School Year / 2027 Graduation)</title>
+    <link href="https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006"/>
+    <updated>2026-12-05T01:51:09Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Chicago, IL · $25/hr · Linux</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:pipersandler:/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805</id>
+    <title>Piper Sandler: 2027 Summer Internship Program – AI &amp; Data Engineering</title>
+    <link href="https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805"/>
+    <updated>2026-12-05T01:51:09Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Minneapolis, MN - HQ</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:usafacts:4532708009</id>
+    <title>USAFacts: Graduate Research &amp; Data Analyst Intern</title>
+    <link href="https://job-boards.greenhouse.io/usafacts/jobs/4532708009"/>
+    <updated>2026-12-05T01:51:09Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Atlanta, GA, United States · Python, Java, C++</summary>
+    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · $33/hr · Python, SQL</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:podium-automation:6dc6b245-29ff-4ba5-97b9-c7c535426aa8</id>
@@ -24,6 +48,14 @@
     <summary>Summer 2027 · Software · New York City · TypeScript, SQL, AWS, Docker, Terraform</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:greenhouse:dlhcorporation:5316431007</id>
+    <title>DLH: AI &amp; Technology Support Intern (Job 1552)</title>
+    <link href="https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007"/>
+    <updated>2026-12-04T18:57:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · United States - Remote · $25–$38/hr · Python, Java, JavaScript, LLMs, Flask</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:lever:sonatype:304ed253-5aa5-446d-b644-491cf80d28eb</id>
     <title>Sonatype: Software Engineer Intern - 2027 Summer 🛂</title>
     <link href="https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb"/>
@@ -32,12 +64,12 @@
     <summary>Summer 2027 · Software · Atlanta, GA - Hybrid · Python, Java, JavaScript, SQL, Ruby · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:dlhcorporation:5316431007</id>
-    <title>DLH: AI &amp; Technology Support Intern (Job 1552)</title>
-    <link href="https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007"/>
+    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:159301</id>
+    <title>Honeywell: Full Stack Data Engineer (Masters Coop)</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159301"/>
     <updated>2026-12-04T18:57:20Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · United States - Remote · $25–$38/hr · Python, Java, JavaScript, LLMs, Flask</summary>
+    <summary>Not stated · Data &amp; ML/AI · Atlanta, GA, United States · Python, Java, C++</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10619681</id>
@@ -49,7 +81,7 @@
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:cariadinc:5500796008</id>
-    <title>CARIAD: Contract - Intern Engineer, I VLA Triage &amp;  Infrastructure Optimization / ​No Relocation Assistance, Must Be Able To Start Right Away</title>
+    <title>CARIAD: Contract - Intern Engineer I, VLA Triage &amp;  Infrastructure Optimization / ​No Relocation Assistance, Must Be Able To Start Right Away</title>
     <link href="https://job-boards.greenhouse.io/cariadinc/jobs/5500796008"/>
     <updated>2026-12-03T18:46:11Z</updated>
     <category term="Not stated"/>
@@ -774,37 +806,5 @@
     <updated>2026-11-27T00:21:55Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Security · Hybrid - New York, NY · Python, LLMs, AWS, Git · H-1B track record: ~291 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:cssmerge:8963704002</id>
-    <title>Atoms: Software Engineering Intern - 2027 Summer Term</title>
-    <link href="https://job-boards.greenhouse.io/cssmerge/jobs/8963704002"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Francisco, CA · $70/hr · Python, Java, C++, Kotlin, Ruby</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:galaxydigitalservices:6265138004</id>
-    <title>Galaxy: 2027 Site Reliability Engineer Intern-Afton, Texas</title>
-    <link href="https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6265138004"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Afton, Texas</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:heartflowinc:6263395004</id>
-    <title>HeartFlow: Platform Engineering Intern (Summer 2027)</title>
-    <link href="https://job-boards.greenhouse.io/heartflowinc/jobs/6263395004"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Francisco, California · Kubernetes, Docker, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lucidmotors:5290904007</id>
-    <title>Lucid Motors: Intern, Embedded Software, Summer 2027</title>
-    <link href="https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Newark, CA · Python, C++, Git</summary>
   </entry>
 </feed>

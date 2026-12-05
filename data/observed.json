@@ -2523,6 +2523,18 @@
     }
    }
   },
+  "gelber group": {
+   "name": "Gelber Group",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-04",
+     "role_ids": [
+      "greenhouse:gelbergroup:4734092006"
+     ],
+     "count": 1
+    }
+   }
+  },
   "gemini": {
    "name": "Gemini",
    "cycles": {
@@ -4919,6 +4931,18 @@
     }
    }
   },
+  "piper sandler": {
+   "name": "Piper Sandler",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-03",
+     "role_ids": [
+      "workday:pipersandler:/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805"
+     ],
+     "count": 1
+    }
+   }
+  },
   "pivotal software": {
    "name": "Pivotal Software",
    "cycles": {
@@ -6065,6 +6089,18 @@
     }
    }
   },
+  "starfish space": {
+   "name": "Starfish Space",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-05",
+     "role_ids": [
+      "ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e"
+     ],
+     "count": 1
+    }
+   }
+  },
   "state affairs": {
    "name": "State Affairs",
    "cycles": {
@@ -7139,5 +7175,5 @@
    }
   }
  },
- "updated_at": "2026-12-04T18:57:20Z"
+ "updated_at": "2026-12-05T01:51:09Z"
 }
