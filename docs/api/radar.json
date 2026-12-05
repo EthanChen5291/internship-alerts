@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-05T01:51:09Z",
- "data_as_of": "2026-12-05T01:51:09Z",
- "rendered_at": "2026-12-05T01:51:10Z",
+ "generated_at": "2026-12-05T10:32:11Z",
+ "data_as_of": "2026-12-05T10:32:11Z",
+ "rendered_at": "2026-12-05T10:32:11Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -2316,25 +2316,6 @@
    "days_until": -86,
    "status": "open",
    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010738",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-10"
-   }
-  },
-  {
-   "company": "National Information Solutions Cooperative (NISC)",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-10",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-10",
-   "days_until": -86,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/testnisc/jobs/8191898",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -5000,25 +4981,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-24"
-   }
-  },
-  {
-   "company": "Cantor Fitzgerald",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-25",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-25",
-   "days_until": -10,
-   "status": "open",
-   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250631",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-25"
    }
   },
   {
@@ -8534,6 +8496,25 @@
    }
   },
   {
+   "company": "National Information Solutions Cooperative (NISC)",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-10",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-10",
+   "days_until": -86,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-10"
+   }
+  },
+  {
    "company": "SEP",
    "last_cycle_posted": "",
    "posted_on": "2026-09-10",
@@ -10184,6 +10165,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-19"
+   }
+  },
+  {
+   "company": "Cantor Fitzgerald",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-25",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-25",
+   "days_until": -10,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-25"
    }
   },
   {

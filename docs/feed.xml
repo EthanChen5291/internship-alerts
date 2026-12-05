@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-05T01:51:09Z</updated>
+  <updated>2026-12-05T10:32:11Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
   <entry>
     <id>urn:intern-engine:ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e</id>
@@ -24,20 +24,20 @@
     <summary>Summer 2027 · Software · Chicago, IL · $25/hr · Linux</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:pipersandler:/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805</id>
-    <title>Piper Sandler: 2027 Summer Internship Program – AI &amp; Data Engineering</title>
-    <link href="https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805"/>
-    <updated>2026-12-05T01:51:09Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Minneapolis, MN - HQ</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:usafacts:4532708009</id>
     <title>USAFacts: Graduate Research &amp; Data Analyst Intern</title>
     <link href="https://job-boards.greenhouse.io/usafacts/jobs/4532708009"/>
     <updated>2026-12-05T01:51:09Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · $33/hr · Python, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:pipersandler:/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805</id>
+    <title>Piper Sandler: 2027 Summer Internship Program – AI &amp; Data Engineering</title>
+    <link href="https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805"/>
+    <updated>2026-12-05T01:51:09Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Minneapolis, MN - HQ</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:podium-automation:6dc6b245-29ff-4ba5-97b9-c7c535426aa8</id>
