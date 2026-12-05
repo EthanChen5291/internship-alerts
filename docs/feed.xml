@@ -5,8 +5,64 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-05T10:32:11Z</updated>
+  <updated>2026-12-05T18:55:52Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:ashby:rescale:c89075b5-eee3-4fbd-b104-ac25ae26e4d3</id>
+    <title>Rescale: Intern - Agentic AI Solutions</title>
+    <link href="https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3"/>
+    <updated>2026-12-05T18:55:52Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $41.73 per hour · H-1B track record: ~13 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:rescale:bd05ed91-5452-4e83-8698-f1445aa50912</id>
+    <title>Rescale: Intern - Software Engineer, AI</title>
+    <link href="https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912"/>
+    <updated>2026-12-05T18:55:52Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $48.45 · Python, Java · H-1B track record: ~13 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:sevenresearch:5503416008</id>
+    <title>Seven Research: Machine Learning Engineer - Summer Intern</title>
+    <link href="https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008"/>
+    <updated>2026-12-05T18:55:52Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · New York</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:tactilemedical:4530529009</id>
+    <title>Tactile Medical: Salesforce Software Engineer Intern</title>
+    <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009"/>
+    <updated>2026-12-05T18:55:52Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Minneapolis, Minnesota · $24/hr · Python, Java, C#, JavaScript, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:terrapowerllc:4535287009</id>
+    <title>TerraPower: AI Developer Intern - Finance</title>
+    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"/>
+    <updated>2026-12-05T18:55:52Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:terrapowerllc:4535157009</id>
+    <title>TerraPower: AI Developer Intern - HR Technology &amp; Workforce Intelligence</title>
+    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009"/>
+    <updated>2026-12-05T18:55:52Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:terrapowerllc:4535321009</id>
+    <title>TerraPower: Digital Twin Developer Intern</title>
+    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009"/>
+    <updated>2026-12-05T18:55:52Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Bellevue, WA · Python, React</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e</id>
     <title>Starfish Space: Software Engineering Intern 🇺🇸</title>
@@ -499,65 +555,65 @@
     <id>urn:intern-engine:smartrecruiters:NBCUniversal3:744000160639019</id>
     <title>NBCUniversal: Universal Television Entertainment Production, Development &amp; Programming Internships – Summer 2027 🛂</title>
     <link href="https://jobs.smartrecruiters.com/NBCUniversal3/744000160639019"/>
-    <updated>2026-11-27T04:15:49Z</updated>
+    <updated>2026-12-05T18:55:52Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Universal City, CA, United States · sponsorship: no-sponsorship</summary>
+    <summary>Summer 2027 · Software · Universal City, CA, United States · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:NBCUniversal3:744000160639069</id>
     <title>NBCUniversal: Universal Television Entertainment Production, Development &amp; Programming Internships – Summer 2027 🛂</title>
     <link href="https://jobs.smartrecruiters.com/NBCUniversal3/744000160639069"/>
-    <updated>2026-11-27T04:15:49Z</updated>
+    <updated>2026-12-05T18:55:52Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York, NY, United States · sponsorship: no-sponsorship</summary>
+    <summary>Summer 2027 · Software · New York, NY, United States · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:NBCUniversal3:744000160649935</id>
     <title>NBCUniversal: Media Tech: Data, AI &amp; Machine Learning Internships – Summer 2027 🛂</title>
     <link href="https://jobs.smartrecruiters.com/NBCUniversal3/744000160649935"/>
-    <updated>2026-11-27T04:15:49Z</updated>
+    <updated>2026-12-05T18:55:52Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Universal City, CA, United States · Python, SQL, Git, Snowflake · sponsorship: no-sponsorship</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Universal City, CA, United States · Python, SQL, Git, Snowflake · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:NBCUniversal3:744000160650767</id>
     <title>NBCUniversal: Media Tech: Data, AI &amp; Machine Learning Internships – Summer 2027 🛂</title>
     <link href="https://jobs.smartrecruiters.com/NBCUniversal3/744000160650767"/>
-    <updated>2026-11-27T04:15:49Z</updated>
+    <updated>2026-12-05T18:55:52Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · New York, NY, United States · Python, SQL, Pandas, Git, Snowflake · sponsorship: no-sponsorship</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · New York, NY, United States · Python, SQL, Pandas, Git, Snowflake · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:NBCUniversal3:744000160654878</id>
     <title>NBCUniversal: Media Tech: Cybersecurity, Governance &amp; Security Engineering Internships – Summer 2027 🛂</title>
     <link href="https://jobs.smartrecruiters.com/NBCUniversal3/744000160654878"/>
-    <updated>2026-11-27T04:15:49Z</updated>
+    <updated>2026-12-05T18:55:52Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · New York, NY, United States · LLMs, AWS, GCP, Azure, Terraform · sponsorship: no-sponsorship</summary>
+    <summary>Summer 2027 · Security · New York, NY, United States · LLMs, AWS, GCP, Azure, Terraform · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:NBCUniversal3:744000160659459</id>
     <title>NBCUniversal: Software Engineering Internships – Summer 2027 🛂</title>
     <link href="https://jobs.smartrecruiters.com/NBCUniversal3/744000160659459"/>
-    <updated>2026-11-27T04:15:49Z</updated>
+    <updated>2026-12-05T18:55:52Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York, NY, United States · Python, Java, Go, JavaScript, LLMs · sponsorship: no-sponsorship</summary>
+    <summary>Summer 2027 · Software · New York, NY, United States · Python, Java, Go, JavaScript, LLMs · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:NBCUniversal3:744000161179529</id>
     <title>NBCUniversal: Software Engineering Internships – Summer 2027 🛂</title>
     <link href="https://jobs.smartrecruiters.com/NBCUniversal3/744000161179529"/>
-    <updated>2026-11-27T04:15:49Z</updated>
+    <updated>2026-12-05T18:55:52Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Universal City, CA, United States · sponsorship: no-sponsorship</summary>
+    <summary>Summer 2027 · Software · Universal City, CA, United States · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:NBCUniversal3:744000162407064</id>
     <title>NBCUniversal: NBC Sports Programming Internships – Summer 2027 🛂</title>
     <link href="https://jobs.smartrecruiters.com/NBCUniversal3/744000162407064"/>
-    <updated>2026-11-27T04:15:49Z</updated>
+    <updated>2026-12-05T18:55:52Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Stamford, CT, United States · sponsorship: no-sponsorship</summary>
+    <summary>Summer 2027 · Software · Stamford, CT, United States · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:ServiceNow:744000155345689</id>
@@ -750,61 +806,5 @@
     <updated>2026-11-27T00:21:55Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Raleigh, NC · H-1B track record: ~18 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:bandwidth:8414440</id>
-    <title>Bandwidth: Software Engineer Intern (Numbers) - Summer 2027</title>
-    <link href="https://job-boards.greenhouse.io/bandwidth/jobs/8414440"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Raleigh, NC · Java, AWS, Kubernetes · H-1B track record: ~18 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:bandwidth:8414444</id>
-    <title>Bandwidth: Software Engineer Intern (Voice) - Summer 2027</title>
-    <link href="https://job-boards.greenhouse.io/bandwidth/jobs/8414444"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Raleigh, NC · Java, AWS, Git · H-1B track record: ~18 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:bandwidth:8414448</id>
-    <title>Bandwidth: Software Engineer Intern (Accounts) - Summer 2027</title>
-    <link href="https://job-boards.greenhouse.io/bandwidth/jobs/8414448"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Raleigh, NC · Python, Java, TypeScript, JavaScript, React · H-1B track record: ~18 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:bandwidth:8414452</id>
-    <title>Bandwidth: Software Engineer Intern (Billing) - Summer 2027</title>
-    <link href="https://job-boards.greenhouse.io/bandwidth/jobs/8414452"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Raleigh, NC · Java, SQL, AWS, Terraform, Git · H-1B track record: ~18 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:biohub:8400682</id>
-    <title>Biohub: AI Research Scientist Intern 🛂</title>
-    <link href="https://job-boards.greenhouse.io/biohub/jobs/8400682"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · New York, NY (Hybrid); Redwood City, CA (Hybrid) · $64.42–$88.32/hr · PyTorch · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:capitaltg:5281563007</id>
-    <title>Capital Technology Group: Summer Internship - Software Development</title>
-    <link href="https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Hybrid (Silver Spring, MD) · Python, Java, JavaScript, LLMs, React</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:coinbase:8415869</id>
-    <title>Coinbase: Security Engineer Intern</title>
-    <link href="https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Hybrid - New York, NY · Python, LLMs, AWS, Git · H-1B track record: ~291 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
