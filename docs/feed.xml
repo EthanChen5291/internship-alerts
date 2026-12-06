@@ -5,16 +5,8 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-05T18:55:52Z</updated>
+  <updated>2026-12-06T00:54:46Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
-  <entry>
-    <id>urn:intern-engine:ashby:rescale:c89075b5-eee3-4fbd-b104-ac25ae26e4d3</id>
-    <title>Rescale: Intern - Agentic AI Solutions</title>
-    <link href="https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3"/>
-    <updated>2026-12-05T18:55:52Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $41.73 per hour · H-1B track record: ~13 approvals (FY2022–2023)</summary>
-  </entry>
   <entry>
     <id>urn:intern-engine:ashby:rescale:bd05ed91-5452-4e83-8698-f1445aa50912</id>
     <title>Rescale: Intern - Software Engineer, AI</title>
@@ -22,6 +14,14 @@
     <updated>2026-12-05T18:55:52Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $48.45 · Python, Java · H-1B track record: ~13 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:rescale:c89075b5-eee3-4fbd-b104-ac25ae26e4d3</id>
+    <title>Rescale: Intern - Agentic AI Solutions</title>
+    <link href="https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3"/>
+    <updated>2026-12-05T18:55:52Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $41.73 per hour · H-1B track record: ~13 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:sevenresearch:5503416008</id>
@@ -40,17 +40,17 @@
     <summary>Summer 2027 · Software · Minneapolis, Minnesota · $24/hr · Python, Java, C#, JavaScript, SQL</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:terrapowerllc:4535287009</id>
-    <title>TerraPower: AI Developer Intern - Finance</title>
-    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"/>
+    <id>urn:intern-engine:greenhouse:terrapowerllc:4535157009</id>
+    <title>TerraPower: AI Developer Intern - HR Technology &amp; Workforce Intelligence</title>
+    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009"/>
     <updated>2026-12-05T18:55:52Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:terrapowerllc:4535157009</id>
-    <title>TerraPower: AI Developer Intern - HR Technology &amp; Workforce Intelligence</title>
-    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009"/>
+    <id>urn:intern-engine:greenhouse:terrapowerllc:4535287009</id>
+    <title>TerraPower: AI Developer Intern - Finance</title>
+    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"/>
     <updated>2026-12-05T18:55:52Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
@@ -93,7 +93,7 @@
     <link href="https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805"/>
     <updated>2026-12-05T01:51:09Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Minneapolis, MN - HQ</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Minneapolis, MN - HQ · $21/hr · Python, SQL, LLMs, AWS, GCP</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:podium-automation:6dc6b245-29ff-4ba5-97b9-c7c535426aa8</id>
@@ -731,17 +731,17 @@
     <id>urn:intern-engine:ashby:rhoda-ai:2de33083-782f-489e-9b91-f40761a36bf4</id>
     <title>Rhoda AI: Software Engineer Intern, Inference</title>
     <link href="https://jobs.ashbyhq.com/rhoda-ai/2de33083-782f-489e-9b91-f40761a36bf4"/>
-    <updated>2026-11-27T00:21:55Z</updated>
+    <updated>2026-12-06T00:53:15Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · Sunnyvale, CA · Python, C++, PyTorch, CUDA</summary>
+    <summary>Not stated · Software · Sunnyvale, CA · Python, C++, PyTorch, CUDA · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:rhoda-ai:9a57c8ff-dd2b-4547-a46a-44658a699ba5</id>
     <title>Rhoda AI: Software Engineer Intern, Rhoda Platform</title>
     <link href="https://jobs.ashbyhq.com/rhoda-ai/9a57c8ff-dd2b-4547-a46a-44658a699ba5"/>
-    <updated>2026-11-27T00:21:55Z</updated>
+    <updated>2026-12-06T00:53:15Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · Sunnyvale, CA · $40 – $50 per hour · Python, C++, Go, Rust, AWS</summary>
+    <summary>Not stated · Software · Sunnyvale, CA · $40 – $50 per hour · Python, C++, Go, Rust, AWS · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:shield:2d4c1eef-2569-46e1-9924-23588d5c5e86</id>
