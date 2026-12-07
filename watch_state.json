@@ -75,6 +75,16 @@
  ],
  "recent": [
   {
+   "category": "Data & ML/AI",
+   "company": "Pinterest",
+   "first_seen_at": "2026-12-07T17:53:42Z",
+   "id": "greenhouse:pinterest:8443043",
+   "location": "San Francisco, CA, US; Seattle, WA, US",
+   "season": "Not stated",
+   "title": "Software Engineer Intern, AI Enablement (USA)",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043"
+  },
+  {
    "category": "Software",
    "company": "Amazon",
    "first_seen_at": "2026-12-04T18:48:09Z",
@@ -250,6 +260,7 @@
   "greenhouse:mongodb:8346138",
   "greenhouse:pinterest:7838577",
   "greenhouse:pinterest:8138090",
+  "greenhouse:pinterest:8443043",
   "greenhouse:robinhood:8417735",
   "greenhouse:scaleai:4730845005",
   "greenhouse:scaleai:4735665005",
@@ -291,5 +302,5 @@
   "smartrecruiters:ServiceNow:744000161594249",
   "smartrecruiters:ServiceNow:744000162827365"
  ],
- "updated_at": "2026-12-07T16:54:24Z"
+ "updated_at": "2026-12-07T17:53:42Z"
 }
