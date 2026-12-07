@@ -1,40 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "smartrecruiters:BoschGroup:744000165828909",
-      "greenhouse:duolingo:8974248002",
-      "greenhouse:duolingo:8974212002",
-      "greenhouse:duolingo:8974266002",
-      "greenhouse:grvty:4538647009",
-      "greenhouse:heartflowinc:6279609004",
-      "greenhouse:heartflowinc:6282222004",
-      "greenhouse:icapitalnetwork:8958678002",
-      "smartrecruiters:Intuitive:744000165830379",
-      "greenhouse:pinterest:8443043"
-    ],
-    "telegram": [
-      "smartrecruiters:BoschGroup:744000165828909",
-      "greenhouse:duolingo:8974248002",
-      "greenhouse:duolingo:8974212002",
-      "greenhouse:duolingo:8974266002",
-      "greenhouse:grvty:4538647009",
-      "greenhouse:heartflowinc:6279609004",
-      "greenhouse:heartflowinc:6282222004",
-      "greenhouse:icapitalnetwork:8958678002",
-      "smartrecruiters:Intuitive:744000165830379",
-      "greenhouse:pinterest:8443043"
-    ],
-    "personal_email": [
-      "smartrecruiters:BoschGroup:744000165828909",
-      "greenhouse:duolingo:8974248002",
-      "greenhouse:duolingo:8974212002",
-      "greenhouse:duolingo:8974266002",
-      "greenhouse:grvty:4538647009",
-      "greenhouse:heartflowinc:6279609004",
-      "greenhouse:heartflowinc:6282222004",
-      "greenhouse:icapitalnetwork:8958678002",
-      "smartrecruiters:Intuitive:744000165830379",
-      "greenhouse:pinterest:8443043"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
