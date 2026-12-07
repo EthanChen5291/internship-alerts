@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T00:06:55Z",
- "data_as_of": "2026-12-07T00:06:55Z",
- "rendered_at": "2026-12-07T00:06:56Z",
+ "generated_at": "2026-12-07T07:54:30Z",
+ "data_as_of": "2026-12-07T07:54:30Z",
+ "rendered_at": "2026-12-07T07:54:30Z",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "h1b_window": "FY2022–2023",
- "count": 1028,
+ "count": 1027,
  "jobs": [
   {
    "id": "greenhouse:sevenresearch:5503416008",
@@ -24236,36 +24236,6 @@
    "underclass_audience": null,
    "source": "workable",
    "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "workday:directsupply:/job/Milwaukee-WI/AI-Engineer-Intern_REQ-2026-2553",
-   "company": "Direct Supply",
-   "title": "AI Engineer Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Data & ML/AI",
-   "location": "Milwaukee, WI",
-   "url": "https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/AI-Engineer-Intern_REQ-2026-2553",
-   "posted_at": "2026-09-04T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-09-04T16:31:29Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "React",
-    "Node.js",
-    "AWS"
-   ],
-   "class_year": null,
-   "underclass_program_key": null,
-   "underclass_program": null,
-   "underclass_audience": null,
-   "source": "workday",
-   "h1b_approvals": 11,
    "program": "Internship",
    "remote": false
   },
