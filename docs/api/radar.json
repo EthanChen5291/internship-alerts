@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T07:54:30Z",
- "data_as_of": "2026-12-07T07:54:30Z",
- "rendered_at": "2026-12-07T07:54:30Z",
+ "generated_at": "2026-12-07T21:44:50Z",
+ "data_as_of": "2026-12-07T21:44:50Z",
+ "rendered_at": "2026-12-07T21:44:51Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -3768,25 +3768,6 @@
    }
   },
   {
-   "company": "Patreon",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-19",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-19",
-   "days_until": -49,
-   "status": "open",
-   "url": "https://jobs.ashbyhq.com/patreon/cefe07ab-ba4f-48cc-86b9-a88b1859a95c",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-19"
-   }
-  },
-  {
    "company": "Zebra Technologies",
    "last_cycle_posted": "",
    "posted_on": "2026-10-19",
@@ -5209,6 +5190,44 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-12-05"
+   }
+  },
+  {
+   "company": "Duolingo",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-07",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-07",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-07"
+   }
+  },
+  {
+   "company": "iCapital Network",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-07",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-07",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-07"
    }
   },
   {
@@ -9693,6 +9712,25 @@
    }
   },
   {
+   "company": "Patreon",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-19",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-19",
+   "days_until": -49,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-19"
+   }
+  },
+  {
    "company": "Berkshire Hathaway Energy",
    "last_cycle_posted": "",
    "posted_on": "2026-10-20",
@@ -10263,5 +10301,5 @@
    }
   }
  ],
- "count": 540
+ "count": 542
 }

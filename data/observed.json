@@ -2062,6 +2062,20 @@
     }
    }
   },
+  "duolingo": {
+   "name": "Duolingo",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-07",
+     "role_ids": [
+      "greenhouse:duolingo:8974212002",
+      "greenhouse:duolingo:8974248002",
+      "greenhouse:duolingo:8974266002"
+     ],
+     "count": 3
+    }
+   }
+  },
   "dv trading": {
    "name": "DV Trading",
    "cycles": {
@@ -2889,9 +2903,11 @@
     "Summer 2027": {
      "first_posted": "2026-11-19",
      "role_ids": [
-      "greenhouse:heartflowinc:6263395004"
+      "greenhouse:heartflowinc:6263395004",
+      "greenhouse:heartflowinc:6279609004",
+      "greenhouse:heartflowinc:6282222004"
      ],
-     "count": 1
+     "count": 3
     }
    }
   },
@@ -3178,6 +3194,18 @@
      "first_posted": "2026-09-11",
      "role_ids": [
       "ashby:ibotta:3130669e-16aa-4f63-834d-b83571c8d269"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "icapital network": {
+   "name": "iCapital Network",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-07",
+     "role_ids": [
+      "greenhouse:icapitalnetwork:8958678002"
      ],
      "count": 1
     }
@@ -4925,9 +4953,10 @@
      "first_posted": "2026-10-01",
      "role_ids": [
       "greenhouse:pinterest:7838577",
-      "greenhouse:pinterest:8138090"
+      "greenhouse:pinterest:8138090",
+      "greenhouse:pinterest:8443043"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -7187,5 +7216,5 @@
    }
   }
  },
- "updated_at": "2026-12-07T07:54:30Z"
+ "updated_at": "2026-12-07T21:44:50Z"
 }
