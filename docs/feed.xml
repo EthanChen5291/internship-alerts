@@ -5,23 +5,71 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-07T21:44:50Z</updated>
+  <updated>2026-12-08T07:41:31Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000165828909</id>
-    <title>Bosch: AI for Embedded System Intern</title>
-    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000165828909"/>
-    <updated>2026-12-07T21:44:50Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Pittsburgh, PA, United States · Python, C++, LLMs · H-1B track record: ~188 approvals (FY2022–2023)</summary>
+    <id>urn:intern-engine:ashby:g2:95a9509c-ef18-4386-af96-f9ba88eb8537</id>
+    <title>G2: AI Engineering Intern</title>
+    <link href="https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537"/>
+    <updated>2026-12-08T07:41:31Z</updated>
+    <category term="Winter 2027"/>
+    <summary>Winter 2027 · Data &amp; ML/AI · Chicago, IL · $24 per hour · Python, TypeScript, JavaScript, SQL, LLMs · status: closed</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:duolingo:8974248002</id>
-    <title>Duolingo: Creative Technology, Thrive Intern</title>
-    <link href="https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002"/>
-    <updated>2026-12-07T21:44:50Z</updated>
+    <id>urn:intern-engine:lever:woven-by-toyota:11749443-9b77-4ab9-8f88-3a60a73fcbcd</id>
+    <title>Woven: Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)</title>
+    <link href="https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd"/>
+    <updated>2026-12-08T07:41:31Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Palo Alto, CA · $30–$55/hr · Python, PyTorch, Computer Vision</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1</id>
+    <title>Copart: Software Engineering Intern</title>
+    <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1"/>
+    <updated>2026-12-08T07:41:31Z</updated>
+    <category term="Not stated"/>
+    <summary>2 openings · Not stated · Software · Dallas, TX - Headquarters · Java, JavaScript, SQL, HTML/CSS, Spring · H-1B track record: ~83 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:samsungsemiconductor:8227801003</id>
+    <title>Samsung: Intern, Generative AI Software Engineer</title>
+    <link href="https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003"/>
+    <updated>2026-12-08T07:41:31Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · San Jose, California, United States · LLMs, Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:nc:/job/Wake-County-NC/Energy---Infrastructure-Intern_JR-129893</id>
+    <title>State of North Carolina: Energy &amp; Infrastructure Intern</title>
+    <link href="https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Energy---Infrastructure-Intern_JR-129893"/>
+    <updated>2026-12-08T07:41:31Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Other · Pittsburgh, PA · H-1B track record: ~22 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Wake County, NC</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:tapestry:/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950</id>
+    <title>Tapestry: Data Analyst Intern</title>
+    <link href="https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950"/>
+    <updated>2026-12-08T07:41:31Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Jacksonville, Florida, USA (Jacksonville) · $20/hr · Python, SQL, Tableau · H-1B track record: ~52 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:trace3:8460690</id>
+    <title>Trace3: Software Engineer Intern 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690"/>
+    <updated>2026-12-08T07:41:31Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Colorado Springs, CO · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:xpengmotors:8975276002</id>
+    <title>XPENG Motors: Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL</title>
+    <link href="https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002"/>
+    <updated>2026-12-08T07:41:31Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Santa Clara, CA · PyTorch, LLMs</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:duolingo:8974212002</id>
@@ -30,6 +78,14 @@
     <updated>2026-12-07T21:44:50Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Other · Detroit, MI · H-1B track record: ~22 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:duolingo:8974248002</id>
+    <title>Duolingo: Creative Technology, Thrive Intern</title>
+    <link href="https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002"/>
+    <updated>2026-12-07T21:44:50Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Other · Pittsburgh, PA · H-1B track record: ~22 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:duolingo:8974266002</id>
@@ -72,20 +128,28 @@
     <summary>Summer 2027 · Software · New York, New York, United States · $55/hr · AWS, Kubernetes, Terraform, Git · sponsorship: no-sponsorship · H-1B track record: ~11 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:Intuitive:744000165830379</id>
-    <title>Intuitive Surgical: Computer Vision Engineering Intern</title>
-    <link href="https://jobs.smartrecruiters.com/Intuitive/744000165830379"/>
-    <updated>2026-12-07T21:44:50Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States (Remote) · Computer Vision, Python, C++, PyTorch · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:pinterest:8443043</id>
     <title>Pinterest: Software Engineer Intern, AI Enablement (USA) 🛂</title>
     <link href="https://www.pinterestcareers.com/jobs/?gh_jid=8443043"/>
     <updated>2026-12-07T21:44:50Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA, US; Seattle, WA, US · Python, Java, C++, TypeScript, JavaScript · sponsorship: no-sponsorship · H-1B track record: ~343 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000165828909</id>
+    <title>Bosch: AI for Embedded System Intern</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000165828909"/>
+    <updated>2026-12-07T21:44:50Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Pittsburgh, PA, United States · Python, C++, LLMs · H-1B track record: ~188 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000165830379</id>
+    <title>Intuitive Surgical: Computer Vision Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000165830379"/>
+    <updated>2026-12-07T21:44:50Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States (Remote) · Computer Vision, Python, C++, PyTorch · H-1B track record: ~14 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:rescale:bd05ed91-5452-4e83-8698-f1445aa50912</id>
@@ -219,9 +283,9 @@
     <id>urn:intern-engine:greenhouse:cariadinc:5500796008</id>
     <title>CARIAD: Contract - Intern Engineer I, VLA Triage &amp;  Infrastructure Optimization / ​No Relocation Assistance, Must Be Able To Start Right Away</title>
     <link href="https://job-boards.greenhouse.io/cariadinc/jobs/5500796008"/>
-    <updated>2026-12-03T18:46:11Z</updated>
+    <updated>2026-12-08T07:41:31Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · Mountain View, CA · Python, C++, PyTorch, Linux, Git</summary>
+    <summary>Not stated · Software · Mountain View, CA · Python, C++, PyTorch, Linux, Git · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:gofundme:8380406</id>
@@ -379,9 +443,9 @@
     <id>urn:intern-engine:greenhouse:zyngaearlycareers:6255473004</id>
     <title>Zynga: AI Production Intern</title>
     <link href="https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255473004"/>
-    <updated>2026-12-02T16:45:20Z</updated>
+    <updated>2026-12-08T07:41:31Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Austin, TX; New York, NY · $37–$45/hr · H-1B track record: ~26 approvals (FY2022–2023)</summary>
+    <summary>Not stated · Data &amp; ML/AI · Austin, TX; New York, NY · $37–$45/hr · status: closed · H-1B track record: ~26 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:Intuitive:744000164668000</id>
@@ -483,9 +547,9 @@
     <id>urn:intern-engine:greenhouse:gusto:8415853</id>
     <title>Gusto: Software Engineer Internship (Summer 2027)</title>
     <link href="https://job-boards.greenhouse.io/gusto/jobs/8415853"/>
-    <updated>2026-12-01T03:04:45Z</updated>
+    <updated>2026-12-08T07:41:31Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York, NY - Hybrid; San Francisco, CA - Hybrid · $58.65/hr · Python, Java, Go, TypeScript, JavaScript · H-1B track record: ~42 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · New York, NY - Hybrid; San Francisco, CA - Hybrid · $58.65/hr · Python, Java, Go, TypeScript, JavaScript · status: closed · H-1B track record: ~42 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:snorkelai:6275141004</id>
@@ -742,69 +806,5 @@
     <updated>2026-11-27T00:21:55Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Sunnyvale, California, USA · Python, Java, C++, C#, LLMs · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:amazon:amazon:10609992</id>
-    <title>Amazon: Front-End Engineer Internship – 2027 (US)</title>
-    <link href="https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Seattle, Washington, USA · Python, C#, JavaScript, React, Angular · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:benchling:96370d1b-d35e-446b-8e26-dce088860099</id>
-    <title>Benchling: Software Engineer, Intern (Summer 2027)</title>
-    <link href="https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Francisco, CA · $60 per hour · H-1B track record: ~17 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:drivewealth:85147395-3dfa-4c16-880f-8c7522a538ec</id>
-    <title>DriveWealth: AI Consulting Associate Program (AI CAP) People Analytics Intern, Summer 2027 🛂</title>
-    <link href="https://jobs.ashbyhq.com/drivewealth/85147395-3dfa-4c16-880f-8c7522a538ec"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Chicago, IL · $35 – $40 per hour · Python, SQL, LLMs · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:drivewealth:a214dd6c-e3ac-481e-8308-bf74c2032b8a</id>
-    <title>DriveWealth: AI Consulting Associate Program (AI CAP) Engineering Intern, Summer 2027 🛂</title>
-    <link href="https://jobs.ashbyhq.com/drivewealth/a214dd6c-e3ac-481e-8308-bf74c2032b8a"/>
-    <updated>2026-12-01T20:59:58Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Chicago, IL · $35 – $40 per hour · Python, SQL, LLMs, AWS · sponsorship: no-sponsorship · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:drivewealth:b11409e6-a86d-4504-b4da-36636f888c16</id>
-    <title>DriveWealth: AI Consulting Associate Program (AI CAP) Brokerage Intern, Summer 2027 🛂</title>
-    <link href="https://jobs.ashbyhq.com/drivewealth/b11409e6-a86d-4504-b4da-36636f888c16"/>
-    <updated>2026-12-01T20:59:58Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Chicago, IL · $35 – $40 per hour · Python, SQL, LLMs · sponsorship: no-sponsorship · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:drivewealth:ec17ef99-dea9-4150-b935-5f74750d7b87</id>
-    <title>DriveWealth: AI Consulting Associate Program (AI CAP) Product Owner Intern, Summer 2027 🛂</title>
-    <link href="https://jobs.ashbyhq.com/drivewealth/ec17ef99-dea9-4150-b935-5f74750d7b87"/>
-    <updated>2026-12-01T20:59:58Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Chicago, IL · $35 – $40 per hour · Python, SQL, LLMs · sponsorship: no-sponsorship · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:illumio:78a9e57d-c213-405b-9cf3-6e68109a4ce7</id>
-    <title>Illumio: AI-Based Scale &amp; Performance Test Automation Intern 🛂</title>
-    <link href="https://jobs.ashbyhq.com/illumio/78a9e57d-c213-405b-9cf3-6e68109a4ce7"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Sunnyvale, California - HQ · $37 per hour · Python, Ruby, LLMs, AWS, GCP · sponsorship: no-sponsorship · H-1B track record: ~25 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:pebl:10c7b7d7-835c-46a9-b107-81577ed3c4a0</id>
-    <title>Pebl: ENGINTS1 - DevSecOps Intern</title>
-    <link href="https://jobs.ashbyhq.com/pebl/10c7b7d7-835c-46a9-b107-81577ed3c4a0"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Other · Palo Alto, CA · $28 – $40 per hour · AWS, GCP, Azure, Terraform, Linux</summary>
   </entry>
 </feed>
