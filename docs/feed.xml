@@ -5,8 +5,64 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-08T07:41:31Z</updated>
+  <updated>2026-12-08T19:45:46Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:161427</id>
+    <title>Honeywell: Global Security Software Intern (Masters) 🇺🇸</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161427"/>
+    <updated>2026-12-08T19:45:46Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Security · Atlanta, GA, United States · Python, Java, LLMs, Angular, AWS · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:dodmg:c83a4640-9804-4c03-9964-f148665318c4</id>
+    <title>HRL Laboratories: GNC Embedded Software Engineer Co-Op/Intern</title>
+    <link href="https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4"/>
+    <updated>2026-12-08T19:45:46Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Malibu, CA · $43–$48/hr · Python, C++, Rust, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017319561</id>
+    <title>AbbVie: 2027 RDQA AI Tools Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017319561"/>
+    <updated>2026-12-08T19:45:46Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States (Hybrid) · LLMs, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:conning:/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136</id>
+    <title>Conning: Investment Data Analyst Intern (Summer 2027)</title>
+    <link href="https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136"/>
+    <updated>2026-12-08T19:45:46Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Hartford, CT · $25/hr · SQL, Tableau</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:lucidmotors:5290803007</id>
+    <title>Lucid Motors: Intern, AI Strategy and Governance, Summer 2027</title>
+    <link href="https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007"/>
+    <updated>2026-12-08T19:45:46Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Newark, CA · Python, SQL, LLMs, Tableau</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:lucidmotors:5290807007</id>
+    <title>Lucid Motors: Intern, AI Strategy and Value Realization, Summer 2027</title>
+    <link href="https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007"/>
+    <updated>2026-12-08T19:45:46Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Newark, CA · Python, LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:lucidmotors:5290776007</id>
+    <title>Lucid Motors: Intern, IT AI Engineering, Summer 2027</title>
+    <link href="https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007"/>
+    <updated>2026-12-08T19:45:46Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Newark, CA · Python, Java, TypeScript, SQL, LLMs</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:ashby:g2:95a9509c-ef18-4386-af96-f9ba88eb8537</id>
     <title>G2: AI Engineering Intern</title>
@@ -14,6 +70,30 @@
     <updated>2026-12-08T07:41:31Z</updated>
     <category term="Winter 2027"/>
     <summary>Winter 2027 · Data &amp; ML/AI · Chicago, IL · $24 per hour · Python, TypeScript, JavaScript, SQL, LLMs · status: closed</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:samsungsemiconductor:8227801003</id>
+    <title>Samsung: Intern, Generative AI Software Engineer</title>
+    <link href="https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003"/>
+    <updated>2026-12-08T07:41:31Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · San Diego, California, United States (9868 Scranton) · LLMs, Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:trace3:8460690</id>
+    <title>Trace3: Software Engineer Intern 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690"/>
+    <updated>2026-12-08T07:41:31Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Colorado Springs, CO · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:xpengmotors:8975276002</id>
+    <title>XPENG Motors: Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL</title>
+    <link href="https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002"/>
+    <updated>2026-12-08T07:41:31Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Santa Clara, CA · PyTorch, LLMs</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:woven-by-toyota:11749443-9b77-4ab9-8f88-3a60a73fcbcd</id>
@@ -32,14 +112,6 @@
     <summary>2 openings · Not stated · Software · Dallas, TX - Headquarters · Java, JavaScript, SQL, HTML/CSS, Spring · H-1B track record: ~83 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:samsungsemiconductor:8227801003</id>
-    <title>Samsung: Intern, Generative AI Software Engineer</title>
-    <link href="https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003"/>
-    <updated>2026-12-08T07:41:31Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · San Jose, California, United States · LLMs, Python</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:workday:nc:/job/Wake-County-NC/Energy---Infrastructure-Intern_JR-129893</id>
     <title>State of North Carolina: Energy &amp; Infrastructure Intern</title>
     <link href="https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Energy---Infrastructure-Intern_JR-129893"/>
@@ -54,22 +126,6 @@
     <updated>2026-12-08T07:41:31Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Jacksonville, Florida, USA (Jacksonville) · $20/hr · Python, SQL, Tableau · H-1B track record: ~52 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:trace3:8460690</id>
-    <title>Trace3: Software Engineer Intern 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690"/>
-    <updated>2026-12-08T07:41:31Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Colorado Springs, CO · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:xpengmotors:8975276002</id>
-    <title>XPENG Motors: Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL</title>
-    <link href="https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002"/>
-    <updated>2026-12-08T07:41:31Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Santa Clara, CA · PyTorch, LLMs</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:duolingo:8974212002</id>
@@ -750,61 +806,5 @@
     <updated>2026-12-05T18:55:52Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Universal City, CA, United States · sponsorship: no-sponsorship · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:NBCUniversal3:744000162407064</id>
-    <title>NBCUniversal: NBC Sports Programming Internships – Summer 2027 🛂</title>
-    <link href="https://jobs.smartrecruiters.com/NBCUniversal3/744000162407064"/>
-    <updated>2026-12-05T18:55:52Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Stamford, CT, United States · sponsorship: no-sponsorship · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:ServiceNow:744000155345689</id>
-    <title>ServiceNow: AI Engineering - Software Engineer Internships - Summer 2027 (Masters)</title>
-    <link href="https://jobs.smartrecruiters.com/ServiceNow/744000155345689"/>
-    <updated>2026-12-04T09:56:14Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Santa Clara, CALIFORNIA, United States (Hybrid) · $58.96/hr · Python, Java, LLMs, React, Node.js · status: closed · H-1B track record: ~849 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:ServiceNow:744000155345889</id>
-    <title>ServiceNow: AI Engineering - Assoc Software Engineer Internships - Summer 2027 (Bachelors)</title>
-    <link href="https://jobs.smartrecruiters.com/ServiceNow/744000155345889"/>
-    <updated>2026-12-04T09:56:14Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Santa Clara, CALIFORNIA, United States (Hybrid) · $55.56/hr · Python, Java, LLMs, React, Node.js · status: closed · H-1B track record: ~849 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Solidigm:744000147613769</id>
-    <title>Solidigm: 2027 Graduate Software, Firmware &amp; AI Engineering Internships - US</title>
-    <link href="https://jobs.smartrecruiters.com/Solidigm/744000147613769"/>
-    <updated>2026-11-27T04:15:49Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Rancho Cordova, CA, United States · Python, Java, C++, Bash, LLMs · H-1B track record: ~60 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:boseallaboutme:/job/US-MA---Framingham/Software-Engineer-Co-op_R29387</id>
-    <title>Bose: Software Engineer Co-op</title>
-    <link href="https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387"/>
-    <updated>2026-11-27T04:15:49Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · US, MA - Framingham · $29–$37.25/hr · LLMs · H-1B track record: ~61 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:firstpremier:/job/Sioux-Falls-SD/PREMIER-Information-Security-Intern_R-549-1</id>
-    <title>First PREMIER Bank: PREMIER Information Security Intern</title>
-    <link href="https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Information-Security-Intern_R-549-1"/>
-    <updated>2026-11-27T04:15:49Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Sioux Falls, SD</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:amazon:amazon:10606968</id>
-    <title>Amazon: Software Development Engineer Intern - Artificial General Intelligence (Summer 2027)</title>
-    <link href="https://www.amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027"/>
-    <updated>2026-11-27T00:21:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Sunnyvale, California, USA · Python, Java, C++, C#, LLMs · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
   </entry>
 </feed>
