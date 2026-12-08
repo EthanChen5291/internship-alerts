@@ -1,31 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "oracle:ibqbjb.fa.ocs.oraclecloud.com:161427",
-      "lever:dodmg:c83a4640-9804-4c03-9964-f148665318c4",
-      "smartrecruiters:AbbVie:3743990017319561",
-      "workday:conning:/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136",
-      "greenhouse:lucidmotors:5290803007",
-      "greenhouse:lucidmotors:5290807007",
-      "greenhouse:lucidmotors:5290776007"
-    ],
-    "telegram": [
-      "oracle:ibqbjb.fa.ocs.oraclecloud.com:161427",
-      "lever:dodmg:c83a4640-9804-4c03-9964-f148665318c4",
-      "smartrecruiters:AbbVie:3743990017319561",
-      "workday:conning:/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136",
-      "greenhouse:lucidmotors:5290803007",
-      "greenhouse:lucidmotors:5290807007",
-      "greenhouse:lucidmotors:5290776007"
-    ],
-    "personal_email": [
-      "oracle:ibqbjb.fa.ocs.oraclecloud.com:161427",
-      "lever:dodmg:c83a4640-9804-4c03-9964-f148665318c4",
-      "smartrecruiters:AbbVie:3743990017319561",
-      "workday:conning:/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136",
-      "greenhouse:lucidmotors:5290803007",
-      "greenhouse:lucidmotors:5290807007",
-      "greenhouse:lucidmotors:5290776007"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
