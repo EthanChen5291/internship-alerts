@@ -1,34 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "lever:woven-by-toyota:11749443-9b77-4ab9-8f88-3a60a73fcbcd",
-      "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112593",
-      "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1",
-      "greenhouse:samsungsemiconductor:8227801003",
-      "workday:nc:/job/Wake-County-NC/Energy---Infrastructure-Intern_JR-129893",
-      "workday:tapestry:/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950",
-      "greenhouse:trace3:8460690",
-      "greenhouse:xpengmotors:8975276002"
-    ],
-    "telegram": [
-      "lever:woven-by-toyota:11749443-9b77-4ab9-8f88-3a60a73fcbcd",
-      "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112593",
-      "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1",
-      "greenhouse:samsungsemiconductor:8227801003",
-      "workday:nc:/job/Wake-County-NC/Energy---Infrastructure-Intern_JR-129893",
-      "workday:tapestry:/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950",
-      "greenhouse:trace3:8460690",
-      "greenhouse:xpengmotors:8975276002"
-    ],
-    "personal_email": [
-      "lever:woven-by-toyota:11749443-9b77-4ab9-8f88-3a60a73fcbcd",
-      "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112593",
-      "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1",
-      "greenhouse:samsungsemiconductor:8227801003",
-      "workday:nc:/job/Wake-County-NC/Energy---Infrastructure-Intern_JR-129893",
-      "workday:tapestry:/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950",
-      "greenhouse:trace3:8460690",
-      "greenhouse:xpengmotors:8975276002"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
