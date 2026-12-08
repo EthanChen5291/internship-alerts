@@ -76,6 +76,16 @@
  "recent": [
   {
    "category": "Data & ML/AI",
+   "company": "MongoDB",
+   "first_seen_at": "2026-12-08T16:11:09Z",
+   "id": "greenhouse:mongodb:8462940",
+   "location": "New York City",
+   "season": "Summer 2027",
+   "title": "2027 - AI and People Transformation Intern, NYC",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940"
+  },
+  {
+   "category": "Data & ML/AI",
    "company": "Pinterest",
    "first_seen_at": "2026-12-07T17:53:42Z",
    "id": "greenhouse:pinterest:8443043",
@@ -258,6 +268,7 @@
   "greenhouse:lyft:8767726002",
   "greenhouse:mongodb:8209134",
   "greenhouse:mongodb:8346138",
+  "greenhouse:mongodb:8462940",
   "greenhouse:pinterest:7838577",
   "greenhouse:pinterest:8138090",
   "greenhouse:pinterest:8443043",
@@ -302,5 +313,5 @@
   "smartrecruiters:ServiceNow:744000161594249",
   "smartrecruiters:ServiceNow:744000162827365"
  ],
- "updated_at": "2026-12-08T04:48:21Z"
+ "updated_at": "2026-12-08T16:11:09Z"
 }
