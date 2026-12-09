@@ -60,9 +60,10 @@
       "smartrecruiters:AbbVie:3743990015684556",
       "smartrecruiters:AbbVie:3743990015684626",
       "smartrecruiters:AbbVie:3743990016414086",
+      "smartrecruiters:AbbVie:3743990017319524",
       "smartrecruiters:AbbVie:3743990017319561"
      ],
-     "count": 18
+     "count": 19
     }
    }
   },
@@ -3729,9 +3730,10 @@
       "smartrecruiters:LinkedIn3:744000156616169",
       "smartrecruiters:LinkedIn3:744000158394370",
       "smartrecruiters:LinkedIn3:744000161930950",
-      "smartrecruiters:LinkedIn3:744000162628808"
+      "smartrecruiters:LinkedIn3:744000162628808",
+      "smartrecruiters:LinkedIn3:744000166069249"
      ],
-     "count": 4
+     "count": 5
     }
    }
   },
@@ -4044,6 +4046,18 @@
       "workday:msd:/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---Standardizing-Automation-Scripting-Practices-Through-AI-Enabled-Knowledge-Repository---Intern_R412939"
      ],
      "count": 6
+    }
+   }
+  },
+  "mercury": {
+   "name": "Mercury",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-08",
+     "role_ids": [
+      "greenhouse:mercury:6284031004"
+     ],
+     "count": 1
     }
    }
   },
@@ -5664,9 +5678,10 @@
      "role_ids": [
       "greenhouse:samsungresearchamericainternship:8927216002",
       "greenhouse:samsungresearchamericainternship:8962812002",
-      "greenhouse:samsungresearchamericainternship:8969975002"
+      "greenhouse:samsungresearchamericainternship:8969975002",
+      "greenhouse:samsungresearchamericainternship:8971522002"
      ],
-     "count": 3
+     "count": 4
     }
    }
   },
@@ -5739,9 +5754,10 @@
     "Summer 2027": {
      "first_posted": "2026-10-23",
      "role_ids": [
-      "ashby:scout-ai:3b639e39-abd7-4a0c-9bea-e1cd0a72db99"
+      "ashby:scout-ai:3b639e39-abd7-4a0c-9bea-e1cd0a72db99",
+      "ashby:scout-ai:58cb9e6d-c026-4318-8f0f-4f34ca159292"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -5974,6 +5990,22 @@
       "smartrecruiters:Skyward1:744000147320799"
      ],
      "count": 1
+    }
+   }
+  },
+  "smartsheet": {
+   "name": "Smartsheet",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-07",
+     "role_ids": [
+      "greenhouse:smartsheetjobads:8443526",
+      "greenhouse:smartsheetjobads:8460665",
+      "greenhouse:smartsheetjobads:8460760",
+      "greenhouse:smartsheetjobads:8464329",
+      "greenhouse:smartsheetur:8457811"
+     ],
+     "count": 5
     }
    }
   },
@@ -7024,9 +7056,10 @@
       "greenhouse:waymo:8238525",
       "greenhouse:waymo:8257237",
       "greenhouse:waymo:8257660",
-      "greenhouse:waymo:8350832"
+      "greenhouse:waymo:8350832",
+      "greenhouse:waymo:8464008"
      ],
-     "count": 11
+     "count": 12
     }
    }
   },
@@ -7256,5 +7289,5 @@
    }
   }
  },
- "updated_at": "2026-12-08T19:45:46Z"
+ "updated_at": "2026-12-09T04:42:36Z"
 }
