@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-09T04:42:36Z",
- "data_as_of": "2026-12-09T04:42:36Z",
- "rendered_at": "2026-12-09T04:42:36Z",
+ "generated_at": "2026-12-09T18:50:18Z",
+ "data_as_of": "2026-12-09T18:50:18Z",
+ "rendered_at": "2026-12-09T18:50:18Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -928,7 +928,7 @@
    "expected": "2026-08-20",
    "days_until": -111,
    "status": "open",
-   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319561",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319524",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -3835,7 +3835,7 @@
    "expected": "2026-10-20",
    "days_until": -50,
    "status": "open",
-   "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000161930950",
+   "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000162628808",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -5003,25 +5003,6 @@
    }
   },
   {
-   "company": "BlackRock",
-   "last_cycle_posted": "",
-   "posted_on": "2026-12-02",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-12-02",
-   "days_until": -7,
-   "status": "open",
-   "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339",
-   "note": "summer analyst, early spring",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-12-02"
-   }
-  },
-  {
    "company": "GoFundMe",
    "last_cycle_posted": "",
    "posted_on": "2026-12-02",
@@ -5260,7 +5241,7 @@
    "expected": "2026-12-07",
    "days_until": -2,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -10393,6 +10374,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-30"
+   }
+  },
+  {
+   "company": "BlackRock",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-02",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-02",
+   "days_until": -7,
+   "status": "dropped",
+   "url": "",
+   "note": "summer analyst, early spring",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-02"
    }
   }
  ],

@@ -5,8 +5,24 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-09T04:42:36Z</updated>
+  <updated>2026-12-09T18:50:18Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:hdjq.fa.us2.oraclecloud.com:26008995</id>
+    <title>Emerson Electric: Cloud Software Engineering Intern 🛂</title>
+    <link href="https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995"/>
+    <updated>2026-12-09T18:50:18Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Austin, TX, United States · Python, Azure, Kubernetes, Git · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:smartsheetjobads:8469895</id>
+    <title>Smartsheet: Software Engineering Internship - Agent Engineering</title>
+    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895"/>
+    <updated>2026-12-09T18:50:18Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, TypeScript, SQL, LLMs, Databricks · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10623992</id>
     <title>Amazon: Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, &amp; Test,  Vehicle Design &amp; Test, Prime Air-Dev</title>
@@ -32,14 +48,6 @@
     <summary>Not stated · Software · Austin, TX · C++, Linux</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:158455</id>
-    <title>Honeywell: Cyber Security Intern – Identity &amp; Access Management (IAM) 🇺🇸</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158455"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Phoenix, AZ, United States · $23/hr · Azure · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:ashby:scout-ai:58cb9e6d-c026-4318-8f0f-4f34ca159292</id>
     <title>Scout AI: Embedded Software Engineer Intern (Summer 2027)</title>
     <link href="https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292"/>
@@ -48,36 +56,12 @@
     <summary>Summer 2027 · Software · Sunnyvale, CA · $40 – $60 per hour · C++, Linux</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017319524</id>
-    <title>AbbVie: 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017319524"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States (Hybrid) · Python, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:crypticvector:4529162009</id>
     <title>Cryptic Vector: Cyber Engineering Intern 🇺🇸</title>
     <link href="https://job-boards.greenhouse.io/crypticvector/jobs/4529162009"/>
     <updated>2026-12-09T04:42:36Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Security · Boston, MA; Cincinnati, OH; Dayton, OH; Fredericksburg, VA · Python, C++ · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:jbtm:/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1</id>
-    <title>JBT Marel: Software/Controls Engineering Intern</title>
-    <link href="https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · US - Sandusky, OH · Python, C++, C#, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:LinkedIn3:744000166069249</id>
-    <title>LinkedIn: Information Security Engineering Intern (Detection &amp; Response), Summer 2027</title>
-    <link href="https://jobs.smartrecruiters.com/LinkedIn3/744000166069249"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Sunnyvale, CA, United States (Hybrid) · $45/hr · Python, Java, SQL, Bash, AWS · H-1B track record: ~1.6k approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:mercury:6284031004</id>
@@ -96,33 +80,17 @@
     <summary>Summer 2027 · Data &amp; ML/AI · 665 Clyde Avenue, Mountain View,  CA, USA · Python, PyTorch, LLMs · H-1B track record: ~98 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetur:8457811</id>
-    <title>Smartsheet: Software Engineering Internship - Subscriptions Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetur/jobs/8457811"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA USA · Python, Java, AWS, Terraform, Databricks · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8460665</id>
-    <title>Smartsheet: Software Engineering Internship, Find Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665"/>
+    <id>urn:intern-engine:greenhouse:smartsheetjobads:8443526</id>
+    <title>Smartsheet: Software Engineering Internship, Table Team</title>
+    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526"/>
     <updated>2026-12-09T04:42:36Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8464329</id>
-    <title>Smartsheet: Software Engineering Internship, Knowledge Graph Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, LLMs, Terraform, Databricks · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8443526</id>
-    <title>Smartsheet: Software Engineering Internship, Table Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526"/>
+    <id>urn:intern-engine:greenhouse:smartsheetjobads:8460665</id>
+    <title>Smartsheet: Software Engineering Internship, Find Team</title>
+    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665"/>
     <updated>2026-12-09T04:42:36Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
@@ -136,12 +104,60 @@
     <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:greenhouse:smartsheetjobads:8464329</id>
+    <title>Smartsheet: Software Engineering Internship, Knowledge Graph Team</title>
+    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"/>
+    <updated>2026-12-09T04:42:36Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, LLMs, Terraform, Databricks · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:smartsheetur:8457811</id>
+    <title>Smartsheet: Software Engineering Internship - Subscriptions Team</title>
+    <link href="https://job-boards.greenhouse.io/smartsheetur/jobs/8457811"/>
+    <updated>2026-12-09T04:42:36Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Bellevue, WA USA · Python, Java, AWS, Terraform, Databricks · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:greenhouse:waymo:8464008</id>
     <title>Waymo: 2027 Summer Intern, BS/MS, Machine Learning Engineer</title>
     <link href="https://careers.withwaymo.com/jobs?gh_jid=8464008"/>
     <updated>2026-12-09T04:42:36Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Mountain View, California · Python, C++ · H-1B track record: ~284 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:158455</id>
+    <title>Honeywell: Cyber Security Intern – Identity &amp; Access Management (IAM) 🇺🇸</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158455"/>
+    <updated>2026-12-09T04:42:36Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Security · Phoenix, AZ, United States · $23/hr · Azure · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017319524</id>
+    <title>AbbVie: 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017319524"/>
+    <updated>2026-12-09T04:42:36Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States (Hybrid) · Python, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:LinkedIn3:744000166069249</id>
+    <title>LinkedIn: Information Security Engineering Intern (Detection &amp; Response), Summer 2027</title>
+    <link href="https://jobs.smartrecruiters.com/LinkedIn3/744000166069249"/>
+    <updated>2026-12-09T04:42:36Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · Sunnyvale, CA, United States (Hybrid) · $45/hr · Python, Java, SQL, Bash, AWS · H-1B track record: ~1.6k approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:jbtm:/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1</id>
+    <title>JBT Marel: Software/Controls Engineering Intern</title>
+    <link href="https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1"/>
+    <updated>2026-12-09T04:42:36Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · US - Sandusky, OH · Python, C++, C#, Git</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:lucidmotors:5290776007</id>
@@ -579,9 +595,9 @@
     <id>urn:intern-engine:workday:blackrock:/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339</id>
     <title>BlackRock: 2027 CUNY Sophomore Internship Program - Technology - Software Engineering - New York</title>
     <link href="https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339"/>
-    <updated>2026-12-03T03:45:51Z</updated>
+    <updated>2026-12-09T18:47:50Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York, NY</summary>
+    <summary>Summer 2027 · Software · New York, NY · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:firstpremier:/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1</id>
@@ -790,21 +806,5 @@
     <updated>2026-12-01T03:04:45Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Atlanta, GA, United States · Python, JavaScript, LLMs · H-1B track record: ~188 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000164349935</id>
-    <title>Bosch: Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools</title>
-    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000164349935"/>
-    <updated>2026-12-01T03:04:45Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Atlanta, GA, United States · Python, JavaScript, LLMs · H-1B track record: ~188 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000164350259</id>
-    <title>Bosch: Video Production Intern - AI &amp; Automation - Summer 2027 - Diablo Tools</title>
-    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000164350259"/>
-    <updated>2026-12-01T03:04:45Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Atlanta, GA, United States · LLMs · H-1B track record: ~188 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
