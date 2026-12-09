@@ -75,6 +75,106 @@
  ],
  "recent": [
   {
+   "category": "Software",
+   "company": "Amazon",
+   "first_seen_at": "2026-12-09T01:51:53Z",
+   "id": "amazon:amazon:10622153",
+   "location": "San Francisco, California, USA",
+   "season": "Not stated",
+   "title": "Software Engineering Intern",
+   "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern"
+  },
+  {
+   "category": "Software",
+   "company": "Amazon",
+   "first_seen_at": "2026-12-09T01:51:53Z",
+   "id": "amazon:amazon:10622155",
+   "location": "San Francisco, California, USA",
+   "season": "Not stated",
+   "title": "Software Engineering Intern",
+   "url": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern"
+  },
+  {
+   "category": "Software",
+   "company": "Amazon",
+   "first_seen_at": "2026-12-09T01:51:53Z",
+   "id": "amazon:amazon:10622152",
+   "location": "San Francisco, California, USA",
+   "season": "Not stated",
+   "title": "Software Engineering Intern",
+   "url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern"
+  },
+  {
+   "category": "Software",
+   "company": "Amazon",
+   "first_seen_at": "2026-12-09T01:51:53Z",
+   "id": "amazon:amazon:10622151",
+   "location": "San Francisco, California, USA",
+   "season": "Not stated",
+   "title": "Software Engineering Intern",
+   "url": "https://www.amazon.jobs/en/jobs/10622151/software-engineering-intern"
+  },
+  {
+   "category": "Software",
+   "company": "Amazon",
+   "first_seen_at": "2026-12-09T01:51:53Z",
+   "id": "amazon:amazon:10622150",
+   "location": "San Francisco, California, USA",
+   "season": "Not stated",
+   "title": "Software Engineering Intern",
+   "url": "https://www.amazon.jobs/en/jobs/10622150/software-engineering-intern"
+  },
+  {
+   "category": "Software",
+   "company": "Amazon",
+   "first_seen_at": "2026-12-09T01:51:53Z",
+   "id": "amazon:amazon:10622149",
+   "location": "San Francisco, California, USA",
+   "season": "Not stated",
+   "title": "Software Engineering Intern",
+   "url": "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern"
+  },
+  {
+   "category": "Software",
+   "company": "Amazon",
+   "first_seen_at": "2026-12-09T01:51:53Z",
+   "id": "amazon:amazon:10622148",
+   "location": "San Francisco, California, USA",
+   "season": "Not stated",
+   "title": "Software Engineering Intern",
+   "url": "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern"
+  },
+  {
+   "category": "Data & ML/AI",
+   "company": "Amazon",
+   "first_seen_at": "2026-12-09T01:51:53Z",
+   "id": "amazon:amazon:10623992",
+   "location": "Seattle, Washington, USA",
+   "season": "Not stated",
+   "title": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
+   "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev"
+  },
+  {
+   "category": "Security",
+   "company": "LinkedIn",
+   "first_seen_at": "2026-12-09T01:51:53Z",
+   "id": "smartrecruiters:LinkedIn3:744000166069249",
+   "location": "Sunnyvale, CA, United States (Hybrid)",
+   "season": "Summer 2027",
+   "title": "Information Security Engineering Intern (Detection & Response), Summer 2027",
+   "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166069249"
+  },
+  {
+   "category": "Data & ML/AI",
+   "company": "Waymo",
+   "first_seen_at": "2026-12-09T01:51:53Z",
+   "id": "greenhouse:waymo:8464008",
+   "location": "Mountain View, California",
+   "season": "Summer 2027",
+   "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008"
+  },
+  {
    "category": "Data & ML/AI",
    "company": "MongoDB",
    "first_seen_at": "2026-12-08T16:11:09Z",
@@ -239,6 +339,14 @@
   "amazon:amazon:10621264",
   "amazon:amazon:10621265",
   "amazon:amazon:10621266",
+  "amazon:amazon:10622148",
+  "amazon:amazon:10622149",
+  "amazon:amazon:10622150",
+  "amazon:amazon:10622151",
+  "amazon:amazon:10622152",
+  "amazon:amazon:10622153",
+  "amazon:amazon:10622155",
+  "amazon:amazon:10623992",
   "ashby:notion:27090d0f-07d3-419b-adaa-837b5e22f947",
   "ashby:notion:3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
   "ashby:notion:43ffba97-b64a-4c6a-ac13-c803253c9413",
@@ -282,6 +390,7 @@
   "greenhouse:verkada:5213881007",
   "greenhouse:verkada:5219131007",
   "greenhouse:waymo:8350832",
+  "greenhouse:waymo:8464008",
   "lever:palantir:130ee501-bd22-4d44-b651-39581ef97743",
   "lever:palantir:45e4617d-d658-4b30-8dc9-378ca84a027a",
   "lever:palantir:b3d81928-6c26-432f-8a0a-36602c2eefcb",
@@ -303,6 +412,7 @@
   "rippling:rippling:f9de04c3-e2c5-41f9-8e46-a0684707f89d",
   "smartrecruiters:LinkedIn3:744000161930950",
   "smartrecruiters:LinkedIn3:744000162628808",
+  "smartrecruiters:LinkedIn3:744000166069249",
   "smartrecruiters:ServiceNow:744000155345689",
   "smartrecruiters:ServiceNow:744000155345889",
   "smartrecruiters:ServiceNow:744000161204235",
@@ -313,5 +423,5 @@
   "smartrecruiters:ServiceNow:744000161594249",
   "smartrecruiters:ServiceNow:744000162827365"
  ],
- "updated_at": "2026-12-08T16:11:09Z"
+ "updated_at": "2026-12-09T01:51:53Z"
 }
