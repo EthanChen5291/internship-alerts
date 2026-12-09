@@ -1,16 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "oracle:hdjq.fa.us2.oraclecloud.com:26008995",
-      "greenhouse:smartsheetjobads:8469895"
-    ],
-    "telegram": [
-      "oracle:hdjq.fa.us2.oraclecloud.com:26008995",
-      "greenhouse:smartsheetjobads:8469895"
-    ],
-    "personal_email": [
-      "oracle:hdjq.fa.us2.oraclecloud.com:26008995",
-      "greenhouse:smartsheetjobads:8469895"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
