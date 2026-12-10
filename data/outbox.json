@@ -1,25 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "workable:geoprobe:C17B5D6E69",
-      "ashby:goaly:6839db90-003c-4d0c-811a-f1bfebca53db",
-      "greenhouse:icapitalnetwork:8958792002",
-      "greenhouse:samsungresearchamericainternship:8971836002",
-      "greenhouse:waymo:8465430"
-    ],
-    "telegram": [
-      "workable:geoprobe:C17B5D6E69",
-      "ashby:goaly:6839db90-003c-4d0c-811a-f1bfebca53db",
-      "greenhouse:icapitalnetwork:8958792002",
-      "greenhouse:samsungresearchamericainternship:8971836002",
-      "greenhouse:waymo:8465430"
-    ],
-    "personal_email": [
-      "workable:geoprobe:C17B5D6E69",
-      "ashby:goaly:6839db90-003c-4d0c-811a-f1bfebca53db",
-      "greenhouse:icapitalnetwork:8958792002",
-      "greenhouse:samsungresearchamericainternship:8971836002",
-      "greenhouse:waymo:8465430"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
