@@ -76,6 +76,16 @@
  "recent": [
   {
    "category": "Software",
+   "company": "Waymo",
+   "first_seen_at": "2026-12-10T05:02:46Z",
+   "id": "greenhouse:waymo:8465430",
+   "location": "Mountain View, California, United States",
+   "season": "Summer 2027",
+   "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430"
+  },
+  {
+   "category": "Software",
    "company": "Amazon",
    "first_seen_at": "2026-12-09T01:51:53Z",
    "id": "amazon:amazon:10622153",
@@ -391,6 +401,7 @@
   "greenhouse:verkada:5219131007",
   "greenhouse:waymo:8350832",
   "greenhouse:waymo:8464008",
+  "greenhouse:waymo:8465430",
   "lever:palantir:130ee501-bd22-4d44-b651-39581ef97743",
   "lever:palantir:45e4617d-d658-4b30-8dc9-378ca84a027a",
   "lever:palantir:b3d81928-6c26-432f-8a0a-36602c2eefcb",
@@ -423,5 +434,5 @@
   "smartrecruiters:ServiceNow:744000161594249",
   "smartrecruiters:ServiceNow:744000162827365"
  ],
- "updated_at": "2026-12-09T14:08:50Z"
+ "updated_at": "2026-12-10T05:02:46Z"
 }
