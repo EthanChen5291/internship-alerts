@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T01:56:49Z",
- "data_as_of": "2026-12-11T01:56:49Z",
- "rendered_at": "2026-12-11T01:56:49Z",
+ "generated_at": "2026-12-11T18:06:56Z",
+ "data_as_of": "2026-12-11T18:06:56Z",
+ "rendered_at": "2026-12-11T18:06:56Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -2134,6 +2134,25 @@
    }
   },
   {
+   "company": "Rocket Lab",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-09",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-09",
+   "days_until": -93,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003",
+   "note": "fall opening",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-09"
+   }
+  },
+  {
    "company": "Saronic",
    "last_cycle_posted": "",
    "posted_on": "2026-09-09",
@@ -3027,25 +3046,6 @@
    }
   },
   {
-   "company": "Dandy",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-30",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-30",
-   "days_until": -72,
-   "status": "open",
-   "url": "https://jobs.ashbyhq.com/dandy/d43558e9-8e51-4980-b00d-39275063f099",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-30"
-   }
-  },
-  {
    "company": "Datacor",
    "last_cycle_posted": "",
    "posted_on": "2026-10-01",
@@ -3437,25 +3437,6 @@
    "days_until": -63,
    "status": "open",
    "url": "https://cmu.wd115.myworkdayjobs.com/sei/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-09"
-   }
-  },
-  {
-   "company": "GCM Grosvenor",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-09",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-09",
-   "days_until": -63,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8015792003",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -4718,6 +4699,25 @@
    }
   },
   {
+   "company": "Emerson Collective",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-19",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-19",
+   "days_until": -22,
+   "status": "open",
+   "url": "https://jobs.lever.co/emersoncollective/1e5ff080-8cf0-44e8-99cc-5beffd70daa9",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-19"
+   }
+  },
+  {
    "company": "HeartFlow",
    "last_cycle_posted": "",
    "posted_on": "2026-11-19",
@@ -5242,6 +5242,25 @@
    "days_until": -1,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-10"
+   }
+  },
+  {
+   "company": "Winklevoss Capital",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-10",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-10",
+   "days_until": -1,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -8572,25 +8591,6 @@
    }
   },
   {
-   "company": "Rocket Lab",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-09",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-09",
-   "days_until": -93,
-   "status": "dropped",
-   "url": "",
-   "note": "fall opening",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-09"
-   }
-  },
-  {
    "company": "Hudl",
    "last_cycle_posted": "",
    "posted_on": "2026-09-10",
@@ -9446,6 +9446,25 @@
    }
   },
   {
+   "company": "Dandy",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-30",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-30",
+   "days_until": -72,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-30"
+   }
+  },
+  {
    "company": "ATC",
    "last_cycle_posted": "",
    "posted_on": "2026-10-01",
@@ -9690,6 +9709,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-10-08"
+   }
+  },
+  {
+   "company": "GCM Grosvenor",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-09",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-09",
+   "days_until": -63,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-09"
    }
   },
   {
@@ -10434,5 +10472,5 @@
    }
   }
  ],
- "count": 549
+ "count": 551
 }

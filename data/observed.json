@@ -2117,6 +2117,20 @@
     }
    }
   },
+  "emerson collective": {
+   "name": "Emerson Collective",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-19",
+     "role_ids": [
+      "lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27",
+      "lever:emersoncollective:0f25cff3-9909-4ed2-a01a-f4b49dd4c56e",
+      "lever:emersoncollective:1e5ff080-8cf0-44e8-99cc-5beffd70daa9"
+     ],
+     "count": 3
+    }
+   }
+  },
   "emerson electric": {
    "name": "Emerson Electric",
    "cycles": {
@@ -7138,6 +7152,18 @@
     }
    }
   },
+  "winklevoss capital": {
+   "name": "Winklevoss Capital",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-10",
+     "role_ids": [
+      "ashby:winklevosscapital:993a02c3-0169-40e9-90d9-89ab73a4ec28"
+     ],
+     "count": 1
+    }
+   }
+  },
   "workday": {
    "name": "Workday",
    "cycles": {
@@ -7320,5 +7346,5 @@
    }
   }
  },
- "updated_at": "2026-12-11T01:56:49Z"
+ "updated_at": "2026-12-11T18:06:56Z"
 }
