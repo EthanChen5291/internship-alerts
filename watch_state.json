@@ -75,6 +75,26 @@
  ],
  "recent": [
   {
+   "category": "Data & ML/AI",
+   "company": "Oracle",
+   "first_seen_at": "2026-12-11T02:02:02Z",
+   "id": "oracle:eeho.fa.us2.oraclecloud.com:353626",
+   "location": "United States",
+   "season": "Not stated",
+   "title": "Intern Conversion - Applied Scientist",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353626"
+  },
+  {
+   "category": "Data & ML/AI",
+   "company": "Oracle",
+   "first_seen_at": "2026-12-11T02:02:02Z",
+   "id": "oracle:eeho.fa.us2.oraclecloud.com:353626",
+   "location": "United States",
+   "season": "Not stated",
+   "title": "Intern Conversion - Applied Scientist",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353626"
+  },
+  {
    "category": "Software",
    "company": "Waymo",
    "first_seen_at": "2026-12-10T05:02:46Z",
@@ -418,6 +438,7 @@
   "oracle:edbz.fa.us2.oraclecloud.com:25016339",
   "oracle:edbz.fa.us2.oraclecloud.com:25020328",
   "oracle:eeho.fa.us2.oraclecloud.com:352642",
+  "oracle:eeho.fa.us2.oraclecloud.com:353626",
   "oracle:jpmc.fa.oraclecloud.com:210774061",
   "oracle:jpmc.fa.oraclecloud.com:210800354",
   "rippling:rippling:f9de04c3-e2c5-41f9-8e46-a0684707f89d",
@@ -434,5 +455,5 @@
   "smartrecruiters:ServiceNow:744000161594249",
   "smartrecruiters:ServiceNow:744000162827365"
  ],
- "updated_at": "2026-12-11T01:56:33Z"
+ "updated_at": "2026-12-11T02:02:02Z"
 }
