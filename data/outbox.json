@@ -1,7 +1,31 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "greenhouse:celonis:8225282003",
+      "greenhouse:legendcareers:4762662005",
+      "workday:menasha:/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500",
+      "greenhouse:planetlabs:8448489",
+      "greenhouse:samsungresearchamericainternship:8976875002",
+      "greenhouse:smartsheetjobads:8473930",
+      "workday:nc:/job/Wake-County-NC/Historical-Resources-Internship_JR-129736"
+    ],
+    "telegram": [
+      "greenhouse:celonis:8225282003",
+      "greenhouse:legendcareers:4762662005",
+      "workday:menasha:/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500",
+      "greenhouse:planetlabs:8448489",
+      "greenhouse:samsungresearchamericainternship:8976875002",
+      "greenhouse:smartsheetjobads:8473930",
+      "workday:nc:/job/Wake-County-NC/Historical-Resources-Internship_JR-129736"
+    ],
+    "personal_email": [
+      "greenhouse:celonis:8225282003",
+      "greenhouse:legendcareers:4762662005",
+      "workday:menasha:/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500",
+      "greenhouse:planetlabs:8448489",
+      "greenhouse:samsungresearchamericainternship:8976875002",
+      "greenhouse:smartsheetjobads:8473930",
+      "workday:nc:/job/Wake-County-NC/Historical-Resources-Internship_JR-129736"
+    ]
   }
 }
