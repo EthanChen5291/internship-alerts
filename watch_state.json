@@ -75,6 +75,46 @@
  ],
  "recent": [
   {
+   "category": "Software",
+   "company": "Oracle",
+   "first_seen_at": "2026-12-12T06:40:07Z",
+   "id": "oracle:eeho.fa.us2.oraclecloud.com:353768",
+   "location": "United States",
+   "season": "Not stated",
+   "title": "Intern Conversion - Platform Software Engineer",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353768"
+  },
+  {
+   "category": "Software",
+   "company": "Oracle",
+   "first_seen_at": "2026-12-12T06:40:07Z",
+   "id": "oracle:eeho.fa.us2.oraclecloud.com:353769",
+   "location": "United States",
+   "season": "Not stated",
+   "title": "Intern Conversion - Application Software Engineer",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353769"
+  },
+  {
+   "category": "Software",
+   "company": "Oracle",
+   "first_seen_at": "2026-12-12T06:40:07Z",
+   "id": "oracle:eeho.fa.us2.oraclecloud.com:353768",
+   "location": "United States",
+   "season": "Not stated",
+   "title": "Intern Conversion - Platform Software Engineer",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768"
+  },
+  {
+   "category": "Software",
+   "company": "Oracle",
+   "first_seen_at": "2026-12-12T06:40:07Z",
+   "id": "oracle:eeho.fa.us2.oraclecloud.com:353769",
+   "location": "United States",
+   "season": "Not stated",
+   "title": "Intern Conversion - Application Software Engineer",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769"
+  },
+  {
    "category": "Data & ML/AI",
    "company": "Oracle",
    "first_seen_at": "2026-12-11T02:02:02Z",
@@ -439,6 +479,8 @@
   "oracle:edbz.fa.us2.oraclecloud.com:25020328",
   "oracle:eeho.fa.us2.oraclecloud.com:352642",
   "oracle:eeho.fa.us2.oraclecloud.com:353626",
+  "oracle:eeho.fa.us2.oraclecloud.com:353768",
+  "oracle:eeho.fa.us2.oraclecloud.com:353769",
   "oracle:jpmc.fa.oraclecloud.com:210774061",
   "oracle:jpmc.fa.oraclecloud.com:210800354",
   "rippling:rippling:f9de04c3-e2c5-41f9-8e46-a0684707f89d",
@@ -455,5 +497,5 @@
   "smartrecruiters:ServiceNow:744000161594249",
   "smartrecruiters:ServiceNow:744000162827365"
  ],
- "updated_at": "2026-12-12T06:35:03Z"
+ "updated_at": "2026-12-12T06:40:07Z"
 }
