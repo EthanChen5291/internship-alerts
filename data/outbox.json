@@ -1,28 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "oracle:eeho.fa.us2.oraclecloud.com:353768",
-      "oracle:eeho.fa.us2.oraclecloud.com:353769",
-      "greenhouse:cssmerge:8982023002",
-      "greenhouse:blueskyinnovators:5509134008",
-      "greenhouse:echodyneinternships:4734264006",
-      "greenhouse:smartsheetjobads:8477285"
-    ],
-    "telegram": [
-      "oracle:eeho.fa.us2.oraclecloud.com:353768",
-      "oracle:eeho.fa.us2.oraclecloud.com:353769",
-      "greenhouse:cssmerge:8982023002",
-      "greenhouse:blueskyinnovators:5509134008",
-      "greenhouse:echodyneinternships:4734264006",
-      "greenhouse:smartsheetjobads:8477285"
-    ],
-    "personal_email": [
-      "oracle:eeho.fa.us2.oraclecloud.com:353768",
-      "oracle:eeho.fa.us2.oraclecloud.com:353769",
-      "greenhouse:cssmerge:8982023002",
-      "greenhouse:blueskyinnovators:5509134008",
-      "greenhouse:echodyneinternships:4734264006",
-      "greenhouse:smartsheetjobads:8477285"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
