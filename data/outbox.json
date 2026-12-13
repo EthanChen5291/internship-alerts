@@ -1,7 +1,16 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "workday:theclearinghouse:/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251",
+      "workday:theclearinghouse:/job/North-Carolina---Winston-Salem-Office/Intern---Infrastructure--Windows---Unix-Security-Vulnerability-Management_JR100254"
+    ],
+    "telegram": [
+      "workday:theclearinghouse:/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251",
+      "workday:theclearinghouse:/job/North-Carolina---Winston-Salem-Office/Intern---Infrastructure--Windows---Unix-Security-Vulnerability-Management_JR100254"
+    ],
+    "personal_email": [
+      "workday:theclearinghouse:/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251",
+      "workday:theclearinghouse:/job/North-Carolina---Winston-Salem-Office/Intern---Infrastructure--Windows---Unix-Security-Vulnerability-Management_JR100254"
+    ]
   }
 }

@@ -1545,6 +1545,19 @@
     }
    }
   },
+  "clearing house": {
+   "name": "The Clearing House",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-11",
+     "role_ids": [
+      "workday:theclearinghouse:/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251",
+      "workday:theclearinghouse:/job/North-Carolina---Winston-Salem-Office/Intern---Infrastructure--Windows---Unix-Security-Vulnerability-Management_JR100254"
+     ],
+     "count": 2
+    }
+   }
+  },
   "cmu": {
    "name": "Cmu",
    "cycles": {
@@ -7347,5 +7360,5 @@
    }
   }
  },
- "updated_at": "2026-12-12T09:24:16Z"
+ "updated_at": "2026-12-13T01:30:13Z"
 }

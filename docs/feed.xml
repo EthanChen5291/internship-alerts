@@ -5,31 +5,31 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-12T09:24:16Z</updated>
+  <updated>2026-12-13T01:30:13Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
   <entry>
-    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353768</id>
-    <title>Oracle: Intern Conversion - Platform Software Engineer</title>
-    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768"/>
-    <updated>2026-12-12T09:24:16Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · United States · $70.1k–$148.3k/yr</summary>
+    <id>urn:intern-engine:workday:veradigm:/job/Raleigh-NC/Software-Development-Intern_JR11267</id>
+    <title>Veradigm: Software Development Intern 🛂</title>
+    <link href="https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267"/>
+    <updated>2026-12-13T01:30:13Z</updated>
+    <category term="Winter 2027"/>
+    <summary>Winter 2027 · Software · Raleigh, NC · C# · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353769</id>
-    <title>Oracle: Intern Conversion - Application Software Engineer</title>
-    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769"/>
-    <updated>2026-12-12T09:24:16Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · United States · $61k–$132.4k/yr</summary>
+    <id>urn:intern-engine:workday:theclearinghouse:/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251</id>
+    <title>The Clearing House: Intern, Data &amp; AI</title>
+    <link href="https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251"/>
+    <updated>2026-12-13T01:30:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · New York - Lower Manhattan · LLMs, AWS</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:cssmerge:8982023002</id>
-    <title>Atoms: AI Research Intern  (BS/MS)</title>
-    <link href="https://job-boards.greenhouse.io/cssmerge/jobs/8982023002"/>
-    <updated>2026-12-12T09:24:16Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Mountain View, CA · $70/hr · Python, C++, PyTorch</summary>
+    <id>urn:intern-engine:workday:theclearinghouse:/job/North-Carolina---Winston-Salem-Office/Intern---Infrastructure--Windows---Unix-Security-Vulnerability-Management_JR100254</id>
+    <title>The Clearing House: Intern – Infrastructure, Windows &amp; Unix Security Vulnerability Management</title>
+    <link href="https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern---Infrastructure--Windows---Unix-Security-Vulnerability-Management_JR100254"/>
+    <updated>2026-12-13T01:30:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · North Carolina - Winston-Salem Office · Linux, Python, Bash</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:blueskyinnovators:5509134008</id>
@@ -38,6 +38,14 @@
     <updated>2026-12-12T09:24:16Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Security · Reston, VA · LLMs · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:cssmerge:8982023002</id>
+    <title>Atoms: AI Research Intern  (BS/MS)</title>
+    <link href="https://job-boards.greenhouse.io/cssmerge/jobs/8982023002"/>
+    <updated>2026-12-12T09:24:16Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Mountain View, CA · $70/hr · Python, C++, PyTorch</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:echodyneinternships:4734264006</id>
@@ -54,6 +62,22 @@
     <updated>2026-12-12T09:24:16Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353768</id>
+    <title>Oracle: Intern Conversion - Platform Software Engineer</title>
+    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768"/>
+    <updated>2026-12-12T09:24:16Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · United States · $70.1k–$148.3k/yr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353769</id>
+    <title>Oracle: Intern Conversion - Application Software Engineer</title>
+    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769"/>
+    <updated>2026-12-12T09:24:16Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · United States · $61k–$132.4k/yr</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:rescale:e8cc3cce-efc0-4d25-82a1-da198842248f</id>
@@ -651,9 +675,9 @@
     <id>urn:intern-engine:workday:pipersandler:/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805</id>
     <title>Piper Sandler: 2027 Summer Internship Program – AI &amp; Data Engineering</title>
     <link href="https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805"/>
-    <updated>2026-12-05T01:51:09Z</updated>
+    <updated>2026-12-13T01:30:13Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Minneapolis, MN - HQ · $21/hr · Python, SQL, LLMs, AWS, GCP</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Minneapolis, MN - HQ · $21/hr · Python, SQL, LLMs, AWS, GCP · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:podium-automation:6dc6b245-29ff-4ba5-97b9-c7c535426aa8</id>
@@ -782,29 +806,5 @@
     <updated>2026-12-03T03:45:51Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · New York, New York, United States · 22 USD/hr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:396828</id>
-    <title>Mayo Clinic: Intern- Computational Pathology and AI 🛂</title>
-    <link href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828"/>
-    <updated>2026-12-03T03:45:51Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Rochester, MN, United States · Java, C++, SQL, Angular · sponsorship: no-sponsorship · H-1B track record: ~585 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000164843655</id>
-    <title>Bosch: AI Research Intern</title>
-    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000164843655"/>
-    <updated>2026-12-03T03:45:51Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Pittsburgh, PA, United States · Python, PyTorch, Computer Vision · H-1B track record: ~188 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:blackrock:/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339</id>
-    <title>BlackRock: 2027 CUNY Sophomore Internship Program - Technology - Software Engineering - New York</title>
-    <link href="https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339"/>
-    <updated>2026-12-09T18:47:50Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York, NY · status: closed</summary>
   </entry>
 </feed>
