@@ -5,16 +5,8 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-13T01:30:13Z</updated>
+  <updated>2026-12-13T14:59:14Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
-  <entry>
-    <id>urn:intern-engine:workday:veradigm:/job/Raleigh-NC/Software-Development-Intern_JR11267</id>
-    <title>Veradigm: Software Development Intern 🛂</title>
-    <link href="https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267"/>
-    <updated>2026-12-13T01:30:13Z</updated>
-    <category term="Winter 2027"/>
-    <summary>Winter 2027 · Software · Raleigh, NC · C# · sponsorship: no-sponsorship · status: closed</summary>
-  </entry>
   <entry>
     <id>urn:intern-engine:workday:theclearinghouse:/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251</id>
     <title>The Clearing House: Intern, Data &amp; AI</title>
@@ -30,6 +22,14 @@
     <updated>2026-12-13T01:30:13Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Security · North Carolina - Winston-Salem Office · Linux, Python, Bash</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:veradigm:/job/Raleigh-NC/Software-Development-Intern_JR11267</id>
+    <title>Veradigm: Software Development Intern 🛂</title>
+    <link href="https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267"/>
+    <updated>2026-12-13T01:30:13Z</updated>
+    <category term="Winter 2027"/>
+    <summary>Winter 2027 · Software · Raleigh, NC · C# · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:blueskyinnovators:5509134008</id>
@@ -163,9 +163,9 @@
     <id>urn:intern-engine:greenhouse:planetlabs:8448489</id>
     <title>Planet: Intern, Software Engineer - Enterprise AI</title>
     <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8448489"/>
-    <updated>2026-12-11T01:56:49Z</updated>
+    <updated>2026-12-13T14:59:13Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · Python, SQL, LLMs, AWS, GCP</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · Python, SQL, LLMs, AWS, GCP · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8976875002</id>

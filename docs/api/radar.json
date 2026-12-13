@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-13T01:30:13Z",
- "data_as_of": "2026-12-13T01:30:13Z",
- "rendered_at": "2026-12-13T01:30:13Z",
+ "generated_at": "2026-12-13T14:59:14Z",
+ "data_as_of": "2026-12-13T14:59:14Z",
+ "rendered_at": "2026-12-13T14:59:14Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -4329,7 +4329,7 @@
    "expected": "2026-11-05",
    "days_until": -38,
    "status": "open",
-   "url": "https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Platform-Engineering_R14024",
+   "url": "https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Dallas-TX/Summer-2027-Internship---Dallas--TX---Platform-Engineering_R14020",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -5190,25 +5190,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-12-09"
-   }
-  },
-  {
-   "company": "Planet",
-   "last_cycle_posted": "",
-   "posted_on": "2026-12-10",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-12-10",
-   "days_until": -3,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-12-10"
    }
   },
   {
@@ -10488,6 +10469,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-12-02"
+   }
+  },
+  {
+   "company": "Planet",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-10",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-10",
+   "days_until": -3,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-10"
    }
   }
  ],
