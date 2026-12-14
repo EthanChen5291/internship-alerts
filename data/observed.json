@@ -2497,9 +2497,10 @@
      "first_posted": "2026-08-24",
      "role_ids": [
       "workday:freddiemac:/job/McLean-VA/Multifamily-Software-Development-Intern---Summer-2027_JR17564",
-      "workday:freddiemac:/job/McLean-VA/Single-Family-Software-Developer-Intern--Summer-2027_JR17544"
+      "workday:freddiemac:/job/McLean-VA/Single-Family-Software-Developer-Intern--Summer-2027_JR17544",
+      "workday:freddiemac:/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -5720,9 +5721,10 @@
      "first_posted": "2026-10-20",
      "role_ids": [
       "workday:salesforce:/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1",
-      "workday:salesforce:/job/California---San-Francisco/Summer-2027-Intern---Applied-AI-Strategy---Research_JR367516-3"
+      "workday:salesforce:/job/California---San-Francisco/Summer-2027-Intern---Applied-AI-Strategy---Research_JR367516-3",
+      "workday:salesforce:/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -6034,6 +6036,7 @@
     "Summer 2027": {
      "first_posted": "2026-09-03",
      "role_ids": [
+      "ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639",
       "ashby:skydio:370da6a5-5ae6-48fe-8e08-9b1dcc63bf34",
       "ashby:skydio:79fdda46-4ff5-42c7-b208-55f2084cdb8c",
       "ashby:skydio:8994767e-fd53-4ca2-b0ef-fe0923c1e260",
@@ -6043,7 +6046,7 @@
       "ashby:skydio:c85af510-9fe4-4167-a914-c3ab344bef03",
       "ashby:skydio:ec82eb16-a5b4-46e7-827a-326b33d7d2cb"
      ],
-     "count": 8
+     "count": 9
     }
    }
   },
@@ -7372,5 +7375,5 @@
    }
   }
  },
- "updated_at": "2026-12-14T05:35:08Z"
+ "updated_at": "2026-12-14T23:24:10Z"
 }

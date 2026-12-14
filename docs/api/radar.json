@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-14T05:35:08Z",
- "data_as_of": "2026-12-14T05:35:08Z",
- "rendered_at": "2026-12-14T05:35:09Z",
+ "generated_at": "2026-12-14T23:24:10Z",
+ "data_as_of": "2026-12-14T23:24:10Z",
+ "rendered_at": "2026-12-14T23:24:10Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -929,6 +929,25 @@
    "days_until": -112,
    "status": "open",
    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81251",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-08-24"
+   }
+  },
+  {
+   "company": "Freddie Mac",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-24",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-24",
+   "days_until": -112,
+   "status": "open",
+   "url": "https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -2201,7 +2220,7 @@
    "expected": "2026-09-10",
    "days_until": -95,
    "status": "open",
-   "url": "https://jobs.ashbyhq.com/bedrock-robotics/0331551e-c18e-428a-8e91-e6cb25c9c2e8",
+   "url": "https://jobs.ashbyhq.com/bedrock-robotics/8927dd7e-a48d-49a2-92eb-09ec059432f4",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -7813,25 +7832,6 @@
   },
   {
    "company": "BTI360",
-   "last_cycle_posted": "",
-   "posted_on": "2026-08-24",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-08-24",
-   "days_until": -112,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-08-24"
-   }
-  },
-  {
-   "company": "Freddie Mac",
    "last_cycle_posted": "",
    "posted_on": "2026-08-24",
    "precision": "day",

@@ -5,8 +5,40 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-14T05:35:08Z</updated>
+  <updated>2026-12-14T23:24:10Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:elvp.fa.us2.oraclecloud.com:2857</id>
+    <title>City of Greeley: Intern (II-III) - AI Development and Testing</title>
+    <link href="https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857"/>
+    <updated>2026-12-14T23:24:10Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Greeley, CO, United States · Python, JavaScript</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639</id>
+    <title>Skydio: Wireless Software Engineer Intern - Summer 2027</title>
+    <link href="https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639"/>
+    <updated>2026-12-14T23:24:10Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · San Mateo, California, United States · $47/hr · Python, C++, SQL · H-1B track record: ~26 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:freddiemac:/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892</id>
+    <title>Freddie Mac: Software Engineering and Data Intern - Summer 2027</title>
+    <link href="https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892"/>
+    <updated>2026-12-14T23:24:10Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · McLean, VA</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:salesforce:/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1</id>
+    <title>Salesforce: Summer 2027 Intern - AI Builder</title>
+    <link href="https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1"/>
+    <updated>2026-12-14T23:24:10Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · New York - New York · $47–$57/hr · Python, TypeScript, JavaScript, LLMs · H-1B track record: ~501 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:breezy:beli:2fc40eefdc15</id>
     <title>Beli: Software Engineer Intern - Summer 2027</title>
@@ -321,7 +353,7 @@
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8443526</id>
-    <title>Smartsheet: Software Engineering Internship, Table Team</title>
+    <title>Smartsheet: Software Engineering Internship - Table Team</title>
     <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526"/>
     <updated>2026-12-09T04:42:36Z</updated>
     <category term="Summer 2027"/>
@@ -337,7 +369,7 @@
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8460760</id>
-    <title>Smartsheet: Software Engineering Internship, vsActual</title>
+    <title>Smartsheet: Software Engineering Internship - vsActual</title>
     <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"/>
     <updated>2026-12-09T04:42:36Z</updated>
     <category term="Summer 2027"/>
@@ -345,7 +377,7 @@
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8464329</id>
-    <title>Smartsheet: Software Engineering Internship, Knowledge Graph Team</title>
+    <title>Smartsheet: Software Engineering Internship - Knowledge Graph Team</title>
     <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"/>
     <updated>2026-12-09T04:42:36Z</updated>
     <category term="Summer 2027"/>
@@ -774,37 +806,5 @@
     <updated>2026-12-03T18:46:11Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Longmont, CO, United States · Python, C++, Rust, PyTorch, TensorFlow · H-1B track record: ~60 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:atlassian:atlassian:27403</id>
-    <title>Atlassian: Financial Data Analyst Intern, 2027 Summer U.S.</title>
-    <link href="https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job?mode=apply"/>
-    <updated>2026-12-03T03:45:51Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, United States · $53/hr · SQL · H-1B track record: ~217 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:gofundme:8438752</id>
-    <title>GoFundMe: Machine Learning Engineer Intern, Summer 2027</title>
-    <link href="https://job-boards.greenhouse.io/gofundme/jobs/8438752"/>
-    <updated>2026-12-03T03:45:51Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · SQL, PyTorch, scikit-learn, LLMs, AWS · H-1B track record: ~11 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:podium81:8396524</id>
-    <title>Podium: Software Engineering Intern</title>
-    <link href="https://job-boards.greenhouse.io/podium81/jobs/8396524"/>
-    <updated>2026-12-03T03:45:51Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Lehi, Utah · Python, Java, TypeScript, JavaScript, Ruby</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8969975002</id>
-    <title>Samsung Research America: 2027 Summer Intern, AI Wireless Research</title>
-    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002"/>
-    <updated>2026-12-03T03:45:51Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Berkeley Heights, New Jersey, United States · Python, PyTorch, TensorFlow, scikit-learn, Pandas · H-1B track record: ~98 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
