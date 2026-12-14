@@ -1,25 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "oracle:elvp.fa.us2.oraclecloud.com:2857",
-      "ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639",
-      "workday:freddiemac:/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892",
-      "greenhouse:robinhood:8142961",
-      "workday:salesforce:/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1"
-    ],
-    "telegram": [
-      "oracle:elvp.fa.us2.oraclecloud.com:2857",
-      "ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639",
-      "workday:freddiemac:/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892",
-      "greenhouse:robinhood:8142961",
-      "workday:salesforce:/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1"
-    ],
-    "personal_email": [
-      "oracle:elvp.fa.us2.oraclecloud.com:2857",
-      "ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639",
-      "workday:freddiemac:/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892",
-      "greenhouse:robinhood:8142961",
-      "workday:salesforce:/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
