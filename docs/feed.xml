@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-13T14:59:14Z</updated>
+  <updated>2026-12-14T05:35:08Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:breezy:beli:2fc40eefdc15</id>
+    <title>Beli: Software Engineer Intern - Summer 2027</title>
+    <link href="https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027"/>
+    <updated>2026-12-14T05:35:08Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · New York, NY</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:theclearinghouse:/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251</id>
     <title>The Clearing House: Intern, Data &amp; AI</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-03T03:45:51Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Berkeley Heights, New Jersey, United States · Python, PyTorch, TensorFlow, scikit-learn, Pandas · H-1B track record: ~98 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:esrtreit:fd0e14b8-26a3-4bd7-926c-a62f6c6c1340</id>
-    <title>Empire State Realty Trust: Network &amp; Infrastructure Intern</title>
-    <link href="https://jobs.lever.co/esrtreit/fd0e14b8-26a3-4bd7-926c-a62f6c6c1340"/>
-    <updated>2026-12-03T03:45:51Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · New York, New York, United States · 22 USD/hr</summary>
   </entry>
 </feed>

@@ -1,7 +1,13 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "breezy:beli:2fc40eefdc15"
+    ],
+    "telegram": [
+      "breezy:beli:2fc40eefdc15"
+    ],
+    "personal_email": [
+      "breezy:beli:2fc40eefdc15"
+    ]
   }
 }
