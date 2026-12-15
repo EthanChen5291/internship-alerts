@@ -5,15 +5,39 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-14T23:24:10Z</updated>
+  <updated>2026-12-15T17:02:00Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
   <entry>
-    <id>urn:intern-engine:oracle:elvp.fa.us2.oraclecloud.com:2857</id>
-    <title>City of Greeley: Intern (II-III) - AI Development and Testing</title>
-    <link href="https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857"/>
-    <updated>2026-12-14T23:24:10Z</updated>
+    <id>urn:intern-engine:recruitee:guardify:2467795</id>
+    <title>Guardify: Software Engineering Intern</title>
+    <link href="https://guardify.recruitee.com/o/software-engineering-intern-1"/>
+    <updated>2026-12-15T17:02:00Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Greeley, CO, United States · Python, JavaScript</summary>
+    <summary>Not stated · Software · Omaha, Nebraska, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0</id>
+    <title>Quest Analytics: Data Engineer Intern - Summer 2027 🛂</title>
+    <link href="https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0"/>
+    <updated>2026-12-15T17:02:00Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Overland Park, KS · Python, SQL · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ewvl.fa.us8.oraclecloud.com:2164</id>
+    <title>Savannah River National Laboratory: ASPIRE Software Developer Undergraduate Intern 🇺🇸</title>
+    <link href="https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2164"/>
+    <updated>2026-12-15T17:02:00Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Aiken, SC, United States · Python, C#, SQL, Linux · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:farmcreditbankoftexas:4551802009</id>
+    <title>Farm Credit Bank of Texas: Data Engineer Intern - Cloud Data Platform, ML &amp; AI</title>
+    <link href="https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009"/>
+    <updated>2026-12-15T17:02:00Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Austin, TX · Python, SQL, LLMs, AWS, GCP · H-1B track record: ~14 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639</id>
@@ -22,6 +46,14 @@
     <updated>2026-12-14T23:24:10Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · San Mateo, California, United States · $47/hr · Python, C++, SQL · H-1B track record: ~26 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:elvp.fa.us2.oraclecloud.com:2857</id>
+    <title>City of Greeley: Intern (II-III) - AI Development and Testing</title>
+    <link href="https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857"/>
+    <updated>2026-12-14T23:24:10Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Greeley, CO, United States · Python, JavaScript</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:freddiemac:/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892</id>
@@ -83,9 +115,9 @@
     <id>urn:intern-engine:greenhouse:cssmerge:8982023002</id>
     <title>Atoms: AI Research Intern  (BS/MS)</title>
     <link href="https://job-boards.greenhouse.io/cssmerge/jobs/8982023002"/>
-    <updated>2026-12-12T09:24:16Z</updated>
+    <updated>2026-12-15T17:02:00Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Mountain View, CA · $70/hr · Python, C++, PyTorch</summary>
+    <summary>Not stated · Data &amp; ML/AI · Mountain View, CA · $70/hr · Python, C++, PyTorch · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:echodyneinternships:4734264006</id>
@@ -203,9 +235,9 @@
     <id>urn:intern-engine:greenhouse:planetlabs:8448489</id>
     <title>Planet: Intern, Software Engineer - Enterprise AI</title>
     <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8448489"/>
-    <updated>2026-12-13T14:59:13Z</updated>
+    <updated>2026-12-11T01:56:49Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · Python, SQL, LLMs, AWS, GCP · status: closed</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · Python, SQL, LLMs, AWS, GCP</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8976875002</id>
@@ -339,9 +371,9 @@
     <id>urn:intern-engine:greenhouse:mercury:6284031004</id>
     <title>Mercury: Software Engineering Intern - Summer 2027</title>
     <link href="https://job-boards.greenhouse.io/mercury/jobs/6284031004"/>
-    <updated>2026-12-09T04:42:36Z</updated>
+    <updated>2026-12-15T17:02:00Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York, NY or San Francisco, CA · TypeScript, SQL, React</summary>
+    <summary>Summer 2027 · Software · New York, NY or San Francisco, CA · TypeScript, SQL, React · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8971522002</id>
@@ -774,37 +806,5 @@
     <updated>2026-12-03T18:46:11Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · San Francisco, CA · Python, Java, TypeScript, JavaScript, Swift · H-1B track record: ~11 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:langanengineeringandenvironmentalservicesllc:4451342009</id>
-    <title>Langan Engineering &amp; Environmental Services: Intern/Co-op - Cyber Security (Spring &amp; Summer 2027)</title>
-    <link href="https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451342009"/>
-    <updated>2026-12-03T18:46:11Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Parsippany, NJ</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:diamondfoundry:dbc873fa-215c-4eaf-b571-49eb34f47a85</id>
-    <title>Diamond Foundry: Front End Engineering Team Intern</title>
-    <link href="https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85"/>
-    <updated>2026-12-11T01:56:49Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Bay Area, California · 35–45 USD/hr · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:352642</id>
-    <title>Oracle: OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027</title>
-    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642"/>
-    <updated>2026-12-03T18:46:11Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Nashville, TN, United States · $74.1k–$148.3k/yr · Kubernetes</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Solidigm:744000165085689</id>
-    <title>Solidigm: AI Software Engineer Intern</title>
-    <link href="https://jobs.smartrecruiters.com/Solidigm/744000165085689"/>
-    <updated>2026-12-03T18:46:11Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Longmont, CO, United States · Python, C++, Rust, PyTorch, TensorFlow · H-1B track record: ~60 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

@@ -1,7 +1,25 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "recruitee:guardify:2467795",
+      "lever:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0",
+      "oracle:ewvl.fa.us8.oraclecloud.com:2164",
+      "greenhouse:farmcreditbankoftexas:4551802009",
+      "greenhouse:planetlabs:8448489"
+    ],
+    "telegram": [
+      "recruitee:guardify:2467795",
+      "lever:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0",
+      "oracle:ewvl.fa.us8.oraclecloud.com:2164",
+      "greenhouse:farmcreditbankoftexas:4551802009",
+      "greenhouse:planetlabs:8448489"
+    ],
+    "personal_email": [
+      "recruitee:guardify:2467795",
+      "lever:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0",
+      "oracle:ewvl.fa.us8.oraclecloud.com:2164",
+      "greenhouse:farmcreditbankoftexas:4551802009",
+      "greenhouse:planetlabs:8448489"
+    ]
   }
 }
