@@ -4517,6 +4517,18 @@
     }
    }
   },
+  "nightwing intelligence solutions": {
+   "name": "Nightwing Intelligence Solutions",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-16",
+     "role_ids": [
+      "workday:nwis:/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348"
+     ],
+     "count": 1
+    }
+   }
+  },
   "nissan": {
    "name": "Nissan",
    "cycles": {
@@ -6912,9 +6924,10 @@
     "Summer 2027": {
      "first_posted": "2026-11-25",
      "role_ids": [
+      "workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411",
       "workday:vrtx:/job/Boston-MA/Summer-Intern-2027--Digital-Pathology-and-AI-Validation_REQ-31421"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -7379,5 +7392,5 @@
    }
   }
  },
- "updated_at": "2026-12-16T08:00:32Z"
+ "updated_at": "2026-12-16T18:52:59Z"
 }

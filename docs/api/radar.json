@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T08:00:32Z",
- "data_as_of": "2026-12-16T08:00:32Z",
- "rendered_at": "2026-12-16T08:00:32Z",
+ "generated_at": "2026-12-16T18:52:59Z",
+ "data_as_of": "2026-12-16T18:52:59Z",
+ "rendered_at": "2026-12-16T18:53:00Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -3056,7 +3056,7 @@
    "expected": "2026-10-01",
    "days_until": -76,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003?gh_jid=8005821003",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -3076,25 +3076,6 @@
    "days_until": -75,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-02"
-   }
-  },
-  {
-   "company": "Arc",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-02",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-02",
-   "days_until": -75,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5442881008",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -3578,25 +3559,6 @@
    }
   },
   {
-   "company": "Amplify",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-19",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-19",
-   "days_until": -58,
-   "status": "open",
-   "url": "https://jobs.ashbyhq.com/amplify/855d22a3-f15e-49f6-854c-29e505653efa",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-19"
-   }
-  },
-  {
    "company": "Zebra Technologies",
    "last_cycle_posted": "",
    "posted_on": "2026-10-19",
@@ -3854,7 +3816,7 @@
    "expected": "2026-10-23",
    "days_until": -54,
    "status": "open",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
    "note": "fall opening",
    "provenance": {
     "type": "engine-observed",
@@ -4823,7 +4785,7 @@
    "expected": "2026-11-25",
    "days_until": -21,
    "status": "open",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-Intern-2027--Digital-Pathology-and-AI-Validation_REQ-31421",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -5190,6 +5152,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-12-11"
+   }
+  },
+  {
+   "company": "Nightwing Intelligence Solutions",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-16",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-16",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-16"
    }
   },
   {
@@ -9503,6 +9484,25 @@
    }
   },
   {
+   "company": "Arc",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-02",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-02",
+   "days_until": -75,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-02"
+   }
+  },
+  {
    "company": "Harvey",
    "last_cycle_posted": "",
    "posted_on": "2026-10-02",
@@ -9823,6 +9823,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-10-16"
+   }
+  },
+  {
+   "company": "Amplify",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-19",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-19",
+   "days_until": -58,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-19"
    }
   },
   {
@@ -10510,5 +10529,5 @@
    }
   }
  ],
- "count": 553
+ "count": 554
 }

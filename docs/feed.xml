@@ -5,8 +5,40 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-16T08:00:32Z</updated>
+  <updated>2026-12-16T18:52:59Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732</id>
+    <title>Nokia: Bell Labs Machine Learning &amp; AI Intern</title>
+    <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732"/>
+    <updated>2026-12-16T18:52:59Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:nwis:/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348</id>
+    <title>Nightwing Intelligence Solutions: Software Developer Intern/Coop 🇺🇸</title>
+    <link href="https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348"/>
+    <updated>2026-12-16T18:52:59Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · AL600: 600 Boulevard South, Huntsville, AL · Python, C++, Linux, Git · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411</id>
+    <title>Vertex Pharmaceuticals: Summer 2027 Intern, Statistical Programming 🛂</title>
+    <link href="https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411"/>
+    <updated>2026-12-16T18:52:59Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Boston, MA · Python, LLMs, Azure, Git · sponsorship: no-sponsorship · H-1B track record: ~171 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:corcepttherapeutics:6290315004</id>
+    <title>Corcept Therapeutics: Oncology Data Strategy, Digital &amp; Infrastructure Intern</title>
+    <link href="https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004"/>
+    <updated>2026-12-16T08:00:31Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Redwood City, California, United States · $27/hr · SQL</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:lever:esrtreit:86ac6ccc-33d8-4130-8cf2-969a9a78c18d</id>
     <title>Empire State Realty Trust: AI Intern</title>
@@ -14,14 +46,6 @@
     <updated>2026-12-16T08:00:31Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · New York, New York, United States · 22 USD/hr · Python, Java, JavaScript, LLMs, GraphQL</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11333</id>
-    <title>Ralliant: AI Product Quality &amp; Innovation Intern (Summer 2027)</title>
-    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333"/>
-    <updated>2026-12-16T08:00:31Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Beaverton, OR, United States · Python</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c</id>
@@ -32,20 +56,20 @@
     <summary>Not stated · Data &amp; ML/AI · Palo Alto, CA · $30–$55/hr · Python, Go, AWS, GCP, Kubernetes</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11333</id>
+    <title>Ralliant: AI Product Quality &amp; Innovation Intern (Summer 2027)</title>
+    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333"/>
+    <updated>2026-12-16T08:00:31Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Beaverton, OR, United States · Python</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017463056</id>
     <title>AbbVie: 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern</title>
     <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017463056"/>
     <updated>2026-12-16T08:00:31Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States (Hybrid) · Python, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:corcepttherapeutics:6290315004</id>
-    <title>Corcept Therapeutics: Oncology Data Strategy, Digital &amp; Infrastructure Intern</title>
-    <link href="https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004"/>
-    <updated>2026-12-16T08:00:31Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Redwood City, California, United States · $27/hr · SQL</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:marmon:/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460</id>
@@ -219,9 +243,9 @@
     <id>urn:intern-engine:greenhouse:redapt:5507059008</id>
     <title>Redapt: Artificial Intelligence (AI) Intern</title>
     <link href="https://job-boards.greenhouse.io/redapt/jobs/5507059008"/>
-    <updated>2026-12-11T18:06:56Z</updated>
+    <updated>2026-12-16T18:52:59Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Las Vegas, Nevada, United States · Python, SQL, Pandas, Azure, Linux</summary>
+    <summary>Not stated · Data &amp; ML/AI · Las Vegas, Nevada, United States · Python, SQL, Pandas, Azure, Linux · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27</id>
@@ -659,9 +683,9 @@
     <id>urn:intern-engine:greenhouse:grvty:4538647009</id>
     <title>GRVTY: AI Scientist Intern</title>
     <link href="https://job-boards.greenhouse.io/grvty/jobs/4538647009"/>
-    <updated>2026-12-07T21:44:50Z</updated>
+    <updated>2026-12-16T18:52:59Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Cambridge, Massachusetts, United States · Python</summary>
+    <summary>Not stated · Data &amp; ML/AI · Cambridge, Massachusetts, United States · Python · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:heartflowinc:6279609004</id>
@@ -747,17 +771,17 @@
     <id>urn:intern-engine:greenhouse:terrapowerllc:4535157009</id>
     <title>TerraPower: AI Developer Intern - HR Technology &amp; Workforce Intelligence</title>
     <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009"/>
-    <updated>2026-12-05T18:55:52Z</updated>
+    <updated>2026-12-16T18:52:59Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
+    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:terrapowerllc:4535287009</id>
     <title>TerraPower: AI Developer Intern - Finance</title>
     <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"/>
-    <updated>2026-12-05T18:55:52Z</updated>
+    <updated>2026-12-16T18:52:59Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
+    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:terrapowerllc:4535321009</id>
@@ -782,29 +806,5 @@
     <updated>2026-12-05T01:51:09Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Chicago, IL · $25/hr · Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:usafacts:4532708009</id>
-    <title>USAFacts: Graduate Research &amp; Data Analyst Intern</title>
-    <link href="https://job-boards.greenhouse.io/usafacts/jobs/4532708009"/>
-    <updated>2026-12-05T01:51:09Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · $33/hr · Python, SQL</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:pipersandler:/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805</id>
-    <title>Piper Sandler: 2027 Summer Internship Program – AI &amp; Data Engineering</title>
-    <link href="https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805"/>
-    <updated>2026-12-13T01:30:13Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Minneapolis, MN - HQ · $21/hr · Python, SQL, LLMs, AWS, GCP · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:podium-automation:6dc6b245-29ff-4ba5-97b9-c7c535426aa8</id>
-    <title>Podium Automation: Software Engineer Intern (Summer 2027)</title>
-    <link href="https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8"/>
-    <updated>2026-12-04T18:57:20Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York City · TypeScript, SQL, AWS, Docker, Terraform</summary>
   </entry>
 </feed>
