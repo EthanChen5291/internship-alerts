@@ -5,15 +5,63 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-15T17:02:00Z</updated>
+  <updated>2026-12-16T08:00:32Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
   <entry>
-    <id>urn:intern-engine:recruitee:guardify:2467795</id>
-    <title>Guardify: Software Engineering Intern</title>
-    <link href="https://guardify.recruitee.com/o/software-engineering-intern-1"/>
+    <id>urn:intern-engine:lever:esrtreit:86ac6ccc-33d8-4130-8cf2-969a9a78c18d</id>
+    <title>Empire State Realty Trust: AI Intern</title>
+    <link href="https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d"/>
+    <updated>2026-12-16T08:00:31Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · New York, New York, United States · 22 USD/hr · Python, Java, JavaScript, LLMs, GraphQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11333</id>
+    <title>Ralliant: AI Product Quality &amp; Innovation Intern (Summer 2027)</title>
+    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333"/>
+    <updated>2026-12-16T08:00:31Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Beaverton, OR, United States · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c</id>
+    <title>Woven: Machine Learning Platform Engineer (Internship)</title>
+    <link href="https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c"/>
+    <updated>2026-12-16T08:00:31Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Palo Alto, CA · $30–$55/hr · Python, Go, AWS, GCP, Kubernetes</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017463056</id>
+    <title>AbbVie: 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017463056"/>
+    <updated>2026-12-16T08:00:31Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States (Hybrid) · Python, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:corcepttherapeutics:6290315004</id>
+    <title>Corcept Therapeutics: Oncology Data Strategy, Digital &amp; Infrastructure Intern</title>
+    <link href="https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004"/>
+    <updated>2026-12-16T08:00:31Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Redwood City, California, United States · $27/hr · SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:marmon:/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460</id>
+    <title>Marmon Holdings: AI Development Intern, Data Services Intern</title>
+    <link href="https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460"/>
+    <updated>2026-12-16T08:00:31Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Chicago, IL · Python, TypeScript, JavaScript, SQL, LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:farmcreditbankoftexas:4551802009</id>
+    <title>Farm Credit Bank of Texas: Data Engineer Intern - Cloud Data Platform, ML &amp; AI</title>
+    <link href="https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009"/>
     <updated>2026-12-15T17:02:00Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · Omaha, Nebraska, United States</summary>
+    <summary>Not stated · Data &amp; ML/AI · Austin, TX · Python, SQL, LLMs, AWS, GCP · H-1B track record: ~14 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0</id>
@@ -32,12 +80,12 @@
     <summary>Not stated · Software · Aiken, SC, United States · Python, C#, SQL, Linux · sponsorship: citizens-only</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:farmcreditbankoftexas:4551802009</id>
-    <title>Farm Credit Bank of Texas: Data Engineer Intern - Cloud Data Platform, ML &amp; AI</title>
-    <link href="https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009"/>
+    <id>urn:intern-engine:recruitee:guardify:2467795</id>
+    <title>Guardify: Software Engineering Intern</title>
+    <link href="https://guardify.recruitee.com/o/software-engineering-intern-1"/>
     <updated>2026-12-15T17:02:00Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Austin, TX · Python, SQL, LLMs, AWS, GCP · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+    <summary>Not stated · Software · Omaha, Nebraska, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639</id>
@@ -443,9 +491,9 @@
     <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017319524</id>
     <title>AbbVie: 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern</title>
     <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017319524"/>
-    <updated>2026-12-09T04:42:36Z</updated>
+    <updated>2026-12-16T07:57:49Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States (Hybrid) · Python, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States (Hybrid) · Python, HTML/CSS · status: closed · H-1B track record: ~303 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:LinkedIn3:744000166069249</id>
@@ -758,53 +806,5 @@
     <updated>2026-12-04T18:57:20Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · New York City · TypeScript, SQL, AWS, Docker, Terraform</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:dlhcorporation:5316431007</id>
-    <title>DLH: AI &amp; Technology Support Intern (Job 1552)</title>
-    <link href="https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · United States - Remote · $25–$38/hr · Python, Java, JavaScript, LLMs, Flask · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:sonatype:304ed253-5aa5-446d-b644-491cf80d28eb</id>
-    <title>Sonatype: Software Engineer Intern - 2027 Summer 🛂</title>
-    <link href="https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb"/>
-    <updated>2026-12-04T18:57:20Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Atlanta, GA - Hybrid · Python, Java, JavaScript, SQL, Ruby · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:159301</id>
-    <title>Honeywell: Full Stack Data Engineer (Masters Coop)</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159301"/>
-    <updated>2026-12-04T18:57:20Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Atlanta, GA, United States · Python, Java, C++</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:amazon:amazon:10619681</id>
-    <title>Amazon: Software Engineering Intern</title>
-    <link href="https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern"/>
-    <updated>2026-12-04T09:56:14Z</updated>
-    <category term="Not stated"/>
-    <summary>14 openings · Not stated · Software · San Francisco, California, USA · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:cariadinc:5500796008</id>
-    <title>CARIAD: Contract - Intern Engineer I, VLA Triage &amp;  Infrastructure Optimization / ​No Relocation Assistance, Must Be Able To Start Right Away</title>
-    <link href="https://job-boards.greenhouse.io/cariadinc/jobs/5500796008"/>
-    <updated>2026-12-08T07:41:31Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Mountain View, CA · Python, C++, PyTorch, Linux, Git · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:gofundme:8380406</id>
-    <title>GoFundMe: Software Engineer Intern, Summer 2027</title>
-    <link href="https://job-boards.greenhouse.io/gofundme/jobs/8380406"/>
-    <updated>2026-12-03T18:46:11Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Francisco, CA · Python, Java, TypeScript, JavaScript, Swift · H-1B track record: ~11 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
