@@ -1,19 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732",
-      "workday:nwis:/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
-      "workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411"
-    ],
-    "telegram": [
-      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732",
-      "workday:nwis:/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
-      "workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411"
-    ],
-    "personal_email": [
-      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732",
-      "workday:nwis:/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
-      "workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
