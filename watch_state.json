@@ -76,6 +76,16 @@
  "recent": [
   {
    "category": "Software",
+   "company": "Amazon",
+   "first_seen_at": "2026-12-16T04:45:02Z",
+   "id": "amazon:amazon:10622146",
+   "location": "San Francisco, California, USA",
+   "season": "Not stated",
+   "title": "Software Engineering Intern",
+   "url": "https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern"
+  },
+  {
+   "category": "Software",
    "company": "Oracle",
    "first_seen_at": "2026-12-12T06:40:07Z",
    "id": "oracle:eeho.fa.us2.oraclecloud.com:353768",
@@ -409,6 +419,7 @@
   "amazon:amazon:10621264",
   "amazon:amazon:10621265",
   "amazon:amazon:10621266",
+  "amazon:amazon:10622146",
   "amazon:amazon:10622148",
   "amazon:amazon:10622149",
   "amazon:amazon:10622150",
@@ -497,5 +508,5 @@
   "smartrecruiters:ServiceNow:744000161594249",
   "smartrecruiters:ServiceNow:744000162827365"
  ],
- "updated_at": "2026-12-15T10:04:25Z"
+ "updated_at": "2026-12-16T04:45:02Z"
 }
