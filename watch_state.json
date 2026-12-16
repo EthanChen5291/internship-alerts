@@ -75,6 +75,26 @@
  ],
  "recent": [
   {
+   "category": "Data & ML/AI",
+   "company": "Amazon",
+   "first_seen_at": "2026-12-16T22:47:15Z",
+   "id": "amazon:amazon:10631376",
+   "location": "Boston, Massachusetts, USA",
+   "season": "Summer 2027",
+   "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
+   "url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence"
+  },
+  {
+   "category": "Software",
+   "company": "Anduril",
+   "first_seen_at": "2026-12-16T22:47:15Z",
+   "id": "greenhouse:andurilindustries:5275839007",
+   "location": "Washington, District of Columbia, United States",
+   "season": "Summer 2027",
+   "title": "2027 Software Engineer Intern - Connected Warfare",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007"
+  },
+  {
    "category": "Software",
    "company": "Amazon",
    "first_seen_at": "2026-12-16T04:45:02Z",
@@ -428,6 +448,7 @@
   "amazon:amazon:10622153",
   "amazon:amazon:10622155",
   "amazon:amazon:10623992",
+  "amazon:amazon:10631376",
   "ashby:notion:27090d0f-07d3-419b-adaa-837b5e22f947",
   "ashby:notion:3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
   "ashby:notion:43ffba97-b64a-4c6a-ac13-c803253c9413",
@@ -443,6 +464,7 @@
   "greenhouse:andurilindustries:5239083007",
   "greenhouse:andurilindustries:5269977007",
   "greenhouse:andurilindustries:5274037007",
+  "greenhouse:andurilindustries:5275839007",
   "greenhouse:coinbase:8168315",
   "greenhouse:coinbase:8175441",
   "greenhouse:coinbase:8175471",
@@ -508,5 +530,5 @@
   "smartrecruiters:ServiceNow:744000161594249",
   "smartrecruiters:ServiceNow:744000162827365"
  ],
- "updated_at": "2026-12-16T15:40:31Z"
+ "updated_at": "2026-12-16T22:47:15Z"
 }
