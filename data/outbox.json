@@ -1,7 +1,34 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "amazon:amazon:10631376",
+      "greenhouse:andurilindustries:5275839007",
+      "workday:copart:/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247",
+      "greenhouse:figureai:4736955006",
+      "greenhouse:figureai:4736969006",
+      "greenhouse:keyfactorinccampusrecruiting:6290647004",
+      "greenhouse:planetlabs:8458657",
+      "greenhouse:smartsheetjobads:8497149"
+    ],
+    "telegram": [
+      "amazon:amazon:10631376",
+      "greenhouse:andurilindustries:5275839007",
+      "workday:copart:/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247",
+      "greenhouse:figureai:4736955006",
+      "greenhouse:figureai:4736969006",
+      "greenhouse:keyfactorinccampusrecruiting:6290647004",
+      "greenhouse:planetlabs:8458657",
+      "greenhouse:smartsheetjobads:8497149"
+    ],
+    "personal_email": [
+      "amazon:amazon:10631376",
+      "greenhouse:andurilindustries:5275839007",
+      "workday:copart:/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247",
+      "greenhouse:figureai:4736955006",
+      "greenhouse:figureai:4736969006",
+      "greenhouse:keyfactorinccampusrecruiting:6290647004",
+      "greenhouse:planetlabs:8458657",
+      "greenhouse:smartsheetjobads:8497149"
+    ]
   }
 }

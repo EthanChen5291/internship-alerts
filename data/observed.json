@@ -343,7 +343,7 @@
     },
     "Summer 2027": {
      "first_posted": "2026-05-13",
-     "count": 23,
+     "count": 24,
      "role_ids": [
       "amazon:amazon:10418355",
       "amazon:amazon:10456239",
@@ -367,7 +367,8 @@
       "amazon:amazon:10605132",
       "amazon:amazon:10605141",
       "amazon:amazon:10606968",
-      "amazon:amazon:10609992"
+      "amazon:amazon:10609992",
+      "amazon:amazon:10631376"
      ]
     }
    }
@@ -537,12 +538,13 @@
    "cycles": {
     "Summer 2027": {
      "first_posted": "2026-06-10",
-     "count": 4,
+     "count": 5,
      "role_ids": [
       "greenhouse:andurilindustries:5148079007",
       "greenhouse:andurilindustries:5239083007",
       "greenhouse:andurilindustries:5269977007",
-      "greenhouse:andurilindustries:5274037007"
+      "greenhouse:andurilindustries:5274037007",
+      "greenhouse:andurilindustries:5275839007"
      ]
     }
    }
@@ -2387,6 +2389,14 @@
      "role_ids": [
       "greenhouse:figureai:4691070006"
      ]
+    },
+    "Summer 2027": {
+     "first_posted": "2026-12-16",
+     "role_ids": [
+      "greenhouse:figureai:4736955006",
+      "greenhouse:figureai:4736969006"
+     ],
+     "count": 2
     }
    }
   },
@@ -5086,9 +5096,10 @@
     "Summer 2027": {
      "first_posted": "2026-12-10",
      "role_ids": [
-      "greenhouse:planetlabs:8448489"
+      "greenhouse:planetlabs:8448489",
+      "greenhouse:planetlabs:8458657"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -6091,9 +6102,10 @@
       "greenhouse:smartsheetjobads:8469895",
       "greenhouse:smartsheetjobads:8473930",
       "greenhouse:smartsheetjobads:8477285",
+      "greenhouse:smartsheetjobads:8497149",
       "greenhouse:smartsheetur:8457811"
      ],
-     "count": 8
+     "count": 9
     }
    }
   },
@@ -7392,5 +7404,5 @@
    }
   }
  },
- "updated_at": "2026-12-16T18:52:59Z"
+ "updated_at": "2026-12-17T00:54:29Z"
 }
