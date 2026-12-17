@@ -1,7 +1,46 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "rippling:greenlancer:2881d279-dd39-48d8-a046-e970829c6bdc",
+      "oracle:ibqbjb.fa.ocs.oraclecloud.com:159306",
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42941",
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42891",
+      "greenhouse:summer2027:4399941009",
+      "greenhouse:formlabsinternships:8223362",
+      "smartrecruiters:Intuitive:744000167742699",
+      "workday:monolithicpower:/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190",
+      "greenhouse:planetlabs:8458485",
+      "greenhouse:planetlabs:8496900",
+      "greenhouse:terrapowerllc:4535287009",
+      "greenhouse:thenewyorktimes:4765079005"
+    ],
+    "telegram": [
+      "rippling:greenlancer:2881d279-dd39-48d8-a046-e970829c6bdc",
+      "oracle:ibqbjb.fa.ocs.oraclecloud.com:159306",
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42941",
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42891",
+      "greenhouse:summer2027:4399941009",
+      "greenhouse:formlabsinternships:8223362",
+      "smartrecruiters:Intuitive:744000167742699",
+      "workday:monolithicpower:/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190",
+      "greenhouse:planetlabs:8458485",
+      "greenhouse:planetlabs:8496900",
+      "greenhouse:terrapowerllc:4535287009",
+      "greenhouse:thenewyorktimes:4765079005"
+    ],
+    "personal_email": [
+      "rippling:greenlancer:2881d279-dd39-48d8-a046-e970829c6bdc",
+      "oracle:ibqbjb.fa.ocs.oraclecloud.com:159306",
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42941",
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42891",
+      "greenhouse:summer2027:4399941009",
+      "greenhouse:formlabsinternships:8223362",
+      "smartrecruiters:Intuitive:744000167742699",
+      "workday:monolithicpower:/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190",
+      "greenhouse:planetlabs:8458485",
+      "greenhouse:planetlabs:8496900",
+      "greenhouse:terrapowerllc:4535287009",
+      "greenhouse:thenewyorktimes:4765079005"
+    ]
   }
 }
