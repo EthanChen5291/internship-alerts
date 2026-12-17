@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T19:17:06Z",
- "data_as_of": "2026-12-17T19:17:06Z",
- "rendered_at": "2026-12-17T19:17:06Z",
+ "generated_at": "2026-12-17T23:02:36Z",
+ "data_as_of": "2026-12-17T23:02:36Z",
+ "rendered_at": "2026-12-17T23:02:36Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -402,25 +402,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-07-31"
-   }
-  },
-  {
-   "company": "Atlassian",
-   "last_cycle_posted": "",
-   "posted_on": "",
-   "precision": "month",
-   "rolling": false,
-   "confidence": "window",
-   "source": "known",
-   "expected": "2026-08-01",
-   "days_until": -138,
-   "status": "open",
-   "url": "https://campus-americas.icims.com/jobs/26267/security-engineer-intern%2c-2027-summer-u.s./job?mode=apply",
-   "note": "opens late summer for next year",
-   "provenance": {
-    "type": "verified-window",
-    "url": "https://www.atlassian.com/company/careers",
-    "verified_at": "2026-07-21"
    }
   },
   {
@@ -2036,6 +2017,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-09-08"
+   }
+  },
+  {
+   "company": "Immuta",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-09",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-09",
+   "days_until": -99,
+   "status": "open",
+   "url": "https://jobs.lever.co/immuta/3c4cb235-6138-4a50-add2-666a5216427e",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-09"
    }
   },
   {
@@ -5702,6 +5702,25 @@
    }
   },
   {
+   "company": "Atlassian",
+   "last_cycle_posted": "",
+   "posted_on": "",
+   "precision": "month",
+   "rolling": false,
+   "confidence": "window",
+   "source": "known",
+   "expected": "2026-08-01",
+   "days_until": -138,
+   "status": "waiting",
+   "url": "",
+   "note": "opens late summer for next year",
+   "provenance": {
+    "type": "verified-window",
+    "url": "https://www.atlassian.com/company/careers",
+    "verified_at": "2026-07-21"
+   }
+  },
+  {
    "company": "Bridgewater Associates",
    "last_cycle_posted": "",
    "posted_on": "",
@@ -8572,25 +8591,6 @@
   },
   {
    "company": "Hypertherm",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-09",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-09",
-   "days_until": -99,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-09"
-   }
-  },
-  {
-   "company": "Immuta",
    "last_cycle_posted": "",
    "posted_on": "2026-09-09",
    "precision": "day",

@@ -1,7 +1,31 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "oracle:ibqbjb.fa.ocs.oraclecloud.com:156200",
+      "lever:immuta:3c4cb235-6138-4a50-add2-666a5216427e",
+      "greenhouse:planetlabs:8458821",
+      "greenhouse:prophet:4765482005",
+      "greenhouse:schonfeld:8498386",
+      "greenhouse:schonfeld:8498389",
+      "workday:spscommerce:/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621"
+    ],
+    "telegram": [
+      "oracle:ibqbjb.fa.ocs.oraclecloud.com:156200",
+      "lever:immuta:3c4cb235-6138-4a50-add2-666a5216427e",
+      "greenhouse:planetlabs:8458821",
+      "greenhouse:prophet:4765482005",
+      "greenhouse:schonfeld:8498386",
+      "greenhouse:schonfeld:8498389",
+      "workday:spscommerce:/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621"
+    ],
+    "personal_email": [
+      "oracle:ibqbjb.fa.ocs.oraclecloud.com:156200",
+      "lever:immuta:3c4cb235-6138-4a50-add2-666a5216427e",
+      "greenhouse:planetlabs:8458821",
+      "greenhouse:prophet:4765482005",
+      "greenhouse:schonfeld:8498386",
+      "greenhouse:schonfeld:8498389",
+      "workday:spscommerce:/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621"
+    ]
   }
 }
