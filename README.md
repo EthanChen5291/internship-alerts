@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/EthanChen5291/internship-alerts/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/EthanChen5291/internship-alerts/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fethanchen5291.github.io%2Finternship-alerts%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://ethanchen5291.github.io/internship-alerts/)&nbsp;![Refreshed](https://img.shields.io/badge/refreshed-several%20times%20a%20day-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://ethanchen5291.github.io/internship-alerts/feed.xml)
 
-### 1011 open roles (494 listed below) · 54 new this week
+### 1010 open roles (494 listed below) · 49 new this week
 
-5,348 employers tracked · data as of Dec 17, 2026 at 07:07 UTC
+5,348 employers tracked · data as of Dec 17, 2026 at 14:15 UTC
 
-_817 have a cycle the employer stated · 194 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_816 have a cycle the employer stated · 194 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://ethanchen5291.github.io/internship-alerts/)** · **[✉️ Email alerts](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2FEthanChen5291%2Finternship-alerts%2Fmain%2Fdocs%2Ffeed.xml)** · **[📡 RSS](https://ethanchen5291.github.io/internship-alerts/feed.xml)** · **[📊 CSV](https://ethanchen5291.github.io/internship-alerts/internships.csv)** · **[⚙️ JSON API](https://ethanchen5291.github.io/internship-alerts/api/jobs.json)**
 
@@ -153,7 +153,6 @@ Or just scroll: the full list is below, **newest posting on top**.
 | Ralliant | Software Design Engineer Intern (Summer 2027) | Software | Beaverton, OR, United States | C++, Linux | Nov 20, 2026 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154) |
 | Lawrence Livermore National Laboratory (LLNL) | Computing Undergraduate Student Intern: DevOps Internship Program - Summer 2027 | Software | Livermore, CA, United States | LLMs, Kubernetes, Git | Nov 20, 2026 | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990016985486) |
 | LinkedIn ✓ | AI/ML Engineer Intern, Master's - Summer 2027 (Mountain View, CA) | Data & ML/AI | Mountain View +2 more | Hadoop | Nov 20, 2026 | [Apply](https://jobs.smartrecruiters.com/LinkedIn3/744000162628808) |
-| MongoDB ✓ | 2027 - AI and People Transformation Intern, NYC | Data & ML/AI | New York City | AWS, GCP, Azure, MongoDB | Nov 19, 2026 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8462940) |
 | Emerson Collective | Summer Intern, Technology: CRM AI Enablement | Data & ML/AI | New York, NY | No skills listed | Nov 19, 2026 | [Apply](https://jobs.lever.co/emersoncollective/1e5ff080-8cf0-44e8-99cc-5beffd70daa9) |
 | Compassion International | 2027 Summer Internship - Data and Software Engineering | Data & ML/AI | USA - Global Ministry Center | No skills listed | Nov 19, 2026 | [Apply](https://compassion.wd5.myworkdayjobs.com/compassioncareers/job/USA---Global-Ministry-Center/XMLNAME-2027-Summer-Internship---Data-and-Software-Engineering_R8840) |
 | Pebl | ENGINTS1 - DevSecOps Intern | Other | Palo Alto, CA | AWS, GCP, Azure, Terraform | Nov 19, 2026 | [Apply](https://jobs.ashbyhq.com/pebl/10c7b7d7-835c-46a9-b107-81577ed3c4a0) |
@@ -364,6 +363,7 @@ Or just scroll: the full list is below, **newest posting on top**.
 | GM financial | Intern - Cybersecurity | Security | Arlington, TX, United States | No skills listed | Sep 28, 2026 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260836) |
 | Cencora | IT Software Development Intern 🛂 | Software | Conshohocken, PA | Java, C++, JavaScript, React | Sep 28, 2026 | [Apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) |
 | Cencora | IT Software Intern 🛂 | Software | Conshohocken, PA | Java, C++, JavaScript, React | Sep 28, 2026 | [Apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Intern_R2614031) |
+| Philips | Intern – Embedded Systems Test Automation Engineer – Bothell, WA – Summer 2027 | Software | Bothell, Washington, United States | Python, C++ | Sep 28, 2026 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Intern---Embedded-Systems-Test-Automation-Engineer---Bothell--WA---Summer-2027_592074) |
 | DoorDash ✓ | Machine Learning Intern (Masters) - Summer 2027 | Data & ML/AI | San Francisco +7 more | Python, Java, C++, Go | Sep 23, 2026 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8204111) |
 | Robinhood | Software Engineering Intern, iOS (Summer 2027) | Software | Menlo Park, CA | Swift | Sep 14, 2026 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
 | Robinhood | Software Engineering Intern, Android (Summer 2027) | Software | Menlo Park, CA; New York, NY | Kotlin | Sep 14, 2026 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961) |
@@ -587,6 +587,7 @@ _Why each one left is in the last column, because the two reasons carry differen
 
 | Company | Role | Cycle | Closed | Why |
 |---|---|---|---|---|
+| MongoDB | 2027 - AI and People Transformation Intern, NYC | Summer 2027 | 2026-12-17 | out of scope |
 | Podium Automation | Software Engineer Intern (Summer 2027) | Summer 2027 | 2026-12-17 | gone from feed |
 | KnowBe4 | Software Engineer Summer Internship | Summer 2027 | 2026-12-17 | gone from feed |
 | JPMorganChase | 2027 AI Research Associate Program - Internship | Summer 2027 | 2026-12-17 | out of scope |
@@ -626,7 +627,6 @@ _Why each one left is in the last column, because the two reasons carry differen
 | Akuna Capital | Quantitative Research Intern, Summer 2027 / Massachusetts Institute of Technology | Summer 2027 | 2026-12-10 | gone from feed |
 | Akuna Capital | Quantitative Research Intern, Summer 2027 / Columbia University | Summer 2027 | 2026-12-10 | gone from feed |
 | Viam | Software Engineering Intern (Summer 2027) | Summer 2027 | 2026-12-10 | gone from feed |
-| LinkedIn | Systems & Infrastructure Engineer Intern, Masters - Summer 2027 (Mountain View, CA) | Summer 2027 | 2026-12-09 | gone from feed |
 
 </details>
 
@@ -645,7 +645,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,492 of 5,710 registered boards returned successfully across 16 ATS platforms (96% of boards attempted, 61% of the full registry) · completed in 149.8s · 122 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,460 of 5,710 registered boards returned successfully across 16 ATS platforms (98% of boards attempted, 60% of the full registry) · completed in 143.1s · 122 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
