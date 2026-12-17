@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T00:54:29Z",
- "data_as_of": "2026-12-17T00:54:29Z",
- "rendered_at": "2026-12-17T00:54:29Z",
+ "generated_at": "2026-12-17T07:07:00Z",
+ "data_as_of": "2026-12-17T07:07:00Z",
+ "rendered_at": "2026-12-17T07:07:00Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -5152,6 +5152,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-12-16"
+   }
+  },
+  {
+   "company": "Handshake",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-17",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-17",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-17"
    }
   },
   {
@@ -10548,5 +10567,5 @@
    }
   }
  ],
- "count": 555
+ "count": 556
 }

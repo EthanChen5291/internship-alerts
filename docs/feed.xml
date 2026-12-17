@@ -5,8 +5,24 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-17T00:54:29Z</updated>
+  <updated>2026-12-17T07:07:00Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774</id>
+    <title>Handshake: Software Engineer Intern</title>
+    <link href="https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774"/>
+    <updated>2026-12-17T07:06:59Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · San Francisco, CA · $49 per hour · Python, TypeScript, JavaScript, Ruby, React</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:terrapowerllc:4557005009</id>
+    <title>TerraPower: AI Developer Intern</title>
+    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009"/>
+    <updated>2026-12-17T07:06:59Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, LLMs, React, Azure, Git</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10631376</id>
     <title>Amazon: NLP Engineer Intern - Summer 2027, Artificial General Intelligence</title>
@@ -22,14 +38,6 @@
     <updated>2026-12-17T00:54:28Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Washington, District of Columbia, United States · Python, Java, C++, Rust, Computer Vision</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247</id>
-    <title>Copart: AI Engineer Intern</title>
-    <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247"/>
-    <updated>2026-12-17T00:54:28Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Dallas, TX - Headquarters · Python, Java, SQL, PyTorch, TensorFlow · H-1B track record: ~83 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:figureai:4736955006</id>
@@ -70,6 +78,14 @@
     <updated>2026-12-17T00:54:28Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, TypeScript, JavaScript, Kotlin · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247</id>
+    <title>Copart: AI Engineer Intern</title>
+    <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247"/>
+    <updated>2026-12-17T00:54:28Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Dallas, TX - Headquarters · Python, Java, SQL, PyTorch, TensorFlow · H-1B track record: ~83 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732</id>
@@ -790,21 +806,5 @@
     <updated>2026-12-07T21:44:50Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Pittsburgh, PA, United States · Python, C++, LLMs · H-1B track record: ~188 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Intuitive:744000165830379</id>
-    <title>Intuitive Surgical: Computer Vision Engineering Intern</title>
-    <link href="https://jobs.smartrecruiters.com/Intuitive/744000165830379"/>
-    <updated>2026-12-07T21:44:50Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States (Remote) · Computer Vision, Python, C++, PyTorch · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:rescale:bd05ed91-5452-4e83-8698-f1445aa50912</id>
-    <title>Rescale: Intern - Software Engineer, AI</title>
-    <link href="https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912"/>
-    <updated>2026-12-05T18:55:52Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $48.45 · Python, Java · H-1B track record: ~13 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

@@ -2932,6 +2932,18 @@
     }
    }
   },
+  "handshake": {
+   "name": "Handshake",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-17",
+     "role_ids": [
+      "ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774"
+     ],
+     "count": 1
+    }
+   }
+  },
   "hartford": {
    "name": "The Hartford",
    "cycles": {
@@ -7404,5 +7416,5 @@
    }
   }
  },
- "updated_at": "2026-12-17T00:54:29Z"
+ "updated_at": "2026-12-17T07:07:00Z"
 }

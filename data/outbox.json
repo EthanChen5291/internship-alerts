@@ -1,7 +1,16 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774",
+      "greenhouse:terrapowerllc:4557005009"
+    ],
+    "telegram": [
+      "ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774",
+      "greenhouse:terrapowerllc:4557005009"
+    ],
+    "personal_email": [
+      "ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774",
+      "greenhouse:terrapowerllc:4557005009"
+    ]
   }
 }
