@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T02:13:37Z",
- "data_as_of": "2026-12-18T02:13:37Z",
- "rendered_at": "2026-12-18T02:13:38Z",
+ "generated_at": "2026-12-18T08:05:28Z",
+ "data_as_of": "2026-12-18T08:05:28Z",
+ "rendered_at": "2026-12-18T08:05:28Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -967,25 +967,6 @@
    "days_until": -115,
    "status": "open",
    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155522",
-   "note": "fall opening",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-08-25"
-   }
-  },
-  {
-   "company": "Verkada",
-   "last_cycle_posted": "",
-   "posted_on": "2026-08-25",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-08-25",
-   "days_until": -115,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007",
    "note": "fall opening",
    "provenance": {
     "type": "engine-observed",
@@ -7937,6 +7918,25 @@
    "status": "dropped",
    "url": "",
    "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-08-25"
+   }
+  },
+  {
+   "company": "Verkada",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-25",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-25",
+   "days_until": -115,
+   "status": "dropped",
+   "url": "",
+   "note": "fall opening",
    "provenance": {
     "type": "engine-observed",
     "cycle": "Summer 2027",
