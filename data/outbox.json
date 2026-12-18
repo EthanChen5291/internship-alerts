@@ -1,7 +1,22 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261496",
+      "ashby:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e",
+      "greenhouse:braze:8494675",
+      "workday:tmnas:/job/Bala-Cynwyd-PA/SW_10001236"
+    ],
+    "telegram": [
+      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261496",
+      "ashby:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e",
+      "greenhouse:braze:8494675",
+      "workday:tmnas:/job/Bala-Cynwyd-PA/SW_10001236"
+    ],
+    "personal_email": [
+      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261496",
+      "ashby:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e",
+      "greenhouse:braze:8494675",
+      "workday:tmnas:/job/Bala-Cynwyd-PA/SW_10001236"
+    ]
   }
 }

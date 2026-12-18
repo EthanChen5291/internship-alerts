@@ -1151,6 +1151,18 @@
     }
    }
   },
+  "braze": {
+   "name": "Braze",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-18",
+     "role_ids": [
+      "greenhouse:braze:8494675"
+     ],
+     "count": 1
+    }
+   }
+  },
   "brevan howard": {
    "name": "Brevan Howard",
    "cycles": {
@@ -2828,9 +2840,10 @@
       "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:260943",
       "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261197",
       "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261245",
-      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261488"
+      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261488",
+      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261496"
      ],
-     "count": 8
+     "count": 9
     }
    }
   },
@@ -3665,6 +3678,18 @@
      "first_posted": "2026-08-17",
      "role_ids": [
       "workday:keybank:/job/Brooklyn-OH/XMLNAME-2027-Summer-Key-Technology---Services--Cyber-Information-Security-Track-Internship--Cleveland_R-41384"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "kira": {
+   "name": "Kira",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-18",
+     "role_ids": [
+      "ashby:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e"
      ],
      "count": 1
     }
@@ -7466,5 +7491,5 @@
    }
   }
  },
- "updated_at": "2026-12-18T14:56:25Z"
+ "updated_at": "2026-12-18T19:42:21Z"
 }
