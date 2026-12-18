@@ -5,15 +5,23 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-18T19:42:21Z</updated>
+  <updated>2026-12-18T23:35:12Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
   <entry>
-    <id>urn:intern-engine:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261496</id>
-    <title>GM financial: Intern - Software Development Engineer</title>
-    <link href="https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496"/>
-    <updated>2026-12-18T19:42:21Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Irving, TX, United States</summary>
+    <id>urn:intern-engine:workable:evolv-technology:164E81E772</id>
+    <title>Evolve Technology: Front-End Software Engineering Intern (Summer 27')</title>
+    <link href="https://apply.workable.com/evolv-technology/j/164E81E772/"/>
+    <updated>2026-12-18T23:35:12Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Waltham, Massachusetts, United States · $20–$27/hr · TypeScript, React, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:ambiqmicroinc:4469944009</id>
+    <title>Ambiq: MCU Software Security Summer Intern 🛂</title>
+    <link href="https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009"/>
+    <updated>2026-12-18T23:35:12Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Security · Austin, Texas, United States · Python · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e</id>
@@ -30,6 +38,14 @@
     <updated>2026-12-18T19:42:21Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Security · New York City · $60/hr · Python, Java, TypeScript, JavaScript, Kotlin · H-1B track record: ~21 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261496</id>
+    <title>GM financial: Intern - Software Development Engineer</title>
+    <link href="https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496"/>
+    <updated>2026-12-18T19:42:21Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Irving, TX, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:tmnas:/job/Bala-Cynwyd-PA/SW_10001236</id>
@@ -790,21 +806,5 @@
     <updated>2026-12-18T02:13:37Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8460665</id>
-    <title>Smartsheet: Software Engineering Internship, Find Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665"/>
-    <updated>2026-12-11T01:56:49Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8460760</id>
-    <title>Smartsheet: Software Engineering Internship - vsActual</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T19:42:21Z",
- "data_as_of": "2026-12-18T19:42:21Z",
- "rendered_at": "2026-12-18T19:42:21Z",
+ "generated_at": "2026-12-18T23:35:12Z",
+ "data_as_of": "2026-12-18T23:35:12Z",
+ "rendered_at": "2026-12-18T23:35:12Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -155,25 +155,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-06-11"
-   }
-  },
-  {
-   "company": "Quantiq",
-   "last_cycle_posted": "",
-   "posted_on": "2026-06-17",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-06-17",
-   "days_until": -184,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/quantiq/jobs/4287936009",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-06-17"
    }
   },
   {
@@ -1916,7 +1897,7 @@
    "expected": "2026-09-08",
    "days_until": -101,
    "status": "open",
-   "url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315",
+   "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441",
    "note": "Dec-Jan, peak hiring Feb",
    "provenance": {
     "type": "engine-observed",
@@ -5323,24 +5304,6 @@
    }
   },
   {
-   "company": "Rippling",
-   "last_cycle_posted": "",
-   "posted_on": "",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "",
-   "days_until": null,
-   "status": "open",
-   "url": "https://ats.rippling.com/rippling/jobs/f9de04c3-e2c5-41f9-8e46-a0684707f89d",
-   "note": "",
-   "provenance": {
-    "type": "live-role",
-    "url": "https://ats.rippling.com/rippling/jobs/f9de04c3-e2c5-41f9-8e46-a0684707f89d"
-   }
-  },
-  {
    "company": "Goldman Sachs",
    "last_cycle_posted": "",
    "posted_on": "",
@@ -7333,6 +7296,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-06-01"
+   }
+  },
+  {
+   "company": "Quantiq",
+   "last_cycle_posted": "",
+   "posted_on": "2026-06-17",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-06-17",
+   "days_until": -184,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-06-17"
    }
   },
   {
@@ -10680,5 +10662,5 @@
    }
   }
  ],
- "count": 562
+ "count": 561
 }

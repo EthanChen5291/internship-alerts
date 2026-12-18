@@ -1,7 +1,16 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "workable:evolv-technology:164E81E772",
+      "greenhouse:ambiqmicroinc:4469944009"
+    ],
+    "telegram": [
+      "workable:evolv-technology:164E81E772",
+      "greenhouse:ambiqmicroinc:4469944009"
+    ],
+    "personal_email": [
+      "workable:evolv-technology:164E81E772",
+      "greenhouse:ambiqmicroinc:4469944009"
+    ]
   }
 }
