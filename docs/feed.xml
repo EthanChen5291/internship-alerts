@@ -5,8 +5,88 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-18T08:05:28Z</updated>
+  <updated>2026-12-18T14:56:25Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9069</id>
+    <title>Corsair: Software Engineering Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069"/>
+    <updated>2026-12-18T14:56:24Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Milpitas, CA, United States · $30/hr · C++, TypeScript</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9045</id>
+    <title>Corsair: AI &amp; Automation Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9045"/>
+    <updated>2026-12-18T14:56:24Z</updated>
+    <category term="Summer 2027"/>
+    <summary>2 openings · Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9043</id>
+    <title>Corsair: AI Innovation Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043"/>
+    <updated>2026-12-18T14:56:24Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, JavaScript, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9064</id>
+    <title>Corsair: Site Reliability Engineering Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9064"/>
+    <updated>2026-12-18T14:56:24Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Milpitas, CA, United States · $30/hr · Python, SQL, Bash, LLMs, AWS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9065</id>
+    <title>Corsair: Software Engineering: eCommerce Platform Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065"/>
+    <updated>2026-12-18T14:56:24Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Milpitas, CA, United States · $30/hr · Python, TypeScript, JavaScript, LLMs, GraphQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9042</id>
+    <title>Corsair: Jr. Front-End Developer Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042"/>
+    <updated>2026-12-18T14:56:24Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Milpitas, CA, United States · $30/hr · TypeScript, JavaScript, React, Next.js, HTML/CSS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9067</id>
+    <title>Corsair: Software Engineering Intern: Web Platform</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067"/>
+    <updated>2026-12-18T14:56:24Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Milpitas, CA, United States · $30/hr · Python, TypeScript, JavaScript, SQL, Bash</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261488</id>
+    <title>GM financial: Intern - Data Engineer</title>
+    <link href="https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488"/>
+    <updated>2026-12-18T14:56:24Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Fort Worth, TX, United States · Python, Java, C++, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397</id>
+    <title>Copart: Software Engineer Intern</title>
+    <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397"/>
+    <updated>2026-12-18T14:56:24Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Dallas, TX - Headquarters · Java, JavaScript, SQL, Angular, Spring · H-1B track record: ~83 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:gofundme:8380612</id>
+    <title>GoFundMe: Infrastructure Security Intern (2027)</title>
+    <link href="https://job-boards.greenhouse.io/gofundme/jobs/8380612"/>
+    <updated>2026-12-18T14:56:24Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · San Francisco, CA · Python, AWS, GCP, Azure, Linux · H-1B track record: ~11 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:planetlabs:8458821</id>
     <title>Planet: Intern, Edge AI</title>
@@ -726,85 +806,5 @@
     <updated>2026-12-09T04:42:36Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Security · Phoenix, AZ, United States · $23/hr · Azure · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017319524</id>
-    <title>AbbVie: 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017319524"/>
-    <updated>2026-12-16T07:57:49Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States (Hybrid) · Python, HTML/CSS · status: closed · H-1B track record: ~303 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:LinkedIn3:744000166069249</id>
-    <title>LinkedIn: Information Security Engineering Intern (Detection &amp; Response), Summer 2027</title>
-    <link href="https://jobs.smartrecruiters.com/LinkedIn3/744000166069249"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Sunnyvale, CA, United States (Hybrid) · $45/hr · Python, Java, SQL, Bash, AWS · H-1B track record: ~1.6k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:jbtm:/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1</id>
-    <title>JBT Marel: Software/Controls Engineering Intern</title>
-    <link href="https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · US - Sandusky, OH · Python, C++, C#, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lucidmotors:5290776007</id>
-    <title>Lucid Motors: Intern, IT AI Engineering, Summer 2027</title>
-    <link href="https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007"/>
-    <updated>2026-12-08T19:45:46Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Newark, CA · Python, Java, TypeScript, SQL, LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lucidmotors:5290803007</id>
-    <title>Lucid Motors: Intern, AI Strategy and Governance, Summer 2027</title>
-    <link href="https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007"/>
-    <updated>2026-12-08T19:45:46Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Newark, CA · Python, SQL, LLMs, Tableau</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lucidmotors:5290807007</id>
-    <title>Lucid Motors: Intern, AI Strategy and Value Realization, Summer 2027</title>
-    <link href="https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007"/>
-    <updated>2026-12-08T19:45:46Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Newark, CA · Python, LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:dodmg:c83a4640-9804-4c03-9964-f148665318c4</id>
-    <title>HRL Laboratories: GNC Embedded Software Engineer - Co-Op</title>
-    <link href="https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4"/>
-    <updated>2026-12-08T19:45:46Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Malibu, CA · $43–$48/hr · Python, C++, Rust, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:161427</id>
-    <title>Honeywell: Global Cyber Security Software Intern (Masters) 🇺🇸</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161427"/>
-    <updated>2026-12-08T19:45:46Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Atlanta, GA, United States · Python, Java, LLMs, Angular, AWS · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017319561</id>
-    <title>AbbVie: 2027 RDQA AI Tools Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017319561"/>
-    <updated>2026-12-08T19:45:46Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States (Hybrid) · LLMs, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:conning:/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136</id>
-    <title>Conning: Investment Data Analyst Intern (Summer 2027)</title>
-    <link href="https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136"/>
-    <updated>2026-12-08T19:45:46Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Hartford, CT · $25/hr · SQL, Tableau</summary>
   </entry>
 </feed>

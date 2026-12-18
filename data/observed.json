@@ -1736,6 +1736,25 @@
     }
    }
   },
+  "corsair": {
+   "name": "Corsair",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-18",
+     "role_ids": [
+      "oracle:edix.fa.us2.oraclecloud.com:9042",
+      "oracle:edix.fa.us2.oraclecloud.com:9043",
+      "oracle:edix.fa.us2.oraclecloud.com:9045",
+      "oracle:edix.fa.us2.oraclecloud.com:9064",
+      "oracle:edix.fa.us2.oraclecloud.com:9065",
+      "oracle:edix.fa.us2.oraclecloud.com:9067",
+      "oracle:edix.fa.us2.oraclecloud.com:9068",
+      "oracle:edix.fa.us2.oraclecloud.com:9069"
+     ],
+     "count": 8
+    }
+   }
+  },
   "corteva": {
    "name": "Corteva",
    "cycles": {
@@ -2808,9 +2827,10 @@
       "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:260836",
       "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:260943",
       "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261197",
-      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261245"
+      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261245",
+      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261488"
      ],
-     "count": 7
+     "count": 8
     }
    }
   },
@@ -2833,9 +2853,10 @@
      "first_posted": "2026-12-02",
      "role_ids": [
       "greenhouse:gofundme:8380406",
+      "greenhouse:gofundme:8380612",
       "greenhouse:gofundme:8438752"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -7445,5 +7466,5 @@
    }
   }
  },
- "updated_at": "2026-12-18T08:05:28Z"
+ "updated_at": "2026-12-18T14:56:25Z"
 }

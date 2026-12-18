@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T08:05:28Z",
- "data_as_of": "2026-12-18T08:05:28Z",
- "rendered_at": "2026-12-18T08:05:28Z",
+ "generated_at": "2026-12-18T14:56:25Z",
+ "data_as_of": "2026-12-18T14:56:25Z",
+ "rendered_at": "2026-12-18T14:56:25Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -967,6 +967,25 @@
    "days_until": -115,
    "status": "open",
    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155522",
+   "note": "fall opening",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-08-25"
+   }
+  },
+  {
+   "company": "Verkada",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-25",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-25",
+   "days_until": -115,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007",
    "note": "fall opening",
    "provenance": {
     "type": "engine-observed",
@@ -5212,6 +5231,25 @@
    }
   },
   {
+   "company": "Corsair",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-18",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-18",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-18"
+   }
+  },
+  {
    "company": "APEX Analytix",
    "last_cycle_posted": "",
    "posted_on": "",
@@ -7925,25 +7963,6 @@
    }
   },
   {
-   "company": "Verkada",
-   "last_cycle_posted": "",
-   "posted_on": "2026-08-25",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-08-25",
-   "days_until": -115,
-   "status": "dropped",
-   "url": "",
-   "note": "fall opening",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-08-25"
-   }
-  },
-  {
    "company": "Verisk",
    "last_cycle_posted": "",
    "posted_on": "2026-08-26",
@@ -10623,5 +10642,5 @@
    }
   }
  ],
- "count": 559
+ "count": 560
 }

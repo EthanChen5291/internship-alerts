@@ -1,7 +1,43 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "oracle:edix.fa.us2.oraclecloud.com:9069",
+      "oracle:edix.fa.us2.oraclecloud.com:9068",
+      "oracle:edix.fa.us2.oraclecloud.com:9045",
+      "oracle:edix.fa.us2.oraclecloud.com:9043",
+      "oracle:edix.fa.us2.oraclecloud.com:9064",
+      "oracle:edix.fa.us2.oraclecloud.com:9065",
+      "oracle:edix.fa.us2.oraclecloud.com:9042",
+      "oracle:edix.fa.us2.oraclecloud.com:9067",
+      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261488",
+      "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397",
+      "greenhouse:gofundme:8380612"
+    ],
+    "telegram": [
+      "oracle:edix.fa.us2.oraclecloud.com:9069",
+      "oracle:edix.fa.us2.oraclecloud.com:9068",
+      "oracle:edix.fa.us2.oraclecloud.com:9045",
+      "oracle:edix.fa.us2.oraclecloud.com:9043",
+      "oracle:edix.fa.us2.oraclecloud.com:9064",
+      "oracle:edix.fa.us2.oraclecloud.com:9065",
+      "oracle:edix.fa.us2.oraclecloud.com:9042",
+      "oracle:edix.fa.us2.oraclecloud.com:9067",
+      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261488",
+      "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397",
+      "greenhouse:gofundme:8380612"
+    ],
+    "personal_email": [
+      "oracle:edix.fa.us2.oraclecloud.com:9069",
+      "oracle:edix.fa.us2.oraclecloud.com:9068",
+      "oracle:edix.fa.us2.oraclecloud.com:9045",
+      "oracle:edix.fa.us2.oraclecloud.com:9043",
+      "oracle:edix.fa.us2.oraclecloud.com:9064",
+      "oracle:edix.fa.us2.oraclecloud.com:9065",
+      "oracle:edix.fa.us2.oraclecloud.com:9042",
+      "oracle:edix.fa.us2.oraclecloud.com:9067",
+      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261488",
+      "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397",
+      "greenhouse:gofundme:8380612"
+    ]
   }
 }
