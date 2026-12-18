@@ -5,16 +5,8 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-17T23:02:36Z</updated>
+  <updated>2026-12-18T02:13:37Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
-  <entry>
-    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:156200</id>
-    <title>Honeywell: Cybersecurity Data Engineering &amp; AI/Analytics Intern 🇺🇸</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/156200"/>
-    <updated>2026-12-17T23:02:36Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Charlotte, NC, United States · Python, SQL, LLMs, Azure, Git · sponsorship: citizens-only</summary>
-  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:planetlabs:8458821</id>
     <title>Planet: Intern, Edge AI</title>
@@ -46,6 +38,14 @@
     <updated>2026-12-17T23:02:36Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Greenwich, Connecticut, United States · C#, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:156200</id>
+    <title>Honeywell: Cybersecurity Data Engineering &amp; AI/Analytics Intern 🇺🇸</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/156200"/>
+    <updated>2026-12-17T23:02:36Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Charlotte, NC, United States · Python, SQL, LLMs, Azure, Git · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:spscommerce:/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621</id>
@@ -675,9 +675,9 @@
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8443526</id>
     <title>Smartsheet: Software Engineering Internship - Table Team</title>
     <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526"/>
-    <updated>2026-12-09T04:42:36Z</updated>
+    <updated>2026-12-18T02:13:37Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8460665</id>
