@@ -8,7 +8,7 @@
 
 ### 1009 open roles (488 listed below) · 69 new this week
 
-5,372 employers tracked · data as of Dec 19, 2026 at 02:35 UTC
+5,372 employers tracked · data as of Dec 19, 2026 at 08:30 UTC
 
 _820 have a cycle the employer stated · 189 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -91,7 +91,7 @@ Or just scroll: the full list is below, **newest posting on top**.
 | Planet | Intern, Geometric Software Engineer 🆕 | Software | San Francisco, CA | Python, LLMs, AWS, GCP | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) |
 | Planet | Intern, Radiometry Software Engineering - Calibration & Validation 🆕 | Software | San Francisco, CA | Python, Rust, Pandas, LLMs | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) |
 | Nokia | Bell Labs AI-RAN Systems Intern 🆕 | Data & ML/AI | United States | Python, C++, Bash, MATLAB | Dec 17, 2026 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) |
-| Handshake | Software Engineer Intern 🆕 | Software | San Francisco, CA | Python, TypeScript, JavaScript, Ruby | Dec 17, 2026 | [Apply](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774) |
+| Handshake | Software Engineer Intern | Software | San Francisco, CA | Python, TypeScript, JavaScript, Ruby | Dec 17, 2026 | [Apply](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774) |
 | Amazon ✓ | NLP Engineer Intern - Summer 2027, Artificial General Intelligence | Data & ML/AI | Boston, Massachusetts, USA | Python, PyTorch, TensorFlow, scikit-learn | Dec 16, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) |
 | Anduril | 2027 Software Engineer Intern - Connected Warfare | Software | Washington +2 more | Python, Java, C++, Rust | Dec 16, 2026 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) |
 | Figure | Developer Productivity Intern [Summer 2027] | Software | San Jose, CA | Python, C++, Rust, LLMs | Dec 16, 2026 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736955006) |
@@ -396,7 +396,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Honeywell | Full Stack Software Engineer Co-op - Masters (Atlanta, GA) 🆕 | Software | Atlanta, GA, United States | Python, Java, C++ | Dec 17, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306) |
 | Intuitive Surgical ✓ | Software Engineering Intern 🆕 | Software | Sunnyvale, CA, United States | Python, C++, Kubernetes, Docker | Dec 17, 2026 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167742699) |
 | Monolithic Power Systems ✓ | iOS / iPadOS Engineering Intern 🆕 | Software | San Jose - California | Swift, LLMs, Git | Dec 17, 2026 | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190) |
-| TerraPower | AI Developer Intern 🆕 | Data & ML/AI | Bellevue, WA | Python, LLMs, React, Azure | Dec 16, 2026 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
+| TerraPower | AI Developer Intern | Data & ML/AI | Bellevue, WA | Python, LLMs, React, Azure | Dec 16, 2026 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
 | Copart ✓ | AI Engineer Intern | Data & ML/AI | Dallas, TX - Headquarters | Python, Java, SQL, PyTorch | Dec 16, 2026 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247) |
 | Nokia | Bell Labs Machine Learning & AI Intern | Data & ML/AI | United States | No skills listed | Dec 16, 2026 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732) |
 | Corcept Therapeutics | Oncology Data Strategy, Digital & Infrastructure Intern | Data & ML/AI | Redwood City, California, United States | SQL | Dec 15, 2026 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004) |
@@ -639,7 +639,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,422 of 5,737 registered boards returned successfully across 16 ATS platforms (96% of boards attempted, 59% of the full registry) · completed in 160.9s · 122 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,445 of 5,737 registered boards returned successfully across 16 ATS platforms (86% of boards attempted, 60% of the full registry) · completed in 143.7s · 114 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

@@ -1302,3 +1302,4 @@
 {"ts": "2026-12-18T19:42:21Z", "open": 1021, "new": 4, "companies": 5737, "ok_rate": 0.921, "quarantined": 2012, "secs": 179.6}
 {"ts": "2026-12-18T23:35:12Z", "open": 1020, "new": 2, "companies": 5737, "ok_rate": 0.977, "quarantined": 2200, "secs": 151.4}
 {"ts": "2026-12-19T02:35:36Z", "open": 1009, "new": 0, "companies": 5737, "ok_rate": 0.968, "quarantined": 2201, "secs": 160.9}
+{"ts": "2026-12-19T08:30:52Z", "open": 1009, "new": 0, "companies": 5737, "ok_rate": 0.863, "quarantined": 1743, "secs": 143.7}
