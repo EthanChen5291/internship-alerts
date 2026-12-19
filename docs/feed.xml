@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-19T14:34:32Z</updated>
+  <updated>2026-12-19T18:45:59Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410</id>
+    <title>Vertex Pharmaceuticals: Summer 2027 Intern, Statistical Programming (Remote) 🛂</title>
+    <link href="https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410"/>
+    <updated>2026-12-19T18:45:59Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Boston, MA · sponsorship: no-sponsorship · H-1B track record: ~171 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:lever:exowatt:dd76f84c-43c2-457b-b0ed-71ca14481d3e</id>
     <title>Exowatt: Physical Systems &amp; AI Spring Intern (Austin)</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-15T17:02:00Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · New York, NY or San Francisco, CA · TypeScript, SQL, React · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8971522002</id>
-    <title>Samsung Research America: 2027 Summer Intern, ML Research Engineer (AI Agent Security)</title>
-    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · 665 Clyde Avenue, Mountain View,  CA, USA · Python, PyTorch, LLMs · H-1B track record: ~98 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

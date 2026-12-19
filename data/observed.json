@@ -7023,10 +7023,11 @@
     "Summer 2027": {
      "first_posted": "2026-11-25",
      "role_ids": [
+      "workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410",
       "workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411",
       "workday:vrtx:/job/Boston-MA/Summer-Intern-2027--Digital-Pathology-and-AI-Validation_REQ-31421"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -7491,5 +7492,5 @@
    }
   }
  },
- "updated_at": "2026-12-19T14:34:32Z"
+ "updated_at": "2026-12-19T18:45:59Z"
 }

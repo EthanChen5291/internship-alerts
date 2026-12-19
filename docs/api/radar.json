@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T14:34:32Z",
- "data_as_of": "2026-12-19T14:34:32Z",
- "rendered_at": "2026-12-19T14:34:32Z",
+ "generated_at": "2026-12-19T18:45:59Z",
+ "data_as_of": "2026-12-19T18:45:59Z",
+ "rendered_at": "2026-12-19T18:45:59Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -2431,6 +2431,25 @@
    "status": "open",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
    "note": "opens fall",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-14"
+   }
+  },
+  {
+   "company": "SingleStore",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-14",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-14",
+   "days_until": -96,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/singlestore/jobs/8154399",
+   "note": "",
    "provenance": {
     "type": "engine-observed",
     "cycle": "Summer 2027",
@@ -8896,25 +8915,6 @@
   },
   {
    "company": "Schroders",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-14",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-14",
-   "days_until": -96,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-14"
-   }
-  },
-  {
-   "company": "SingleStore",
    "last_cycle_posted": "",
    "posted_on": "2026-09-14",
    "precision": "day",
