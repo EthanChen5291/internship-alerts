@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-19T08:30:52Z</updated>
+  <updated>2026-12-19T14:34:32Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:lever:exowatt:dd76f84c-43c2-457b-b0ed-71ca14481d3e</id>
+    <title>Exowatt: Physical Systems &amp; AI Spring Intern (Austin)</title>
+    <link href="https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e"/>
+    <updated>2026-12-19T14:34:32Z</updated>
+    <category term="Spring 2027"/>
+    <summary>Spring 2027 · Data &amp; ML/AI · Austin, TX · Git · status: closed</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:ambiqmicroinc:4469944009</id>
     <title>Ambiq: MCU Software Security Summer Intern 🛂</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-09T04:42:36Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · 665 Clyde Avenue, Mountain View,  CA, USA · Python, PyTorch, LLMs · H-1B track record: ~98 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8443526</id>
-    <title>Smartsheet: Software Engineering Internship - Table Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526"/>
-    <updated>2026-12-18T02:13:37Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
