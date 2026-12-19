@@ -5,16 +5,8 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-18T23:35:12Z</updated>
+  <updated>2026-12-19T02:35:36Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
-  <entry>
-    <id>urn:intern-engine:workable:evolv-technology:164E81E772</id>
-    <title>Evolve Technology: Front-End Software Engineering Intern (Summer 27')</title>
-    <link href="https://apply.workable.com/evolv-technology/j/164E81E772/"/>
-    <updated>2026-12-18T23:35:12Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Waltham, Massachusetts, United States · $20–$27/hr · TypeScript, React, Git</summary>
-  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:ambiqmicroinc:4469944009</id>
     <title>Ambiq: MCU Software Security Summer Intern 🛂</title>
@@ -22,6 +14,14 @@
     <updated>2026-12-18T23:35:12Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Security · Austin, Texas, United States · Python · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workable:evolv-technology:164E81E772</id>
+    <title>Evolve Technology: Front-End Software Engineering Intern (Summer 27')</title>
+    <link href="https://apply.workable.com/evolv-technology/j/164E81E772/"/>
+    <updated>2026-12-18T23:35:12Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Waltham, Massachusetts, United States · $20–$27/hr · TypeScript, React, Git</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e</id>
@@ -715,9 +715,9 @@
     <id>urn:intern-engine:greenhouse:waymo:8465430</id>
     <title>Waymo: 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation</title>
     <link href="https://careers.withwaymo.com/jobs?gh_jid=8465430"/>
-    <updated>2026-12-10T08:13:21Z</updated>
+    <updated>2026-12-19T02:35:36Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Mountain View, California, United States · Python, C++, LLMs · H-1B track record: ~284 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Mountain View, California, United States · Python, C++, LLMs · status: closed · H-1B track record: ~284 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workable:geoprobe:C17B5D6E69</id>
