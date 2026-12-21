@@ -1,34 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "ashby:centerfield:05e6e18c-e4d6-41a2-bd47-32fe984aa8fb",
-      "greenhouse:kodiak:4560162009",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992"
-    ],
-    "telegram": [
-      "ashby:centerfield:05e6e18c-e4d6-41a2-bd47-32fe984aa8fb",
-      "greenhouse:kodiak:4560162009",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992"
-    ],
-    "personal_email": [
-      "ashby:centerfield:05e6e18c-e4d6-41a2-bd47-32fe984aa8fb",
-      "greenhouse:kodiak:4560162009",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995",
-      "workday:oclc:/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
