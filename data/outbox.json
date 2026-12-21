@@ -1,13 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335"
-    ],
-    "telegram": [
-      "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335"
-    ],
-    "personal_email": [
-      "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
