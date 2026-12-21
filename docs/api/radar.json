@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T16:05:59Z",
- "data_as_of": "2026-12-21T16:05:59Z",
- "rendered_at": "2026-12-21T16:05:59Z",
+ "generated_at": "2026-12-21T22:58:46Z",
+ "data_as_of": "2026-12-21T22:58:46Z",
+ "rendered_at": "2026-12-21T22:58:46Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -250,6 +250,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-07-14"
+   }
+  },
+  {
+   "company": "Axon",
+   "last_cycle_posted": "",
+   "posted_on": "2026-07-20",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-07-20",
+   "days_until": -154,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-07-20"
    }
   },
   {
@@ -795,7 +814,7 @@
    "expected": "2026-08-20",
    "days_until": -123,
    "status": "open",
-   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319561",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017463056",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -1632,25 +1651,6 @@
    "days_until": -109,
    "status": "open",
    "url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-03"
-   }
-  },
-  {
-   "company": "The Exploration Company",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-03",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-03",
-   "days_until": -109,
-   "status": "open",
-   "url": "https://jobs.ashbyhq.com/the-exploration-company/86270058-8eec-4692-b49d-97ce59fd54ac",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -3512,7 +3512,7 @@
    "expected": "2026-10-15",
    "days_until": -67,
    "status": "open",
-   "url": "https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0",
+   "url": "https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -4995,6 +4995,25 @@
    "days_until": -14,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-07"
+   }
+  },
+  {
+   "company": "OCLC",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-07",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-07",
+   "days_until": -14,
+   "status": "open",
+   "url": "https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -7470,25 +7489,6 @@
    }
   },
   {
-   "company": "Axon",
-   "last_cycle_posted": "",
-   "posted_on": "2026-07-20",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-07-20",
-   "days_until": -154,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-07-20"
-   }
-  },
-  {
    "company": "Anthelion Capital",
    "last_cycle_posted": "",
    "posted_on": "2026-07-23",
@@ -8364,6 +8364,25 @@
   },
   {
    "company": "Skyward",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-03",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-03",
+   "days_until": -109,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-03"
+   }
+  },
+  {
+   "company": "The Exploration Company",
    "last_cycle_posted": "",
    "posted_on": "2026-09-03",
    "precision": "day",
@@ -10681,5 +10700,5 @@
    }
   }
  ],
- "count": 562
+ "count": 563
 }

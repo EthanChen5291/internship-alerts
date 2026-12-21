@@ -4828,6 +4828,21 @@
     }
    }
   },
+  "oclc": {
+   "name": "OCLC",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-07",
+     "role_ids": [
+      "workday:oclc:/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992",
+      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993",
+      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994",
+      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995"
+     ],
+     "count": 4
+    }
+   }
+  },
   "old mission": {
    "name": "Old Mission",
    "cycles": {
@@ -7505,5 +7520,5 @@
    }
   }
  },
- "updated_at": "2026-12-21T16:05:59Z"
+ "updated_at": "2026-12-21T22:58:46Z"
 }

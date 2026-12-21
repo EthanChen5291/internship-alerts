@@ -5,8 +5,64 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-21T16:05:59Z</updated>
+  <updated>2026-12-21T22:58:46Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BEUMERGroup1:744000168308493</id>
+    <title>BEUMER Group: AI Development Intern</title>
+    <link href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000168308493"/>
+    <updated>2026-12-21T22:58:46Z</updated>
+    <category term="Winter 2027"/>
+    <summary>Winter 2027 · Data &amp; ML/AI · Somerset, New Jersey, United States · $25/hr · Python, SQL, LLMs, Azure, Kubernetes · status: closed</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996</id>
+    <title>OCLC: Software Engineer Intern</title>
+    <link href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996"/>
+    <updated>2026-12-21T22:58:46Z</updated>
+    <category term="Summer 2028"/>
+    <summary>Summer 2028 · Software · Dublin, OH / Hybrid · Java · status: closed · H-1B track record: ~56 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:centerfield:05e6e18c-e4d6-41a2-bd47-32fe984aa8fb</id>
+    <title>Centerfield: Software Engineer Intern (6-Month)</title>
+    <link href="https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb"/>
+    <updated>2026-12-21T22:58:46Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Los Angeles, California · $30 per hour · C#, JavaScript, SQL, React, Node.js</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:kodiak:4560162009</id>
+    <title>Kodiak Robotics: Software Internships - General Application</title>
+    <link href="https://job-boards.greenhouse.io/kodiak/jobs/4560162009"/>
+    <updated>2026-12-21T22:58:46Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Mountain View, CA · AWS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987</id>
+    <title>OCLC: Software Engineer Intern</title>
+    <link href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987"/>
+    <updated>2026-12-21T22:58:46Z</updated>
+    <category term="Not stated"/>
+    <summary>2 openings · Not stated · Software · Dublin, OH / Hybrid · H-1B track record: ~56 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993</id>
+    <title>OCLC: Software Engineer Intern</title>
+    <link href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993"/>
+    <updated>2026-12-21T22:58:46Z</updated>
+    <category term="Summer 2027"/>
+    <summary>3 openings · Summer 2027 · Software · Dublin, OH / Hybrid · Java, JavaScript, React, Angular · H-1B track record: ~56 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:oclc:/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992</id>
+    <title>OCLC: Security Engineer Intern</title>
+    <link href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992"/>
+    <updated>2026-12-21T22:58:46Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · Dublin, OH / Hybrid · H-1B track record: ~56 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335</id>
     <title>Copart: Software Engineering Intern</title>
@@ -131,9 +187,9 @@
     <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9043</id>
     <title>Corsair: AI Innovation Intern</title>
     <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043"/>
-    <updated>2026-12-18T14:56:24Z</updated>
+    <updated>2026-12-21T22:58:46Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, JavaScript, SQL</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, JavaScript, SQL · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9045</id>
@@ -235,9 +291,9 @@
     <id>urn:intern-engine:workday:spscommerce:/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621</id>
     <title>SPS Commerce: Software Engineer Intern</title>
     <link href="https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621"/>
-    <updated>2026-12-17T23:02:36Z</updated>
+    <updated>2026-12-21T22:58:46Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · US MN Minneapolis Office · Python, Java, JavaScript, React, AWS</summary>
+    <summary>Not stated · Software · US MN Minneapolis Office · Python, Java, JavaScript, React, AWS · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:planetlabs:8458485</id>
@@ -491,9 +547,9 @@
     <id>urn:intern-engine:lever:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0</id>
     <title>Quest Analytics: Data Engineer Intern - Summer 2027 🛂</title>
     <link href="https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0"/>
-    <updated>2026-12-15T17:02:00Z</updated>
+    <updated>2026-12-21T22:58:46Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Overland Park, KS · Python, SQL · sponsorship: no-sponsorship</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Overland Park, KS · Python, SQL · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:ewvl.fa.us8.oraclecloud.com:2164</id>
@@ -750,61 +806,5 @@
     <updated>2026-12-10T08:13:21Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Palo Alto, CA, USA · LLMs · sponsorship: offers</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:icapitalnetwork:8958792002</id>
-    <title>iCapital Network: AI - Summer 2027 Intern 🛂</title>
-    <link href="https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002"/>
-    <updated>2026-12-10T08:13:21Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · New York, New York, United States · $55/hr · Python, LLMs · sponsorship: no-sponsorship · H-1B track record: ~11 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8971836002</id>
-    <title>Samsung Research America: 2027 Summer Intern, Wireless Connectivity &amp; AI Incubation Research</title>
-    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002"/>
-    <updated>2026-12-10T08:13:21Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 · Python, Java, C++, Rust, Kotlin · H-1B track record: ~98 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:waymo:8465430</id>
-    <title>Waymo: 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation</title>
-    <link href="https://careers.withwaymo.com/jobs?gh_jid=8465430"/>
-    <updated>2026-12-19T02:35:36Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Mountain View, California, United States · Python, C++, LLMs · status: closed · H-1B track record: ~284 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workable:geoprobe:C17B5D6E69</id>
-    <title>Geoprobe Systems: Software Development Intern</title>
-    <link href="https://apply.workable.com/geoprobe/j/C17B5D6E69/"/>
-    <updated>2026-12-10T08:13:21Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Salina, Kansas, United States · C#, JavaScript, SQL, Vue, HTML/CSS</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8469895</id>
-    <title>Smartsheet: Software Engineering Internship - Agent Engineering</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895"/>
-    <updated>2026-12-09T18:50:18Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, TypeScript, SQL, LLMs, Databricks · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:hdjq.fa.us2.oraclecloud.com:26008995</id>
-    <title>Emerson Electric: Cloud Software Engineering Intern 🛂</title>
-    <link href="https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995"/>
-    <updated>2026-12-09T18:50:18Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Austin, TX, United States · Python, Azure, Kubernetes, Git · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:amazon:amazon:10623992</id>
-    <title>Amazon: Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, &amp; Test,  Vehicle Design &amp; Test, Prime Air-Dev</title>
-    <link href="https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Seattle, Washington, USA · Python, C++, MATLAB · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
   </entry>
 </feed>
