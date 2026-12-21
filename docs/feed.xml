@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-21T06:18:34Z</updated>
+  <updated>2026-12-21T16:05:59Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335</id>
+    <title>Copart: Software Engineering Intern</title>
+    <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335"/>
+    <updated>2026-12-21T16:05:59Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Dallas, TX - Headquarters · Python, Java, TypeScript, JavaScript, SQL · H-1B track record: ~83 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:racetrac:/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038</id>
     <title>RaceTrac: Fuels and Energy Data and AI Intern</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-09T04:42:36Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Seattle, Washington, USA · Python, C++, MATLAB · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:austinsensing:d22b37f7-0d13-406b-a7aa-527f824d036d</id>
-    <title>Austin Sensing Company: Software Test Engineer Intern</title>
-    <link href="https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Austin, TX · Python, JavaScript, Linux, Git</summary>
   </entry>
 </feed>
