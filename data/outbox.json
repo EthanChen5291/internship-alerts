@@ -1,19 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "workday:racetrac:/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038",
-      "workday:racetrac:/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044",
-      "workday:simonsfoundation:/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210"
-    ],
-    "telegram": [
-      "workday:racetrac:/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038",
-      "workday:racetrac:/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044",
-      "workday:simonsfoundation:/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210"
-    ],
-    "personal_email": [
-      "workday:racetrac:/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038",
-      "workday:racetrac:/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044",
-      "workday:simonsfoundation:/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
