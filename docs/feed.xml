@@ -5,8 +5,32 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-21T00:22:24Z</updated>
+  <updated>2026-12-21T06:18:34Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:racetrac:/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038</id>
+    <title>RaceTrac: Fuels and Energy Data and AI Intern</title>
+    <link href="https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038"/>
+    <updated>2026-12-21T06:18:34Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · 200 Galleria Parkway SE Suite 900 Atlanta, GA 30339 · Python, SQL, Databricks, Tableau</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:racetrac:/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044</id>
+    <title>RaceTrac: Software Development Intern</title>
+    <link href="https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044"/>
+    <updated>2026-12-21T06:18:34Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · 200 Galleria Parkway SE Suite 900 Atlanta, GA 30339 · Python, Java, C#, JavaScript, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:simonsfoundation:/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210</id>
+    <title>Simons Foundation: Software Engineer Intern</title>
+    <link href="https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210"/>
+    <updated>2026-12-21T06:18:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · 162 Fifth Avenue, New York, NY · $28/hr · Python, C++, MATLAB, CUDA, Linux · H-1B track record: ~31 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017553036</id>
     <title>AbbVie: 2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate)</title>
@@ -782,29 +806,5 @@
     <updated>2026-12-09T04:42:36Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · Austin, TX · Python, JavaScript, Linux, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:base-power:a8ee9a66-e90b-42c2-a4a2-28d997c3e8c7</id>
-    <title>Base Power: Embedded Software Engineering Intern</title>
-    <link href="https://jobs.ashbyhq.com/base-power/a8ee9a66-e90b-42c2-a4a2-28d997c3e8c7"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Austin, TX · C++, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:scout-ai:58cb9e6d-c026-4318-8f0f-4f34ca159292</id>
-    <title>Scout AI: Embedded Software Engineer Intern (Summer 2027)</title>
-    <link href="https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Sunnyvale, CA · $40 – $60 per hour · C++, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:crypticvector:4529162009</id>
-    <title>Cryptic Vector: Cyber Engineering Intern 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/crypticvector/jobs/4529162009"/>
-    <updated>2026-12-09T04:42:36Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Boston, MA; Cincinnati, OH; Dayton, OH; Fredericksburg, VA · Python, C++ · sponsorship: citizens-only</summary>
   </entry>
 </feed>

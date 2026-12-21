@@ -6112,6 +6112,18 @@
     }
    }
   },
+  "simons foundation": {
+   "name": "Simons Foundation",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-02",
+     "role_ids": [
+      "workday:simonsfoundation:/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210"
+     ],
+     "count": 1
+    }
+   }
+  },
   "singlestore": {
    "name": "SingleStore",
    "cycles": {
@@ -7493,5 +7505,5 @@
    }
   }
  },
- "updated_at": "2026-12-21T00:22:24Z"
+ "updated_at": "2026-12-21T06:18:34Z"
 }

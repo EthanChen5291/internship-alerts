@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T00:22:24Z",
- "data_as_of": "2026-12-21T00:22:24Z",
- "rendered_at": "2026-12-21T00:22:24Z",
+ "generated_at": "2026-12-21T06:18:34Z",
+ "data_as_of": "2026-12-21T06:18:34Z",
+ "rendered_at": "2026-12-21T06:18:34Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -3863,6 +3863,25 @@
    }
   },
   {
+   "company": "Hive Financial Systems",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-26",
+   "days_until": -56,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-26"
+   }
+  },
+  {
    "company": "PTC",
    "last_cycle_posted": "",
    "posted_on": "2026-10-26",
@@ -4490,6 +4509,25 @@
    }
   },
   {
+   "company": "ICONIQ Capital",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-13",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-13",
+   "days_until": -38,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-13"
+   }
+  },
+  {
    "company": "Reliable Robotics",
    "last_cycle_posted": "",
    "posted_on": "2026-11-13",
@@ -4805,6 +4843,25 @@
    "days_until": -19,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/podium81/jobs/8396524",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-02"
+   }
+  },
+  {
+   "company": "Simons Foundation",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-02",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-02",
+   "days_until": -19,
+   "status": "open",
+   "url": "https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -10073,25 +10130,6 @@
    }
   },
   {
-   "company": "Hive Financial Systems",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-26",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-26",
-   "days_until": -56,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-26"
-   }
-  },
-  {
    "company": "Commonwealth Fusion Systems",
    "last_cycle_posted": "",
    "posted_on": "2026-10-27",
@@ -10434,25 +10472,6 @@
    }
   },
   {
-   "company": "ICONIQ Capital",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-13",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-13",
-   "days_until": -38,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-13"
-   }
-  },
-  {
    "company": "Airbnb",
    "last_cycle_posted": "",
    "posted_on": "2026-11-18",
@@ -10662,5 +10681,5 @@
    }
   }
  ],
- "count": 561
+ "count": 562
 }
