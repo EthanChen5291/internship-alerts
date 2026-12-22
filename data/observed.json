@@ -6571,9 +6571,10 @@
     "Summer 2027": {
      "first_posted": "2026-12-02",
      "role_ids": [
+      "greenhouse:tapestryenergy:8995772002",
       "workday:tapestry:/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -7533,5 +7534,5 @@
    }
   }
  },
- "updated_at": "2026-12-22T18:14:48Z"
+ "updated_at": "2026-12-22T23:31:40Z"
 }

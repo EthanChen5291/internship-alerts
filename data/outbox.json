@@ -1,7 +1,16 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "oracle:eppr.fa.us2.oraclecloud.com:207157",
+      "greenhouse:tapestryenergy:8995772002"
+    ],
+    "telegram": [
+      "oracle:eppr.fa.us2.oraclecloud.com:207157",
+      "greenhouse:tapestryenergy:8995772002"
+    ],
+    "personal_email": [
+      "oracle:eppr.fa.us2.oraclecloud.com:207157",
+      "greenhouse:tapestryenergy:8995772002"
+    ]
   }
 }
