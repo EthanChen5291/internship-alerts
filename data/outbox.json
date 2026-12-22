@@ -1,7 +1,13 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "smartrecruiters:BoschGroup:744000168328399"
+    ],
+    "telegram": [
+      "smartrecruiters:BoschGroup:744000168328399"
+    ],
+    "personal_email": [
+      "smartrecruiters:BoschGroup:744000168328399"
+    ]
   }
 }

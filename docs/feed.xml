@@ -5,23 +5,15 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-21T22:58:46Z</updated>
+  <updated>2026-12-22T03:51:01Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:BEUMERGroup1:744000168308493</id>
-    <title>BEUMER Group: AI Development Intern</title>
-    <link href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000168308493"/>
-    <updated>2026-12-21T22:58:46Z</updated>
-    <category term="Winter 2027"/>
-    <summary>Winter 2027 · Data &amp; ML/AI · Somerset, New Jersey, United States · $25/hr · Python, SQL, LLMs, Azure, Kubernetes · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996</id>
-    <title>OCLC: Software Engineer Intern</title>
-    <link href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996"/>
-    <updated>2026-12-21T22:58:46Z</updated>
-    <category term="Summer 2028"/>
-    <summary>Summer 2028 · Software · Dublin, OH / Hybrid · Java · status: closed · H-1B track record: ~56 approvals (FY2022–2023)</summary>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000168328399</id>
+    <title>Bosch: AI/ML: Foundation Models - Intern</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000168328399"/>
+    <updated>2026-12-22T03:51:01Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States · Python, PyTorch, Computer Vision · H-1B track record: ~188 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:centerfield:05e6e18c-e4d6-41a2-bd47-32fe984aa8fb</id>
@@ -40,6 +32,22 @@
     <summary>Not stated · Software · Mountain View, CA · AWS</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:smartrecruiters:BEUMERGroup1:744000168308493</id>
+    <title>BEUMER Group: AI Development Intern</title>
+    <link href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000168308493"/>
+    <updated>2026-12-21T22:58:46Z</updated>
+    <category term="Winter 2027"/>
+    <summary>Winter 2027 · Data &amp; ML/AI · Somerset, New Jersey, United States · $25/hr · Python, SQL, LLMs, Azure, Kubernetes · status: closed</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:oclc:/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992</id>
+    <title>OCLC: Security Engineer Intern</title>
+    <link href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992"/>
+    <updated>2026-12-21T22:58:46Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · Dublin, OH / Hybrid · H-1B track record: ~56 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987</id>
     <title>OCLC: Software Engineer Intern</title>
     <link href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987"/>
@@ -56,12 +64,12 @@
     <summary>3 openings · Summer 2027 · Software · Dublin, OH / Hybrid · Java, JavaScript, React, Angular · H-1B track record: ~56 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:oclc:/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992</id>
-    <title>OCLC: Security Engineer Intern</title>
-    <link href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992"/>
+    <id>urn:intern-engine:workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996</id>
+    <title>OCLC: Software Engineer Intern</title>
+    <link href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996"/>
     <updated>2026-12-21T22:58:46Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Dublin, OH / Hybrid · H-1B track record: ~56 approvals (FY2022–2023)</summary>
+    <category term="Summer 2028"/>
+    <summary>Summer 2028 · Software · Dublin, OH / Hybrid · Java · status: closed · H-1B track record: ~56 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335</id>
@@ -363,9 +371,9 @@
     <id>urn:intern-engine:smartrecruiters:Intuitive:744000167742699</id>
     <title>Intuitive Surgical: Software Engineering Intern</title>
     <link href="https://jobs.smartrecruiters.com/Intuitive/744000167742699"/>
-    <updated>2026-12-17T19:17:06Z</updated>
+    <updated>2026-12-22T03:51:01Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · Sunnyvale, CA, United States · Python, C++, Kubernetes, Docker, Linux · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+    <summary>Not stated · Software · Sunnyvale, CA, United States · Python, C++, Kubernetes, Docker, Linux · status: closed · H-1B track record: ~14 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:amainc:/job/Hampton-VA/Cyber-Security-Intern_R-100892</id>
@@ -451,9 +459,9 @@
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8497149</id>
     <title>Smartsheet: Software Engineering Internship - Create, Onboarding &amp; Learning Team</title>
     <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149"/>
-    <updated>2026-12-17T00:54:28Z</updated>
+    <updated>2026-12-22T03:51:01Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, TypeScript, JavaScript, Kotlin · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, TypeScript, JavaScript, Kotlin · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247</id>
@@ -659,9 +667,9 @@
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8477285</id>
     <title>Smartsheet: Software Engineering Internship - AI Experience Team</title>
     <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285"/>
-    <updated>2026-12-12T09:24:16Z</updated>
+    <updated>2026-12-22T03:51:01Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353768</id>
@@ -779,9 +787,9 @@
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8473930</id>
     <title>Smartsheet: Software Engineering Internship, Resource Management Team</title>
     <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930"/>
-    <updated>2026-12-11T01:56:49Z</updated>
+    <updated>2026-12-22T03:51:01Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:menasha:/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500</id>
@@ -798,13 +806,5 @@
     <updated>2026-12-11T01:56:49Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Wake County, NC · Computer Vision</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:goaly:6839db90-003c-4d0c-811a-f1bfebca53db</id>
-    <title>Goaly: Applied AI Engineer Intern — Summer 2027</title>
-    <link href="https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db"/>
-    <updated>2026-12-10T08:13:21Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Palo Alto, CA, USA · LLMs · sponsorship: offers</summary>
   </entry>
 </feed>
