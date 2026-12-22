@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-22T03:51:01Z</updated>
+  <updated>2026-12-22T11:22:57Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:andersonsinc:/job/Maumee-OH/Infrastructure-Intern---Information-Services--Summer-2027-_R12475</id>
+    <title>The Andersons: Infrastructure Intern - Information Services (Summer 2027)</title>
+    <link href="https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Infrastructure-Intern---Information-Services--Summer-2027-_R12475"/>
+    <updated>2026-12-22T11:22:57Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Maumee, OH</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:BoschGroup:744000168328399</id>
     <title>Bosch: AI/ML: Foundation Models - Intern</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-11T01:56:49Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Neenah, Wisconsin · LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:nc:/job/Wake-County-NC/Historical-Resources-Internship_JR-129736</id>
-    <title>State of North Carolina: From Pixels to Populations: Using Computer Vision and Camera Traps to Track Mammal Reproduction Internship</title>
-    <link href="https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Historical-Resources-Internship_JR-129736"/>
-    <updated>2026-12-11T01:56:49Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Wake County, NC · Computer Vision</summary>
   </entry>
 </feed>

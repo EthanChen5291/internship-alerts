@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T03:51:01Z",
- "data_as_of": "2026-12-22T03:51:01Z",
- "rendered_at": "2026-12-22T03:51:01Z",
+ "generated_at": "2026-12-22T11:22:57Z",
+ "data_as_of": "2026-12-22T11:22:57Z",
+ "rendered_at": "2026-12-22T11:22:57Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -4882,6 +4882,25 @@
    "status": "open",
    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642",
    "note": "fall university recruiting",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-03"
+   }
+  },
+  {
+   "company": "The Andersons",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-03",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-03",
+   "days_until": -19,
+   "status": "open",
+   "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Infrastructure-Intern---Information-Services--Summer-2027-_R12475",
+   "note": "",
    "provenance": {
     "type": "engine-observed",
     "cycle": "Summer 2027",
@@ -10700,5 +10719,5 @@
    }
   }
  ],
- "count": 563
+ "count": 564
 }

@@ -534,6 +534,18 @@
     }
    }
   },
+  "andersons": {
+   "name": "The Andersons",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-03",
+     "role_ids": [
+      "workday:andersonsinc:/job/Maumee-OH/Infrastructure-Intern---Information-Services--Summer-2027-_R12475"
+     ],
+     "count": 1
+    }
+   }
+  },
   "anduril": {
    "name": "Anduril",
    "cycles": {
@@ -7520,5 +7532,5 @@
    }
   }
  },
- "updated_at": "2026-12-22T03:51:01Z"
+ "updated_at": "2026-12-22T11:22:57Z"
 }
