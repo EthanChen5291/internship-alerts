@@ -1,7 +1,28 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "lever:newwesterncorporate:541870bd-a966-4a49-84cb-b9302f2358b0",
+      "oracle:ewvl.fa.us8.oraclecloud.com:2274",
+      "oracle:hdhl.fa.us6.oraclecloud.com:1009441",
+      "smartrecruiters:BoschGroup:744000168532854",
+      "greenhouse:echo:4552580009",
+      "smartrecruiters:Intuitive:744000168572679"
+    ],
+    "telegram": [
+      "lever:newwesterncorporate:541870bd-a966-4a49-84cb-b9302f2358b0",
+      "oracle:ewvl.fa.us8.oraclecloud.com:2274",
+      "oracle:hdhl.fa.us6.oraclecloud.com:1009441",
+      "smartrecruiters:BoschGroup:744000168532854",
+      "greenhouse:echo:4552580009",
+      "smartrecruiters:Intuitive:744000168572679"
+    ],
+    "personal_email": [
+      "lever:newwesterncorporate:541870bd-a966-4a49-84cb-b9302f2358b0",
+      "oracle:ewvl.fa.us8.oraclecloud.com:2274",
+      "oracle:hdhl.fa.us6.oraclecloud.com:1009441",
+      "smartrecruiters:BoschGroup:744000168532854",
+      "greenhouse:echo:4552580009",
+      "smartrecruiters:Intuitive:744000168572679"
+    ]
   }
 }

@@ -5,8 +5,56 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-22T11:22:57Z</updated>
+  <updated>2026-12-22T18:14:48Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:lever:newwesterncorporate:541870bd-a966-4a49-84cb-b9302f2358b0</id>
+    <title>New Western Acquisitions: Software Development Intern</title>
+    <link href="https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0"/>
+    <updated>2026-12-22T18:14:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Irving, TX · 25 USD/hr · Rust, TypeScript, JavaScript, SQL, HTML/CSS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ewvl.fa.us8.oraclecloud.com:2274</id>
+    <title>Savannah River National Laboratory: Global Security Software Engineer ASPIRE Undergraduate Intern</title>
+    <link href="https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274"/>
+    <updated>2026-12-22T18:14:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Security · Aiken, SC, United States · Python, Java, C++, C#, JavaScript</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:hdhl.fa.us6.oraclecloud.com:1009441</id>
+    <title>Stantec: Transportation Planning Intern/Co-op - Infrastructure (Summer 2027)</title>
+    <link href="https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009441"/>
+    <updated>2026-12-22T18:14:48Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Boston, MA, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000168532854</id>
+    <title>Bosch: Software Engineering Intern – Agentic AI Platform</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000168532854"/>
+    <updated>2026-12-22T18:14:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States · Python, LLMs, Kubernetes, Docker, Git · H-1B track record: ~188 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:echo:4552580009</id>
+    <title>Echo Neurotechnologies: ML Intern</title>
+    <link href="https://job-boards.greenhouse.io/echo/jobs/4552580009"/>
+    <updated>2026-12-22T18:14:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · San Francisco, CA · Python, PyTorch</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000168572679</id>
+    <title>Intuitive Surgical: Computer Vision Software Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000168572679"/>
+    <updated>2026-12-22T18:14:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States · Computer Vision, Python, C++, PyTorch, TensorFlow · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:andersonsinc:/job/Maumee-OH/Infrastructure-Intern---Information-Services--Summer-2027-_R12475</id>
     <title>The Andersons: Infrastructure Intern - Information Services (Summer 2027)</title>
@@ -571,9 +619,9 @@
     <id>urn:intern-engine:oracle:ewvl.fa.us8.oraclecloud.com:2164</id>
     <title>Savannah River National Laboratory: ASPIRE Software Developer Undergraduate Intern 🇺🇸</title>
     <link href="https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2164"/>
-    <updated>2026-12-15T17:02:00Z</updated>
+    <updated>2026-12-22T18:14:48Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · Aiken, SC, United States · Python, C#, SQL, Linux · sponsorship: citizens-only</summary>
+    <summary>Not stated · Software · Aiken, SC, United States · Python, C#, SQL, Linux · sponsorship: citizens-only · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:recruitee:guardify:2467795</id>
@@ -758,53 +806,5 @@
     <updated>2026-12-11T18:06:56Z</updated>
     <category term="Winter 2027"/>
     <summary>Winter 2027 · Data &amp; ML/AI · United States · $91.4k–$187k/yr · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:celonis:8225282003</id>
-    <title>Celonis: Summernaut Program - AI &amp; Management Consulting (Value Engineering) Summer Intern 🛂</title>
-    <link href="https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003"/>
-    <updated>2026-12-11T01:56:49Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · New York, US, New York · Python, SQL, Tableau · sponsorship: no-sponsorship · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:legendcareers:4762662005</id>
-    <title>Legend Biotech: Process Data Analyst Intern</title>
-    <link href="https://job-boards.greenhouse.io/legendcareers/jobs/4762662005"/>
-    <updated>2026-12-11T01:56:49Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Somerset, New Jersey, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:planetlabs:8448489</id>
-    <title>Planet: Intern, Software Engineer - Enterprise AI</title>
-    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8448489"/>
-    <updated>2026-12-11T01:56:49Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · Python, SQL, LLMs, AWS, GCP</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8976875002</id>
-    <title>Samsung Research America: 2027 Summer Intern, Software Engineer, Knox Security</title>
-    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002"/>
-    <updated>2026-12-11T01:56:49Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · 665 Clyde Avenue, Mountain View,  CA, USA · Java, C++, Kotlin, Linux · H-1B track record: ~98 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8473930</id>
-    <title>Smartsheet: Software Engineering Internship, Resource Management Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930"/>
-    <updated>2026-12-22T03:51:01Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:menasha:/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500</id>
-    <title>Menasha Corporation: Data Analyst Intern</title>
-    <link href="https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500"/>
-    <updated>2026-12-11T01:56:49Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Neenah, Wisconsin · LLMs</summary>
   </entry>
 </feed>
