@@ -1901,6 +1901,18 @@
     }
    }
   },
+  "cylndr studios": {
+   "name": "CYLNDR Studios",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-22",
+     "role_ids": [
+      "greenhouse:cylndrstudios:8510153"
+     ],
+     "count": 1
+    }
+   }
+  },
   "dandy": {
    "name": "Dandy",
    "cycles": {
@@ -2234,6 +2246,18 @@
      "first_posted": "2026-09-04",
      "role_ids": [
       "workable:enfos-inc:CA15908E0A"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "engelhart": {
+   "name": "Engelhart",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-23",
+     "role_ids": [
+      "greenhouse:engelhart:8267059"
      ],
      "count": 1
     }
@@ -5888,9 +5912,10 @@
       "greenhouse:samsungresearchamericainternship:8969975002",
       "greenhouse:samsungresearchamericainternship:8971522002",
       "greenhouse:samsungresearchamericainternship:8971836002",
-      "greenhouse:samsungresearchamericainternship:8976875002"
+      "greenhouse:samsungresearchamericainternship:8976875002",
+      "greenhouse:samsungresearchamericainternship:8994178002"
      ],
-     "count": 6
+     "count": 7
     }
    }
   },
@@ -7536,5 +7561,5 @@
    }
   }
  },
- "updated_at": "2026-12-23T10:51:06Z"
+ "updated_at": "2026-12-23T17:53:22Z"
 }
