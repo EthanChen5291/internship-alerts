@@ -4847,11 +4847,13 @@
      "first_posted": "2026-12-07",
      "role_ids": [
       "workday:oclc:/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992",
+      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987",
+      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989",
       "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993",
       "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994",
       "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995"
      ],
-     "count": 4
+     "count": 6
     }
    }
   },
@@ -7534,5 +7536,5 @@
    }
   }
  },
- "updated_at": "2026-12-22T23:31:40Z"
+ "updated_at": "2026-12-23T03:37:05Z"
 }

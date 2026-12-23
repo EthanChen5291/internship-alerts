@@ -5,16 +5,8 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-22T23:31:40Z</updated>
+  <updated>2026-12-23T03:37:05Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
-  <entry>
-    <id>urn:intern-engine:oracle:eppr.fa.us2.oraclecloud.com:207157</id>
-    <title>Northwell Health: Software Engineer Intern, Urology</title>
-    <link href="https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/207157"/>
-    <updated>2026-12-22T23:31:40Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Lake Success, Nassau, United States · H-1B track record: ~149 approvals (FY2022–2023)</summary>
-  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:tapestryenergy:8995772002</id>
     <title>Tapestry: 2027 Intern, Software Engineering (Backend)</title>
@@ -22,6 +14,14 @@
     <updated>2026-12-22T23:31:40Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · New York, NY · Python, Java, C++, SQL, Kotlin · H-1B track record: ~52 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:eppr.fa.us2.oraclecloud.com:207157</id>
+    <title>Northwell Health: Software Engineer Intern, Urology</title>
+    <link href="https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/207157"/>
+    <updated>2026-12-22T23:31:40Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Lake Success, Nassau, United States · H-1B track record: ~149 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:echo:4552580009</id>
@@ -124,16 +124,8 @@
     <title>OCLC: Software Engineer Intern</title>
     <link href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987"/>
     <updated>2026-12-21T22:58:46Z</updated>
-    <category term="Not stated"/>
-    <summary>2 openings · Not stated · Software · Dublin, OH / Hybrid · H-1B track record: ~56 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993</id>
-    <title>OCLC: Software Engineer Intern</title>
-    <link href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993"/>
-    <updated>2026-12-21T22:58:46Z</updated>
     <category term="Summer 2027"/>
-    <summary>3 openings · Summer 2027 · Software · Dublin, OH / Hybrid · Java, JavaScript, React, Angular · H-1B track record: ~56 approvals (FY2022–2023)</summary>
+    <summary>5 openings · Summer 2027 · Software · Dublin, OH / Hybrid · H-1B track record: ~56 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996</id>
@@ -806,5 +798,13 @@
     <updated>2026-12-11T18:06:56Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · New York, NY · $25/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:tri:84e8a9b2-9835-4e89-ab1a-f7915341237e</id>
+    <title>Toyota Research Institute: Human-Centered AI Research Intern, Human Computer Interaction</title>
+    <link href="https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e"/>
+    <updated>2026-12-11T18:06:56Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Los Altos, CA · $70/hr · Git · H-1B track record: ~10 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
