@@ -5,8 +5,56 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-23T17:53:22Z</updated>
+  <updated>2026-12-23T22:50:39Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:workable:evolv-technology:46D1F60503</id>
+    <title>Evolve Technology: ML Engineer Intern, Edge AI &amp; Model Optimization (Summer 27)</title>
+    <link href="https://apply.workable.com/evolv-technology/j/46D1F60503/"/>
+    <updated>2026-12-23T22:50:38Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Waltham, Massachusetts, United States · $20–$27/hr · Python, C++, PyTorch, TensorFlow, LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:weave:913a3ccc-03cb-4431-b069-0a351b5eabb8</id>
+    <title>Weave: Data Engineer Intern</title>
+    <link href="https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8"/>
+    <updated>2026-12-23T22:50:38Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Weave - Headquarters (Lehi, UT) · Python, SQL, Git, Snowflake</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:oceanx:6301295004</id>
+    <title>OceanX: Data &amp; AI Intern 🛂</title>
+    <link href="https://job-boards.greenhouse.io/oceanx/jobs/6301295004"/>
+    <updated>2026-12-23T22:50:38Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · New York City, NY · $20/hr · Python, TypeScript, JavaScript, SQL, Git · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8993554002</id>
+    <title>Samsung Research America: 2027 Summer Intern, Security Research Engineer (KNOX)</title>
+    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002"/>
+    <updated>2026-12-23T22:50:38Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · 665 Clyde Avenue, Mountain View,  CA, USA · Linux · H-1B track record: ~98 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Wavestone1:744000168801429</id>
+    <title>Wavestone: Internship Summer 2027 - Undergraduate Level (Data &amp; AI) 🛂</title>
+    <link href="https://jobs.smartrecruiters.com/Wavestone1/744000168801429"/>
+    <updated>2026-12-23T22:50:38Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Pittsburgh, PA, United States (Hybrid) · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Wavestone1:744000168797987</id>
+    <title>Wavestone: Internship Summer 2027 - Undergraduate Level  (Cybersecurity) 🛂</title>
+    <link href="https://jobs.smartrecruiters.com/Wavestone1/744000168797987"/>
+    <updated>2026-12-23T22:50:38Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · Pittsburgh, PA, United States (Hybrid) · sponsorship: no-sponsorship</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:cylndrstudios:8510153</id>
     <title>CYLNDR Studios: CYLNDR Studios Internship - Jr. Developer</title>
@@ -75,9 +123,9 @@
     <id>urn:intern-engine:lever:newwesterncorporate:541870bd-a966-4a49-84cb-b9302f2358b0</id>
     <title>New Western Acquisitions: Software Development Intern</title>
     <link href="https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0"/>
-    <updated>2026-12-22T18:14:48Z</updated>
+    <updated>2026-12-23T22:50:38Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · Irving, TX · 25 USD/hr · Rust, TypeScript, JavaScript, SQL, HTML/CSS</summary>
+    <summary>Not stated · Software · Irving, TX · 25 USD/hr · Rust, TypeScript, JavaScript, SQL, HTML/CSS · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:ewvl.fa.us8.oraclecloud.com:2274</id>
@@ -758,53 +806,5 @@
     <updated>2026-12-15T17:02:00Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Mountain View, CA · $70/hr · Python, C++, PyTorch · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:echodyneinternships:4734264006</id>
-    <title>Echodyne: Summer Intern - Software Test Engineering 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006"/>
-    <updated>2026-12-12T09:24:16Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Kirkland, WA · $38/hr · Python, Java, JavaScript, Git · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8477285</id>
-    <title>Smartsheet: Software Engineering Internship - AI Experience Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285"/>
-    <updated>2026-12-22T03:51:01Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353768</id>
-    <title>Oracle: Intern Conversion - Platform Software Engineer</title>
-    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768"/>
-    <updated>2026-12-12T09:24:16Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · United States · $70.1k–$148.3k/yr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353769</id>
-    <title>Oracle: Intern Conversion - Application Software Engineer</title>
-    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769"/>
-    <updated>2026-12-12T09:24:16Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · United States · $61k–$132.4k/yr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:rescale:e8cc3cce-efc0-4d25-82a1-da198842248f</id>
-    <title>Rescale: Intern - Software Engineer, Agent Platform</title>
-    <link href="https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f"/>
-    <updated>2026-12-11T18:06:56Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Remote (United States) · $48.35 · Python, Java · H-1B track record: ~13 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:winklevosscapital:993a02c3-0169-40e9-90d9-89ab73a4ec28</id>
-    <title>Winklevoss Capital: Software Engineering Intern</title>
-    <link href="https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28"/>
-    <updated>2026-12-11T18:06:56Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York City · $50 per hour</summary>
   </entry>
 </feed>

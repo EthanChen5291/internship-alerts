@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T17:53:22Z",
- "data_as_of": "2026-12-23T17:53:22Z",
- "rendered_at": "2026-12-23T17:53:22Z",
+ "generated_at": "2026-12-23T22:50:39Z",
+ "data_as_of": "2026-12-23T22:50:39Z",
+ "rendered_at": "2026-12-23T22:50:39Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -5280,6 +5280,44 @@
    "days_until": 0,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/engelhart/jobs/8267059",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-23"
+   }
+  },
+  {
+   "company": "OceanX",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-23",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-23",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301295004",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-23"
+   }
+  },
+  {
+   "company": "Wavestone",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-23",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-23",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000168801429",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -10757,5 +10795,5 @@
    }
   }
  ],
- "count": 566
+ "count": 568
 }
