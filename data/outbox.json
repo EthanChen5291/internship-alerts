@@ -1,25 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "greenhouse:cylndrstudios:8510153",
-      "greenhouse:engelhart:8267059",
-      "greenhouse:queracomputinginc:5519208008",
-      "greenhouse:samsungresearchamericainternship:8994178002",
-      "workday:spscommerce:/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1"
-    ],
-    "telegram": [
-      "greenhouse:cylndrstudios:8510153",
-      "greenhouse:engelhart:8267059",
-      "greenhouse:queracomputinginc:5519208008",
-      "greenhouse:samsungresearchamericainternship:8994178002",
-      "workday:spscommerce:/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1"
-    ],
-    "personal_email": [
-      "greenhouse:cylndrstudios:8510153",
-      "greenhouse:engelhart:8267059",
-      "greenhouse:queracomputinginc:5519208008",
-      "greenhouse:samsungresearchamericainternship:8994178002",
-      "workday:spscommerce:/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
