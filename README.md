@@ -6,9 +6,9 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/EthanChen5291/internship-alerts/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/EthanChen5291/internship-alerts/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fethanchen5291.github.io%2Finternship-alerts%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://ethanchen5291.github.io/internship-alerts/)&nbsp;![Refreshed](https://img.shields.io/badge/refreshed-several%20times%20a%20day-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://ethanchen5291.github.io/internship-alerts/feed.xml)
 
-### 981 open roles (470 listed below) · 73 new this week
+### 981 open roles (470 listed below) · 66 new this week
 
-5,397 employers tracked · data as of Dec 23, 2026 at 03:37 UTC
+5,397 employers tracked · data as of Dec 23, 2026 at 10:51 UTC
 
 _817 have a cycle the employer stated · 164 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -136,7 +136,7 @@ Or just scroll: the full list is below, **newest posting on top**.
 | Gelber Group | Infrastructure Internship (Part-Time School Year / 2027 Graduation) | Software | Chicago, IL | Linux | Dec 04, 2026 | [Apply](https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006) |
 | The Andersons | Infrastructure Intern - Information Services (Summer 2027) 🆕 | Software | Maumee, OH | No skills listed | Dec 03, 2026 | [Apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Infrastructure-Intern---Information-Services--Summer-2027-_R12475) |
 | Oracle | OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027 | Software | Nashville, TN, United States | Kubernetes | Dec 03, 2026 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642) |
-| Simons Foundation ✓ | Software Engineer Intern 🆕 | Software | 162 Fifth Avenue, New York, NY | Python, C++, MATLAB, CUDA | Dec 02, 2026 | [Apply](https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210) |
+| Simons Foundation ✓ | Software Engineer Intern | Software | 162 Fifth Avenue, New York, NY | Python, C++, MATLAB, CUDA | Dec 02, 2026 | [Apply](https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210) |
 | Emerson Collective | Summer Intern, XQ Institute: Education Programming | Software | Oakland, CA | No skills listed | Dec 02, 2026 | [Apply](https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e) |
 | Tapestry ✓ | Data Analyst Intern | Data & ML/AI | Jacksonville +2 more | Python, SQL, Tableau | Dec 02, 2026 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) |
 | GoFundMe ✓ | Software Engineer Intern, Summer 2027 | Software | San Francisco, CA | Python, Java, TypeScript, JavaScript | Dec 02, 2026 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) |
@@ -447,11 +447,11 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Mayo Clinic ✓ | Intern- Computational Pathology and AI 🛂 | Data & ML/AI | Rochester, MN, United States | Java, C++, SQL, Angular | Dec 02, 2026 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828) |
 | Firstpremier | PREMIER Software Development Internship | Software | Sioux Falls, SD | No skills listed | Dec 02, 2026 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557) |
 | Minitab | DevOps Software Engineering Intern | Software | State College +2 more | Python, Bash, Azure, Kubernetes | Dec 02, 2026 | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8222281003) |
-| RaceTrac | Fuels and Energy Data and AI Intern 🆕 | Data & ML/AI | 200 Galleria Parkway SE Suite 900 Atlanta +1 more | Python, SQL, Databricks, Tableau | Dec 01, 2026 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038) |
+| RaceTrac | Fuels and Energy Data and AI Intern | Data & ML/AI | 200 Galleria Parkway SE Suite 900 Atlanta +1 more | Python, SQL, Databricks, Tableau | Dec 01, 2026 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038) |
 | Cryptic Vector | Cyber Engineering Intern 🇺🇸 | Security | Boston +7 more | Python, C++ | Dec 01, 2026 | [Apply](https://job-boards.greenhouse.io/crypticvector/jobs/4529162009) |
 | Samsung | Intern, AI Storage Systems Engineering | Data & ML/AI | San Jose, California, United States | Python, C++, Bash, LLMs | Dec 01, 2026 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003) |
 | Texas Instruments ✓ | Machine Learning Research Engineering Intern - Kilby Labs | Data & ML/AI | Dallas, TX, United States | Python, C++, PyTorch, LLMs | Dec 01, 2026 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020328) |
-| RaceTrac | Software Development Intern 🆕 | Software | 200 Galleria Parkway SE Suite 900 Atlanta +1 more | Python, Java, C#, JavaScript | Nov 30, 2026 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) |
+| RaceTrac | Software Development Intern | Software | 200 Galleria Parkway SE Suite 900 Atlanta +1 more | Python, Java, C#, JavaScript | Nov 30, 2026 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) |
 | Blacksmith | Software Engineering Intern | Software | New York City | Python, C++, Rust, TypeScript | Nov 30, 2026 | [Apply](https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374) |
 | Coco Robotics | ML Engineer Internship | Data & ML/AI | LA | C++, PyTorch, Computer Vision | Nov 30, 2026 | [Apply](https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a) |
 | Snorkel AI | Research Internship — Human AI Systems | Data & ML/AI | San Francisco, CA (Hybrid) | LLMs | Nov 30, 2026 | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004?gh_jid=6275141004) |
@@ -617,7 +617,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,525 of 5,764 registered boards returned successfully across 16 ATS platforms (97% of boards attempted, 61% of the full registry) · completed in 142.5s · 125 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,522 of 5,764 registered boards returned successfully across 16 ATS platforms (96% of boards attempted, 61% of the full registry) · completed in 143.6s · 126 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

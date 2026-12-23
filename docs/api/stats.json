@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T03:37:05Z",
- "fetched_at": "2026-12-23T03:37:05Z",
- "duration_seconds": 142.5,
+ "generated_at": "2026-12-23T10:51:06Z",
+ "fetched_at": "2026-12-23T10:51:06Z",
+ "duration_seconds": 143.6,
  "companies_total": 5764,
  "companies_by_source": {
   "greenhouse": 1267,
@@ -21,12 +21,16 @@
   "microsoft_program": 1,
   "eightfold": 1
  },
- "quarantined": 2158,
- "fetched_ok": 3525,
- "fetch_errors": 81,
+ "quarantined": 2131,
+ "fetched_ok": 3522,
+ "fetch_errors": 111,
  "errors_by_source": {
-  "greenhouse": 3,
-  "workday": 78
+  "lever": 3,
+  "workday": 95,
+  "greenhouse": 4,
+  "ashby": 2,
+  "rippling": 1,
+  "workable": 6
  },
  "fetched_ok_by_source": {
   "greenhouse": 1172,
@@ -34,9 +38,9 @@
   "ashby": 881,
   "smartrecruiters": 327,
   "rippling": 201,
-  "workday": 226,
-  "workable": 105,
-  "oracle": 164,
+  "workday": 224,
+  "workable": 103,
+  "oracle": 165,
   "amazon": 1,
   "apple": 1,
   "atlassian": 1,
@@ -46,18 +50,18 @@
   "microsoft_program": 1,
   "eightfold": 1
  },
- "fetch_success_rate": 0.978,
- "fetch_success_rate_registry": 0.612,
- "snapshots_complete": 3400,
- "snapshots_partial": 125,
+ "fetch_success_rate": 0.969,
+ "fetch_success_rate_registry": 0.611,
+ "snapshots_complete": 3396,
+ "snapshots_partial": 126,
  "partial_by_reason": {
-  "result-cap": 124,
-  "malformed-response": 1
+  "result-cap": 125,
+  "pagination-stalled": 1
  },
  "degraded_fetches": 1,
- "roles_matched": 447,
- "dropped_no_year_in_title": 453,
- "dropped_offcycle_by_text": 56,
+ "roles_matched": 439,
+ "dropped_no_year_in_title": 451,
+ "dropped_offcycle_by_text": 55,
  "roles_cycle_inferred": 164,
  "roles_by_source": {
   "amazon": 32,
@@ -87,9 +91,9 @@
   "no-sponsorship": 117
  },
  "posted_date_coverage": 0.997,
- "enriched_this_run": 137,
- "enrichment_detail_fetches": 2,
- "purged_this_run": 2,
+ "enriched_this_run": 135,
+ "enrichment_detail_fetches": 0,
+ "purged_this_run": 0,
  "new_this_run": 0,
  "open_total": 981,
  "detection_latency": {
@@ -103,5 +107,5 @@
   "median_days": 25,
   "sample_size": 637
  },
- "rendered_at": "2026-12-23T03:37:05Z"
+ "rendered_at": "2026-12-23T10:51:06Z"
 }
