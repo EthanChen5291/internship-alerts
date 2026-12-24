@@ -1,13 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "workable:evolv-technology:D87892FB3B"
-    ],
-    "telegram": [
-      "workable:evolv-technology:D87892FB3B"
-    ],
-    "personal_email": [
-      "workable:evolv-technology:D87892FB3B"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
