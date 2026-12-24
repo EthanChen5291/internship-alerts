@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-24T11:00:56Z</updated>
+  <updated>2026-12-24T17:40:44Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:workable:evolv-technology:D87892FB3B</id>
+    <title>Evolve Technology: Applied Scientist Intern, CV &amp; Sensor Fusion (Summer 27)</title>
+    <link href="https://apply.workable.com/evolv-technology/j/D87892FB3B/"/>
+    <updated>2026-12-24T17:40:44Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Waltham, Massachusetts, United States · $20–$27/hr · Python, PyTorch, TensorFlow, scikit-learn, Pandas</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:ashby:wayve:4647155f-9251-4dd8-90e7-66acf43da25d</id>
     <title>Wayve: Intern, Spatial AI</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-13T01:30:13Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Security · North Carolina - Winston-Salem Office · Linux, Python, Bash</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:veradigm:/job/Raleigh-NC/Software-Development-Intern_JR11267</id>
-    <title>Veradigm: Software Development Intern 🛂</title>
-    <link href="https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267"/>
-    <updated>2026-12-13T01:30:13Z</updated>
-    <category term="Winter 2027"/>
-    <summary>Winter 2027 · Software · Raleigh, NC · C# · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
 </feed>
