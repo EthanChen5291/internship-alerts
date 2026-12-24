@@ -49,3 +49,16 @@ The 🇺🇸 / 🛂 flags come from
 matches phrases employers actually write. Found a posting it gets wrong? Add
 the phrase to the right pattern **with a test** in
 `tests/test_sponsorship.py` — precision matters more than recall here.
+
+### Check a sample page for Workday boards
+
+To try discovery without updating the registry, pipe one page from the free
+US sample from The [Jobs API](https://thejobsapi.com/) into the preview.
+
+```bash
+curl -fsS 'https://api.thejobsapi.com/v1/demo/jobs?limit=100' | python tools/preview_workday.py
+```
+
+Only direct Workday links are considered. The preview prints unregistered
+boards for manual review and sends counts to stderr. An empty result is fine.
+The sample rotates daily, and finding a board doesn't imply it has internships.
