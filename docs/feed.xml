@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-24T03:10:14Z</updated>
+  <updated>2026-12-24T11:00:56Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:ashby:wayve:4647155f-9251-4dd8-90e7-66acf43da25d</id>
+    <title>Wayve: Intern, Spatial AI</title>
+    <link href="https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d"/>
+    <updated>2026-12-24T11:00:56Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Office - Sunnyvale USA · CA$190K · Python, PyTorch, LLMs, Computer Vision</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:Intuitive:744000168821019</id>
     <title>Intuitive Surgical: AI Research Intern</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-13T01:30:13Z</updated>
     <category term="Winter 2027"/>
     <summary>Winter 2027 · Software · Raleigh, NC · C# · sponsorship: no-sponsorship · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:blueskyinnovators:5509134008</id>
-    <title>Blue Sky Innovators: DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/blueskyinnovators/jobs/5509134008"/>
-    <updated>2026-12-12T09:24:16Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Reston, VA · LLMs · sponsorship: citizens-only</summary>
   </entry>
 </feed>

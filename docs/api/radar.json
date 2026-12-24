@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T03:10:14Z",
- "data_as_of": "2026-12-24T03:10:14Z",
- "rendered_at": "2026-12-24T03:10:15Z",
+ "generated_at": "2026-12-24T11:00:56Z",
+ "data_as_of": "2026-12-24T11:00:56Z",
+ "rendered_at": "2026-12-24T11:00:56Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -1404,25 +1404,6 @@
    "days_until": -114,
    "status": "open",
    "url": "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Embedded-Engineering-Summer-Intern-2027_REQ-1000052019",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-01"
-   }
-  },
-  {
-   "company": "Stokespacetechnologies",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-01",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-01",
-   "days_until": -114,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6176786004",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -4633,7 +4614,7 @@
    "expected": "2026-11-19",
    "days_until": -35,
    "status": "open",
-   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11231",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -4767,6 +4748,25 @@
    "days_until": -23,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-01"
+   }
+  },
+  {
+   "company": "Wayve",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-01",
+   "days_until": -23,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -8287,6 +8287,25 @@
    }
   },
   {
+   "company": "Stokespacetechnologies",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-01",
+   "days_until": -114,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-01"
+   }
+  },
+  {
    "company": "TRUMPF",
    "last_cycle_posted": "",
    "posted_on": "2026-09-01",
@@ -10795,5 +10814,5 @@
    }
   }
  ],
- "count": 568
+ "count": 569
 }
