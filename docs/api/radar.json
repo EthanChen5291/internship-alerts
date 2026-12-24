@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T17:40:44Z",
- "data_as_of": "2026-12-24T17:40:44Z",
- "rendered_at": "2026-12-24T17:40:44Z",
+ "generated_at": "2026-12-24T22:46:31Z",
+ "data_as_of": "2026-12-24T22:46:31Z",
+ "rendered_at": "2026-12-24T22:46:31Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -4842,7 +4842,7 @@
    "expected": "2026-12-02",
    "days_until": -22,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
+   "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950",
    "note": "",
    "provenance": {
     "type": "engine-observed",
