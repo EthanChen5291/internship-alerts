@@ -1,7 +1,22 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "workable:connectprep:620BFD5091",
+      "workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446",
+      "workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455",
+      "workday:tepa:/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274"
+    ],
+    "telegram": [
+      "workable:connectprep:620BFD5091",
+      "workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446",
+      "workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455",
+      "workday:tepa:/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274"
+    ],
+    "personal_email": [
+      "workable:connectprep:620BFD5091",
+      "workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446",
+      "workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455",
+      "workday:tepa:/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274"
+    ]
   }
 }

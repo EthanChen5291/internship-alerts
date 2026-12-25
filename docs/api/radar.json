@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T10:15:30Z",
- "data_as_of": "2026-12-25T10:15:30Z",
- "rendered_at": "2026-12-25T10:15:31Z",
+ "generated_at": "2026-12-25T17:23:48Z",
+ "data_as_of": "2026-12-25T17:23:48Z",
+ "rendered_at": "2026-12-25T17:23:48Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -3844,6 +3844,25 @@
    }
   },
   {
+   "company": "Hive Financial Systems",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-26",
+   "days_until": -60,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-26"
+   }
+  },
+  {
    "company": "PTC",
    "last_cycle_posted": "",
    "posted_on": "2026-10-26",
@@ -4064,6 +4083,25 @@
    "days_until": -52,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927216002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-03"
+   }
+  },
+  {
+   "company": "Tepa",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-03",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-03",
+   "days_until": -52,
+   "status": "open",
+   "url": "https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -10206,25 +10244,6 @@
    }
   },
   {
-   "company": "Hive Financial Systems",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-26",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-26",
-   "days_until": -60,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-26"
-   }
-  },
-  {
    "company": "Commonwealth Fusion Systems",
    "last_cycle_posted": "",
    "posted_on": "2026-10-27",
@@ -10814,5 +10833,5 @@
    }
   }
  ],
- "count": 569
+ "count": 570
 }

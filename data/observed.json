@@ -1133,9 +1133,11 @@
     "Summer 2027": {
      "first_posted": "2026-11-04",
      "role_ids": [
+      "workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446",
+      "workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455",
       "workday:boseallaboutme:/job/US-MA---Framingham/DSP-ML-Research-Engineer-Intern---Summer-2027_R29371"
      ],
-     "count": 1
+     "count": 3
     }
    }
   },
@@ -6695,6 +6697,18 @@
     }
    }
   },
+  "tepa": {
+   "name": "Tepa",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-03",
+     "role_ids": [
+      "workday:tepa:/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274"
+     ],
+     "count": 1
+    }
+   }
+  },
   "tevora": {
    "name": "Tevora",
    "cycles": {
@@ -7599,5 +7613,5 @@
    }
   }
  },
- "updated_at": "2026-12-25T10:15:30Z"
+ "updated_at": "2026-12-25T17:23:48Z"
 }
