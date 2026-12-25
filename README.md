@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/EthanChen5291/internship-alerts/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/EthanChen5291/internship-alerts/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fethanchen5291.github.io%2Finternship-alerts%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://ethanchen5291.github.io/internship-alerts/)&nbsp;![Refreshed](https://img.shields.io/badge/refreshed-several%20times%20a%20day-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://ethanchen5291.github.io/internship-alerts/feed.xml)
 
-### 978 open roles (463 listed below) · 44 new this week
+### 975 open roles (461 listed below) · 40 new this week
 
-5,431 employers tracked · data as of Dec 25, 2026 at 17:23 UTC
+5,431 employers tracked · data as of Dec 25, 2026 at 22:10 UTC
 
-_824 have a cycle the employer stated · 154 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_823 have a cycle the employer stated · 152 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://ethanchen5291.github.io/internship-alerts/)** · **[✉️ Email alerts](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2FEthanChen5291%2Finternship-alerts%2Fmain%2Fdocs%2Ffeed.xml)** · **[📡 RSS](https://ethanchen5291.github.io/internship-alerts/feed.xml)** · **[📊 CSV](https://ethanchen5291.github.io/internship-alerts/internships.csv)** · **[⚙️ JSON API](https://ethanchen5291.github.io/internship-alerts/api/jobs.json)**
 
@@ -81,9 +81,9 @@ Or just scroll: the full list is below, **newest posting on top**.
 | Samsung Research America ✓ | 2027 Summer Intern, Security Research Engineer (KNOX) 🆕 | Security | 665 Clyde Avenue +3 more | Linux | Dec 23, 2026 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002) |
 | Wavestone | Internship Summer 2027 - Undergraduate Level  (Cybersecurity) 🛂 🆕 | Security | Pittsburgh, PA, United States (Hybrid) | No skills listed | Dec 23, 2026 | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000168797987) |
 | Wavestone | Internship Summer 2027 - Undergraduate Level (Data & AI) 🛂 🆕 | Data & ML/AI | Pittsburgh, PA, United States (Hybrid) | No skills listed | Dec 23, 2026 | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000168801429) |
-| Engelhart | Quantitative Research Internship 🆕 | Quant | Houston, Texas | Python | Dec 23, 2026 | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8267059) |
-| Samsung Research America ✓ | 2027 Summer Intern, Agentic Browser Research Engineer 🆕 | Software | 665 Clyde Avenue +3 more | Python, TypeScript, JavaScript, HTML/CSS | Dec 23, 2026 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002) |
-| CYLNDR Studios | CYLNDR Studios Internship - Jr. Developer 🆕 | Software | Durham, NC, New York, NY | No skills listed | Dec 22, 2026 | [Apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153) |
+| Engelhart | Quantitative Research Internship | Quant | Houston, Texas | Python | Dec 23, 2026 | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8267059) |
+| Samsung Research America ✓ | 2027 Summer Intern, Agentic Browser Research Engineer | Software | 665 Clyde Avenue +3 more | Python, TypeScript, JavaScript, HTML/CSS | Dec 23, 2026 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002) |
+| CYLNDR Studios | CYLNDR Studios Internship - Jr. Developer | Software | Durham, NC, New York, NY | No skills listed | Dec 22, 2026 | [Apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153) |
 | Stantec | Transportation Planning Intern/Co-op - Infrastructure (Summer 2027) | Software | Boston, MA, United States | No skills listed | Dec 22, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009441) |
 | AbbVie ✓ | 2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate) | Data & ML/AI | North Chicago +2 more | Python, Java, TypeScript, JavaScript | Dec 20, 2026 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
 | Kira | AI Research Engineering Intern (Summer '27) | Data & ML/AI | New York | Python, SQL, LLMs | Dec 18, 2026 | [Apply](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e) |
@@ -378,16 +378,17 @@ Or just scroll: the full list is below, **newest posting on top**.
 | Anduril | 2027 Software Engineer Intern | Software | Atlanta +26 more | Python, Java, C++, Rust | Jun 10, 2026 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007) |
 | Databricks ✓ | Software Engineering Intern (2027) | Software | Bellevue +7 more | Python, Java, C++, Databricks | Aug 04, 2023 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
 
-## Recently posted — cycle not stated  (128 roles)
+## Recently posted — cycle not stated  (127 roles)
 
 These postings never name a cycle — not in the title, not in the posting text — so neither do we. They're recent tech internships (posted within the last few weeks), often exactly the early drops worth applying to first; we just can't tell you which cycle they're for, and we'd rather say so than guess. The moment a posting's own text states a cycle, the role moves up into that section automatically.
 
 | Company | Role | Category | Location | Skills | Posted | Apply |
 |---|---|---|---|---|---|---|
+| ConnectPrep 🆁 | Data Analyst Internship 🇺🇸 🆕 | Data & ML/AI | Washington +2 more | Python, SQL, Pandas, Tableau | Dec 25, 2026 | [Apply](https://apply.workable.com/connectprep/j/620BFD5091/) |
 | Evolve Technology | Applied Scientist Intern, CV & Sensor Fusion (Summer 27) 🆕 | Data & ML/AI | Waltham, Massachusetts, United States | Python, PyTorch, TensorFlow, scikit-learn | Dec 24, 2026 | [Apply](https://apply.workable.com/evolv-technology/j/D87892FB3B/) |
 | Weave | Data Engineer Intern 🆕 | Data & ML/AI | Weave - Headquarters (Lehi, UT) | Python, SQL, Git, Snowflake | Dec 23, 2026 | [Apply](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8) |
 | Evolve Technology | ML Engineer Intern, Edge AI & Model Optimization (Summer 27) 🆕 | Data & ML/AI | Waltham, Massachusetts, United States | Python, C++, PyTorch, TensorFlow | Dec 23, 2026 | [Apply](https://apply.workable.com/evolv-technology/j/46D1F60503/) |
-| SPS Commerce | Software Engineer Intern 🆕 | Software | US MN Minneapolis Office | Python, Java, JavaScript, React | Dec 23, 2026 | [Apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) |
+| SPS Commerce | Software Engineer Intern | Software | US MN Minneapolis Office | Python, Java, JavaScript, React | Dec 23, 2026 | [Apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) |
 | Northwell Health ✓ | Software Engineer Intern, Urology | Software | Lake Success, Nassau, United States | No skills listed | Dec 22, 2026 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/207157) |
 | Savannah River National Laboratory | Global Security Software Engineer ASPIRE Undergraduate Intern | Security | Aiken, SC, United States | Python, Java, C++, C# | Dec 22, 2026 | [Apply](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274) |
 | Bosch ✓ | Software Engineering Intern – Agentic AI Platform | Data & ML/AI | Sunnyvale, CA, United States | Python, LLMs, Kubernetes, Docker | Dec 22, 2026 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
@@ -459,7 +460,6 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Snorkel AI | Research Internship — Human AI Systems | Data & ML/AI | San Francisco, CA (Hybrid) | LLMs | Nov 30, 2026 | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004?gh_jid=6275141004) |
 | Texas Instruments ✓ | Systems Engineering Intern - Edge AI | Data & ML/AI | Dallas, TX, United States | Python, MATLAB | Nov 30, 2026 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016332) |
 | Solidigm ✓ | AI Software Engineer Intern | Data & ML/AI | San Jose, CA, United States | Python, C++, Rust, PyTorch | Nov 30, 2026 | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000164417609) |
-| ConnectPrep 🆁 | Data Analyst Internship 🇺🇸 🆕 _(2 openings)_ | Data & ML/AI | Washington +2 more | Python, SQL, Pandas, Tableau | Nov 25, 2026 | [Apply](https://apply.workable.com/connectprep/j/9F465A2E1A/) [#2](https://apply.workable.com/connectprep/j/620BFD5091/) |
 | PatientPoint | Data Engineer Intern | Data & ML/AI | Cincinnati, Ohio, United States | SQL, AWS, Docker, Git | Nov 24, 2026 | [Apply](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005) |
 | Rockwell Automation ✓ | Intern, Software Engineer | Software | Milwaukee, Wisconsin, United States | No skills listed | Nov 23, 2026 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1) |
 | Capital Technology Group | Summer Internship - Software Development | Software | Hybrid (Silver Spring, MD) | Python, Java, JavaScript, LLMs | Nov 23, 2026 | [Apply](https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007) |
@@ -507,7 +507,6 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Trimble ✓ | Software Engineering Intern 🛂 | Software | US - TN, Knoxville | Java, C++, C#, TypeScript | Nov 10, 2026 | [Apply](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---TN-Knoxville/Software-Engineering-Intern_R58120) |
 | Celonis ✓ | Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern 🛂 | Data & ML/AI | Raleigh, US, North Carolina | Python, SQL, Tableau | Nov 10, 2026 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003) |
 | REGENT | Mission Software Engineering Intern (Summer) | Software | North Kingstown, Rhode Island, USA | Python, C++, Linux, ROS | Nov 10, 2026 | [Apply](https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa) |
-| Koppers | Financial Data Analyst Intern | Data & ML/AI | Peachtree City, GA | No skills listed | Oct 23, 2026 | [Apply](https://koppers.wd5.myworkdayjobs.com/Koppers/job/Peachtree-City-GA/Financial-Data-Analyst-Intern_REQ03221) |
 | Base Power | Software Engineering Intern | Software | Austin, TX | TypeScript, React | Sep 14, 2026 | [Apply](https://jobs.ashbyhq.com/base-power/5353ea33-57d4-46fa-9a96-e392a3f841bc) |
 | Base Power | Quantitative Developer Intern | Quant | Austin, TX | Python, SQL | Sep 14, 2026 | [Apply](https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e) |
 | Ninjaholdings | Software Engineer Intern | Software | Chicago, IL | No skills listed | Sep 09, 2026 | [Apply](https://ninjaholdings.breezy.hr/p/23a015fea536-software-engineer-intern) |
@@ -552,6 +551,7 @@ _Why each one left is in the last column, because the two reasons carry differen
 
 | Company | Role | Cycle | Closed | Why |
 |---|---|---|---|---|
+| CoStar Group | Security Engineer Intern - Arlington, VA | Summer 2027 | 2026-12-25 | gone from feed |
 | Tapestry | 2027 Intern, Software Engineering (Backend) | Summer 2027 | 2026-12-24 | out of scope |
 | Stokespacetechnologies | Summer 2027 Internship - Software | Summer 2027 | 2026-12-24 | gone from feed |
 | Ralliant | Software Engineering Intern (Summer 2027) | Summer 2027 | 2026-12-24 | gone from feed |
@@ -591,7 +591,6 @@ _Why each one left is in the last column, because the two reasons carry differen
 | Atlassian | Machine Learning Intern, 2027 Summer U.S. | Summer 2027 | 2026-12-17 | gone from feed |
 | Atlassian | Data Engineer Intern, 2027 Summer U.S. | Summer 2027 | 2026-12-17 | gone from feed |
 | Atlassian | AI Demand Intelligence Intern, 2027 Summer U.S. | Summer 2027 | 2026-12-17 | gone from feed |
-| Atlassian | Financial Data Analyst Intern, 2027 Summer U.S. | Summer 2027 | 2026-12-17 | gone from feed |
 
 </details>
 
@@ -610,7 +609,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,540 of 5,800 registered boards returned successfully across 16 ATS platforms (87% of boards attempted, 61% of the full registry) · completed in 157.9s · 126 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,513 of 5,800 registered boards returned successfully across 16 ATS platforms (97% of boards attempted, 60% of the full registry) · completed in 139.8s · 123 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

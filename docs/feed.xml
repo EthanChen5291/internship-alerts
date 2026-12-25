@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-25T17:23:48Z</updated>
+  <updated>2026-12-25T22:10:38Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:workable:connectprep:620BFD5091</id>
+    <title>ConnectPrep: Data Analyst Internship 🇺🇸</title>
+    <link href="https://apply.workable.com/connectprep/j/620BFD5091/"/>
+    <updated>2026-12-25T17:23:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Washington, District of Columbia, United States (Remote) · Python, SQL, Pandas, Tableau · sponsorship: citizens-only</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446</id>
     <title>Bose: Audio Machine Learning Research Intern | Summer 2027</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-14T23:24:10Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · New York - New York · $47–$57/hr · Python, TypeScript, JavaScript, LLMs · H-1B track record: ~501 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:breezy:beli:2fc40eefdc15</id>
-    <title>Beli: Software Engineer Intern - Summer 2027</title>
-    <link href="https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027"/>
-    <updated>2026-12-14T05:35:08Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York, NY</summary>
   </entry>
 </feed>

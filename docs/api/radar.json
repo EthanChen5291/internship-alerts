@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T17:23:48Z",
- "data_as_of": "2026-12-25T17:23:48Z",
- "rendered_at": "2026-12-25T17:23:48Z",
+ "generated_at": "2026-12-25T22:10:38Z",
+ "data_as_of": "2026-12-25T22:10:38Z",
+ "rendered_at": "2026-12-25T22:10:38Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -2315,7 +2315,7 @@
    "expected": "2026-09-14",
    "days_until": -102,
    "status": "open",
-   "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/US-VA-Arlington/Security-Engineer-Intern---Arlington--VA_R39727",
+   "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/US-VA-Richmond/Security-Engineer-Intern---Richmond--VA_R39726",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -4120,7 +4120,7 @@
    "expected": "2026-11-04",
    "days_until": -51,
    "status": "open",
-   "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/DSP-ML-Research-Engineer-Intern---Summer-2027_R29371",
+   "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446",
    "note": "",
    "provenance": {
     "type": "engine-observed",
