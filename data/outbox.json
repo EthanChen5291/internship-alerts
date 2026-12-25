@@ -1,13 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "workday:upbound:/job/Plano-TX/Cybersecurity-Intern_R-100776"
-    ],
-    "telegram": [
-      "workday:upbound:/job/Plano-TX/Cybersecurity-Intern_R-100776"
-    ],
-    "personal_email": [
-      "workday:upbound:/job/Plano-TX/Cybersecurity-Intern_R-100776"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
