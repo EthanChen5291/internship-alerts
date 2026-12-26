@@ -5,8 +5,72 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-26T09:01:47Z</updated>
+  <updated>2026-12-26T15:40:36Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:ashby:cypherpunk:79b9582a-87bb-4540-86b9-06d2b4f30df5</id>
+    <title>Cypherpunk: Software Engineering Intern</title>
+    <link href="https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5"/>
+    <updated>2026-12-26T15:40:36Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · New York City · $50 per hour · Rust, TypeScript, Swift, Kotlin</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:eodr.fa.us2.oraclecloud.com:2603028291</id>
+    <title>Tenet Healthcare: Data Engineer Intern  – Summer 2027 – Onsite in Dallas, TX</title>
+    <link href="https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291"/>
+    <updated>2026-12-26T15:40:36Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Dallas, TX, United States · Python, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fda.fa.us1.oraclecloud.com:3330</id>
+    <title>The Manitowoc Company: Summer 2027 Intern - Cybersecurity</title>
+    <link href="https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3330"/>
+    <updated>2026-12-26T15:40:36Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · Shady Grove, PA, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:eginterns:8770427002</id>
+    <title>E-gineering: Summer 2027 Software Development Intern</title>
+    <link href="https://job-boards.greenhouse.io/eginterns/jobs/8770427002"/>
+    <updated>2026-12-26T15:40:36Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Indianapolis, IN · SQL, LLMs, Azure, Docker, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:summer_intern_program:4505575009</id>
+    <title>Endeavour: 2027 Summer BIM &amp; VDC AI Automation Intern</title>
+    <link href="https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009"/>
+    <updated>2026-12-26T15:40:36Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · United States (Remote) · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:summer_intern_program:4534389009</id>
+    <title>Endeavour: Edged Energy - 2027 Summer Infrastructure Engineering Intern</title>
+    <link href="https://job-boards.greenhouse.io/summer_intern_program/jobs/4534389009"/>
+    <updated>2026-12-26T15:40:36Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · United States (Remote)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:enfos:4547269009</id>
+    <title>ENFOS: Software Engineer Intern (Summer 2027)</title>
+    <link href="https://job-boards.greenhouse.io/enfos/jobs/4547269009"/>
+    <updated>2026-12-26T15:40:36Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Chicago, IL · $50/hr · Python, Java, TypeScript, JavaScript, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:imanage:4551811009</id>
+    <title>iManage: Applied AI Intern</title>
+    <link href="https://job-boards.greenhouse.io/imanage/jobs/4551811009"/>
+    <updated>2026-12-26T15:40:36Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Chicago, United States · Python, PyTorch, LLMs · H-1B track record: ~17 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workable:connectprep:620BFD5091</id>
     <title>ConnectPrep: Data Analyst Internship 🇺🇸</title>
@@ -742,69 +806,5 @@
     <updated>2026-12-16T08:00:31Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Chicago, IL · Python, TypeScript, JavaScript, SQL, LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:farmcreditbankoftexas:4551802009</id>
-    <title>Farm Credit Bank of Texas: Data Engineer Intern - Cloud Data Platform, ML &amp; AI</title>
-    <link href="https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009"/>
-    <updated>2026-12-15T17:02:00Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Austin, TX · Python, SQL, LLMs, AWS, GCP · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0</id>
-    <title>Quest Analytics: Data Engineer Intern - Summer 2027 🛂</title>
-    <link href="https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0"/>
-    <updated>2026-12-21T22:58:46Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Overland Park, KS · Python, SQL · sponsorship: no-sponsorship · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ewvl.fa.us8.oraclecloud.com:2164</id>
-    <title>Savannah River National Laboratory: ASPIRE Software Developer Undergraduate Intern 🇺🇸</title>
-    <link href="https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2164"/>
-    <updated>2026-12-22T18:14:48Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Aiken, SC, United States · Python, C#, SQL, Linux · sponsorship: citizens-only · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:recruitee:guardify:2467795</id>
-    <title>Guardify: Software Engineering Intern</title>
-    <link href="https://guardify.recruitee.com/o/software-engineering-intern-1"/>
-    <updated>2026-12-15T17:02:00Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Omaha, Nebraska, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639</id>
-    <title>Skydio: Wireless Software Engineer Intern - Summer 2027</title>
-    <link href="https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639"/>
-    <updated>2026-12-14T23:24:10Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Mateo, California, United States · $47/hr · Python, C++, SQL · H-1B track record: ~26 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:elvp.fa.us2.oraclecloud.com:2857</id>
-    <title>City of Greeley: Intern (II-III) - AI Development and Testing</title>
-    <link href="https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857"/>
-    <updated>2026-12-14T23:24:10Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Greeley, CO, United States · Python, JavaScript</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:freddiemac:/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892</id>
-    <title>Freddie Mac: Software Engineering and Data Intern - Summer 2027</title>
-    <link href="https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892"/>
-    <updated>2026-12-14T23:24:10Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · McLean, VA</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:salesforce:/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1</id>
-    <title>Salesforce: Summer 2027 Intern - AI Builder</title>
-    <link href="https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1"/>
-    <updated>2026-12-14T23:24:10Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · New York - New York · $47–$57/hr · Python, TypeScript, JavaScript, LLMs · H-1B track record: ~501 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

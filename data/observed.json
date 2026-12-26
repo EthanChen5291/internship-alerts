@@ -1915,6 +1915,18 @@
     }
    }
   },
+  "cypherpunk": {
+   "name": "Cypherpunk",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-10",
+     "role_ids": [
+      "ashby:cypherpunk:79b9582a-87bb-4540-86b9-06d2b4f30df5"
+     ],
+     "count": 1
+    }
+   }
+  },
   "dandy": {
    "name": "Dandy",
    "cycles": {
@@ -2203,6 +2215,18 @@
     }
    }
   },
+  "e gineering": {
+   "name": "E-gineering",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-01",
+     "role_ids": [
+      "greenhouse:eginterns:8770427002"
+     ],
+     "count": 1
+    }
+   }
+  },
   "ellipsis labs": {
    "name": "Ellipsis Labs",
    "cycles": {
@@ -2241,15 +2265,29 @@
     }
    }
   },
+  "endeavour": {
+   "name": "Endeavour",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-16",
+     "role_ids": [
+      "greenhouse:summer_intern_program:4505575009",
+      "greenhouse:summer_intern_program:4534389009"
+     ],
+     "count": 2
+    }
+   }
+  },
   "enfos": {
    "name": "ENFOS",
    "cycles": {
     "Summer 2027": {
      "first_posted": "2026-09-04",
      "role_ids": [
+      "greenhouse:enfos:4547269009",
       "workable:enfos-inc:CA15908E0A"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -4016,6 +4054,18 @@
      "first_posted": "2026-09-25",
      "role_ids": [
       "greenhouse:machindustries:4420626009"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "manitowoc": {
+   "name": "The Manitowoc Company",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-10-06",
+     "role_ids": [
+      "oracle:fda.fa.us1.oraclecloud.com:3330"
      ],
      "count": 1
     }
@@ -6697,6 +6747,18 @@
     }
    }
   },
+  "tenet healthcare": {
+   "name": "Tenet Healthcare",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-05",
+     "role_ids": [
+      "oracle:eodr.fa.us2.oraclecloud.com:2603028291"
+     ],
+     "count": 1
+    }
+   }
+  },
   "tepa": {
    "name": "Tepa",
    "cycles": {
@@ -7613,5 +7675,5 @@
    }
   }
  },
- "updated_at": "2026-12-26T09:01:47Z"
+ "updated_at": "2026-12-26T15:40:36Z"
 }
