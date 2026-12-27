@@ -1599,6 +1599,18 @@
     }
    }
   },
+  "clear": {
+   "name": "CLEAR",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-26",
+     "role_ids": [
+      "greenhouse:clear:8507036"
+     ],
+     "count": 1
+    }
+   }
+  },
   "clearing house": {
    "name": "The Clearing House",
    "cycles": {
@@ -7675,5 +7687,5 @@
    }
   }
  },
- "updated_at": "2026-12-26T23:35:08Z"
+ "updated_at": "2026-12-27T02:49:32Z"
 }
