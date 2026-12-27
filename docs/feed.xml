@@ -5,8 +5,32 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-27T17:03:12Z</updated>
+  <updated>2026-12-27T21:23:35Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:intuitivemachines:/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639</id>
+    <title>Intuitivemachines: Intern, V&amp;V Infrastructure 🇺🇸</title>
+    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639"/>
+    <updated>2026-12-27T21:23:35Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · San Jose, CA · Python, Java, C++, Linux · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:intuitivemachines:/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631</id>
+    <title>Intuitivemachines: Intern, Flight Software Integrated Computer Unit (ICU) 🇺🇸</title>
+    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631"/>
+    <updated>2026-12-27T21:23:35Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Palo Alto, CA · Python, Java, C++, JavaScript, Git · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:hyvee:/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755</id>
+    <title>Midwest Heritage: Financial Data Analyst Internship Summer 2027</title>
+    <link href="https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755"/>
+    <updated>2026-12-27T21:23:35Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Midwest Heritage, Ep True Parkway, West Des Moines, IA · LLMs</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:clear:8507036</id>
     <title>CLEAR: Conversational AI &amp; Member Experience Intern</title>
@@ -782,29 +806,5 @@
     <updated>2026-12-16T08:00:31Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · New York, New York, United States · 22 USD/hr · Python, Java, JavaScript, LLMs, GraphQL</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c</id>
-    <title>Woven: Machine Learning Platform Engineer (Internship)</title>
-    <link href="https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c"/>
-    <updated>2026-12-16T08:00:31Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Palo Alto, CA · $30–$55/hr · Python, Go, AWS, GCP, Kubernetes</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11333</id>
-    <title>Ralliant: AI Product Quality &amp; Innovation Intern (Summer 2027)</title>
-    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333"/>
-    <updated>2026-12-16T08:00:31Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Beaverton, OR, United States · Python</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017463056</id>
-    <title>AbbVie: 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017463056"/>
-    <updated>2026-12-16T08:00:31Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States (Hybrid) · Python, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

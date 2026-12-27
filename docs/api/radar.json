@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T17:03:12Z",
- "data_as_of": "2026-12-27T17:03:12Z",
- "rendered_at": "2026-12-27T17:03:13Z",
+ "generated_at": "2026-12-27T21:23:35Z",
+ "data_as_of": "2026-12-27T21:23:35Z",
+ "rendered_at": "2026-12-27T21:23:35Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -5250,6 +5250,25 @@
    }
   },
   {
+   "company": "Intuitivemachines",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-16",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-16",
+   "days_until": -11,
+   "status": "open",
+   "url": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-16"
+   }
+  },
+  {
    "company": "Nightwing Intelligence Solutions",
    "last_cycle_posted": "",
    "posted_on": "2026-12-16",
@@ -5394,6 +5413,25 @@
    "days_until": -4,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/engelhart/jobs/8267059",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-23"
+   }
+  },
+  {
+   "company": "Midwest Heritage",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-23",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-23",
+   "days_until": -4,
+   "status": "open",
+   "url": "https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -10947,5 +10985,5 @@
    }
   }
  ],
- "count": 576
+ "count": 578
 }

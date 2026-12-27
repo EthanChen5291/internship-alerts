@@ -1,7 +1,19 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "workday:intuitivemachines:/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639",
+      "workday:intuitivemachines:/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631",
+      "workday:hyvee:/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755"
+    ],
+    "telegram": [
+      "workday:intuitivemachines:/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639",
+      "workday:intuitivemachines:/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631",
+      "workday:hyvee:/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755"
+    ],
+    "personal_email": [
+      "workday:intuitivemachines:/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639",
+      "workday:intuitivemachines:/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631",
+      "workday:hyvee:/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755"
+    ]
   }
 }

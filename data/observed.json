@@ -3614,6 +3614,18 @@
     }
    }
   },
+  "intuitivemachines": {
+   "name": "Intuitivemachines",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-16",
+     "role_ids": [
+      "workday:intuitivemachines:/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639"
+     ],
+     "count": 1
+    }
+   }
+  },
   "inversion space": {
    "name": "Inversion Space",
    "cycles": {
@@ -4315,6 +4327,18 @@
      "first_posted": "2026-10-05",
      "role_ids": [
       "workday:midlandsb:/job/Effingham-IL/Intern---IT-Infrastructure_JR1471"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "midwest heritage": {
+   "name": "Midwest Heritage",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-23",
+     "role_ids": [
+      "workday:hyvee:/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755"
      ],
      "count": 1
     }
@@ -7687,5 +7711,5 @@
    }
   }
  },
- "updated_at": "2026-12-27T17:03:12Z"
+ "updated_at": "2026-12-27T21:23:35Z"
 }
