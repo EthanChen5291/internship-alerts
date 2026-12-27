@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T10:04:36Z",
- "data_as_of": "2026-12-27T10:04:36Z",
- "rendered_at": "2026-12-27T10:04:36Z",
+ "generated_at": "2026-12-27T17:03:12Z",
+ "data_as_of": "2026-12-27T17:03:12Z",
+ "rendered_at": "2026-12-27T17:03:13Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -3882,6 +3882,25 @@
    }
   },
   {
+   "company": "Hive Financial Systems",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-26",
+   "days_until": -62,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-26"
+   }
+  },
+  {
    "company": "PTC",
    "last_cycle_posted": "",
    "posted_on": "2026-10-26",
@@ -4368,25 +4387,6 @@
    "days_until": -47,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-10"
-   }
-  },
-  {
-   "company": "Beli",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-10",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-10",
-   "days_until": -47,
-   "status": "open",
-   "url": "https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -10339,25 +10339,6 @@
    }
   },
   {
-   "company": "Hive Financial Systems",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-26",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-26",
-   "days_until": -62,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-26"
-   }
-  },
-  {
    "company": "Commonwealth Fusion Systems",
    "last_cycle_posted": "",
    "posted_on": "2026-10-27",
@@ -10640,6 +10621,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-08"
+   }
+  },
+  {
+   "company": "Beli",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-10",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-10",
+   "days_until": -47,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-10"
    }
   },
   {
