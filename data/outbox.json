@@ -1,13 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "greenhouse:clear:8507036"
-    ],
-    "telegram": [
-      "greenhouse:clear:8507036"
-    ],
-    "personal_email": [
-      "greenhouse:clear:8507036"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
