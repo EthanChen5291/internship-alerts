@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T10:46:21Z",
- "data_as_of": "2026-12-29T10:46:21Z",
- "rendered_at": "2026-12-29T10:46:21Z",
+ "generated_at": "2026-12-29T18:44:48Z",
+ "data_as_of": "2026-12-29T18:44:48Z",
+ "rendered_at": "2026-12-29T18:44:49Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -4349,6 +4349,25 @@
    "days_until": -49,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-10"
+   }
+  },
+  {
+   "company": "Beli",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-10",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-10",
+   "days_until": -49,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/Beli/6650a9e5-30e8-4742-979c-7bc3efe0845b",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -10697,25 +10716,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-08"
-   }
-  },
-  {
-   "company": "Beli",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-10",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-10",
-   "days_until": -49,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-10"
    }
   },
   {

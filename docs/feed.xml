@@ -5,8 +5,56 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-29T10:46:21Z</updated>
+  <updated>2026-12-29T18:44:48Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:lever:acds:b0349ef4-15e9-4a0f-873f-b6a10fac1e59</id>
+    <title>ACDS: Part-Time AI Operations Intern</title>
+    <link href="https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59"/>
+    <updated>2026-12-29T18:44:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Lowell, AR · 15 USD/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:beli:6650a9e5-30e8-4742-979c-7bc3efe0845b</id>
+    <title>Beli: Software Engineer Intern - Summer 2027</title>
+    <link href="https://jobs.ashbyhq.com/Beli/6650a9e5-30e8-4742-979c-7bc3efe0845b"/>
+    <updated>2026-12-29T18:44:48Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · New York City · Python, TypeScript, JavaScript, Angular, Django</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:woven-by-toyota:a732926c-44b0-460a-81da-e68eb4e73f02</id>
+    <title>Woven: Software Engineer, Embedded (Internship)</title>
+    <link href="https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02"/>
+    <updated>2026-12-29T18:44:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Ann Arbor, MI · $30–$55/hr · C++, Docker, Linux, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:woven-by-toyota:2560d437-1b0f-4fdf-80be-c2e9a1b13296</id>
+    <title>Woven: Software Engineer, Tooling (Internship)</title>
+    <link href="https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296"/>
+    <updated>2026-12-29T18:44:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Ann Arbor, MI · Python, C++, Rust, JavaScript, AWS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:engineersgate:8521152</id>
+    <title>Engineers Gate: Quantitative Researcher Intern</title>
+    <link href="https://job-boards.greenhouse.io/engineersgate/jobs/8521152"/>
+    <updated>2026-12-29T18:44:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Quant · New York · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:OurNationalConversation:744000169149440</id>
+    <title>Our National Conversation: Software Development Intern</title>
+    <link href="https://jobs.smartrecruiters.com/OurNationalConversation/744000169149440"/>
+    <updated>2026-12-29T18:44:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Los Angeles, CA, United States (Remote) · Python, JavaScript, Git</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:codalinc:5520773008</id>
     <title>Codal: Full Stack Software Engineer Intern - Summer 2027 Internship</title>
@@ -758,53 +806,5 @@
     <updated>2026-12-17T00:54:28Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · San Jose, CA · $40–$45/hr · Python, C++, Rust, LLMs, AWS</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:figureai:4736969006</id>
-    <title>Figure: Embedded Software Engineering Intern [Summer 2027]</title>
-    <link href="https://job-boards.greenhouse.io/figureai/jobs/4736969006"/>
-    <updated>2026-12-17T00:54:28Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Jose, CA · $40–$45/hr · Python, C++, Rust, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:keyfactorinccampusrecruiting:6290647004</id>
-    <title>Keyfactor: Software Development Intern, Analytics &amp; AI</title>
-    <link href="https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004"/>
-    <updated>2026-12-17T00:54:28Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · United States (Remote) · Python, C#</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:planetlabs:8458657</id>
-    <title>Planet: Intern, Machine Learning &amp; AI</title>
-    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8458657"/>
-    <updated>2026-12-17T00:54:28Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · Python, PyTorch, TensorFlow, LLMs, Computer Vision</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8497149</id>
-    <title>Smartsheet: Software Engineering Internship - Create, Onboarding &amp; Learning Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149"/>
-    <updated>2026-12-22T03:51:01Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, TypeScript, JavaScript, Kotlin · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247</id>
-    <title>Copart: AI Engineer Intern</title>
-    <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247"/>
-    <updated>2026-12-17T00:54:28Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Dallas, TX - Headquarters · Python, Java, SQL, PyTorch, TensorFlow · H-1B track record: ~83 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732</id>
-    <title>Nokia: Bell Labs Machine Learning &amp; AI Intern</title>
-    <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732"/>
-    <updated>2026-12-16T18:52:59Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · United States</summary>
   </entry>
 </feed>

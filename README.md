@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/EthanChen5291/internship-alerts/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/EthanChen5291/internship-alerts/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fethanchen5291.github.io%2Finternship-alerts%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://ethanchen5291.github.io/internship-alerts/)&nbsp;![Refreshed](https://img.shields.io/badge/refreshed-several%20times%20a%20day-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://ethanchen5291.github.io/internship-alerts/feed.xml)
 
-### 950 open roles (433 listed below) · 39 new this week
+### 956 open roles (437 listed below) · 39 new this week
 
-5,473 employers tracked · data as of Dec 29, 2026 at 10:46 UTC
+5,480 employers tracked · data as of Dec 29, 2026 at 18:44 UTC
 
-_832 have a cycle the employer stated · 118 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_833 have a cycle the employer stated · 123 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://ethanchen5291.github.io/internship-alerts/)** · **[✉️ Email alerts](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2FEthanChen5291%2Finternship-alerts%2Fmain%2Fdocs%2Ffeed.xml)** · **[📡 RSS](https://ethanchen5291.github.io/internship-alerts/feed.xml)** · **[📊 CSV](https://ethanchen5291.github.io/internship-alerts/internships.csv)** · **[⚙️ JSON API](https://ethanchen5291.github.io/internship-alerts/api/jobs.json)**
 
@@ -39,7 +39,7 @@ Or just scroll: the full list is below, **newest posting on top**.
 
 | | |
 |---|---|
-| ⚙️ **An engine, not a hand-kept list** | It reads company hiring feeds directly (Greenhouse, Lever, Ashby, Workday, SmartRecruiters and more), 5,855 job boards from 5,473 employers, removes duplicates, and rebuilds this page on its own several times a day. Every link goes straight to the employer's posting. |
+| ⚙️ **An engine, not a hand-kept list** | It reads company hiring feeds directly (Greenhouse, Lever, Ashby, Workday, SmartRecruiters and more), 5,866 job boards from 5,480 employers, removes duplicates, and rebuilds this page on its own several times a day. Every link goes straight to the employer's posting. |
 | 📆 **A real posted date** | Taken from the job portal itself wherever the portal states one, so newest-first actually means newest. Roles with no published date show a dash instead of a guess. |
 | 🛂 **Visa info, computed** | 🇺🇸 / 🛂 flags detected automatically from every job description, plus ✓ for employers with a real H-1B track record (USCIS data — a history, not a promise). Postings that say nothing either way show as unknown rather than guessed. |
 | 📅 **[Drop Radar](#drop-radar)** | When each big company usually opens applications. Estimates are labelled as estimates; only dates the engine saw itself are marked verified. |
@@ -80,6 +80,7 @@ Or just scroll: the full list is below, **newest posting on top**.
 | Codal | Full Stack Software Engineer Intern - Summer 2027 Internship 🆕 | Software | Chicago, IL | Python, JavaScript, SQL, LLMs | Dec 28, 2026 | [Apply](http://codal.jobs?gh_jid=5520773008) |
 | Cologix | Data Center AI and Software Development Intern 🛂 🆕 | Data & ML/AI | Columbus, OH | Python, SQL, LLMs, Git | Dec 28, 2026 | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9) |
 | CLEAR | Conversational AI & Member Experience Intern | Data & ML/AI | New York, New York, United States | LLMs | Dec 26, 2026 | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507036) |
+| Beli | Software Engineer Intern - Summer 2027 🆕 | Software | New York City | Python, TypeScript, JavaScript, Angular | Dec 24, 2026 | [Apply](https://jobs.ashbyhq.com/Beli/6650a9e5-30e8-4742-979c-7bc3efe0845b) |
 | Midwest Heritage | Financial Data Analyst Internship Summer 2027 🆕 | Data & ML/AI | Midwest Heritage +3 more | LLMs | Dec 23, 2026 | [Apply](https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755) |
 | OceanX | Data & AI Intern 🛂 | Data & ML/AI | New York City, NY | Python, TypeScript, JavaScript, SQL | Dec 23, 2026 | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301295004) |
 | Samsung Research America ✓ | 2027 Summer Intern, Security Research Engineer (KNOX) | Security | 665 Clyde Avenue +3 more | Linux | Dec 23, 2026 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002) |
@@ -365,7 +366,6 @@ Or just scroll: the full list is below, **newest posting on top**.
 | ABB ✓ | AI Engineering, ERP Intern- Summer 2027 🛂 | Data & ML/AI | USA, NC, Cary | Python, SQL, LLMs, Git | Oct 06, 2026 | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711) |
 | Jabil ✓ | AI Transformation Intern | Data & ML/AI | Austin, TX | LLMs | Oct 06, 2026 | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Austin-TX/AI-Transformation-Intern_J2466044) |
 | Jain Global | Data Engineer Intern | Data & ML/AI | New York, New York | Python, SQL, React | Oct 05, 2026 | [Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Data-Engineer-Intern_JR100605-1) |
-| Jain Global | Quant Research Intern, Systematic Trading | Quant | New York, New York | Python | Oct 05, 2026 | [Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Quant-Research-Intern--Systematic-Trading_JR100603-1) |
 | Affirm ✓ | Software Engineer Intern (Summer 2027), Early Career | Software | San Francisco, California, United States | Python, Java, C++, JavaScript | Oct 02, 2026 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8011590003) |
 | Pinterest ✓ | Master's Machine Learning Internship 2027 (USA) | Data & ML/AI | San Francisco +11 more | Python, Java, C++, PyTorch | Oct 01, 2026 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138090) |
 | DoorDash ✓ | Machine Learning Intern (Masters) - Summer 2027 | Data & ML/AI | San Francisco +7 more | Python, Java, C++, Go | Sep 23, 2026 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8204111) |
@@ -378,12 +378,17 @@ Or just scroll: the full list is below, **newest posting on top**.
 | Anduril | 2027 Software Engineer Intern | Software | Atlanta +26 more | Python, Java, C++, Rust | Jun 10, 2026 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007) |
 | Databricks ✓ | Software Engineering Intern (2027) | Software | Bellevue +7 more | Python, Java, C++, Databricks | Aug 04, 2023 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
 
-## Recently posted — cycle not stated  (99 roles)
+## Recently posted — cycle not stated  (103 roles)
 
 These postings never name a cycle — not in the title, not in the posting text — so neither do we. They're recent tech internships (posted within the last few weeks), often exactly the early drops worth applying to first; we just can't tell you which cycle they're for, and we'd rather say so than guess. The moment a posting's own text states a cycle, the role moves up into that section automatically.
 
 | Company | Role | Category | Location | Skills | Posted | Apply |
 |---|---|---|---|---|---|---|
+| ACDS | Part-Time AI Operations Intern 🆕 | Data & ML/AI | Lowell, AR | No skills listed | Dec 29, 2026 | [Apply](https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59) |
+| Woven | Software Engineer, Embedded (Internship) 🆕 | Software | Ann Arbor, MI | C++, Docker, Linux, Git | Dec 29, 2026 | [Apply](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02) |
+| Woven | Software Engineer, Tooling (Internship) 🆕 | Software | Ann Arbor, MI | Python, C++, Rust, JavaScript | Dec 29, 2026 | [Apply](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296) |
+| Engineers Gate | Quantitative Researcher Intern 🆕 | Quant | New York | Python | Dec 29, 2026 | [Apply](https://job-boards.greenhouse.io/engineersgate/jobs/8521152) |
+| Our National Conversation 🆁 | Software Development Intern 🆕 | Software | Los Angeles, CA, United States (Remote) | Python, JavaScript, Git | Dec 28, 2026 | [Apply](https://jobs.smartrecruiters.com/OurNationalConversation/744000169149440) |
 | Institute of Foundation Models | AI Research Intern - Product 🆕 | Data & ML/AI | Sunnyvale, CA | Python, C++, PyTorch, LLMs | Dec 28, 2026 | [Apply](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8) |
 | ConnectPrep 🆁 | Data Analyst Internship 🇺🇸 | Data & ML/AI | Washington +2 more | Python, SQL, Pandas, Tableau | Dec 25, 2026 | [Apply](https://apply.workable.com/connectprep/j/620BFD5091/) |
 | Evolve Technology | Applied Scientist Intern, CV & Sensor Fusion (Summer 27) | Data & ML/AI | Waltham, Massachusetts, United States | Python, PyTorch, TensorFlow, scikit-learn | Dec 24, 2026 | [Apply](https://apply.workable.com/evolv-technology/j/D87892FB3B/) |
@@ -439,7 +444,6 @@ These postings never name a cycle — not in the title, not in the posting text 
 | JBT Marel | Software/Controls Engineering Intern | Software | US - Sandusky, OH | Python, C++, C#, Git | Dec 08, 2026 | [Apply](https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1) |
 | HRL Laboratories | GNC Embedded Software Engineer - Co-Op | Software | Malibu, CA | Python, C++, Rust, Git | Dec 08, 2026 | [Apply](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4) |
 | Samsung | Intern, Generative AI Software Engineer | Data & ML/AI | San Diego +2 more | LLMs, Python | Dec 08, 2026 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
-| Woven | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Data & ML/AI | Palo Alto, CA | Python, PyTorch, Computer Vision | Dec 08, 2026 | [Apply](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd) |
 | Echodyne | Summer Intern - Software Test Engineering 🇺🇸 | Software | Kirkland, WA | Python, Java, JavaScript, Git | Dec 07, 2026 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006) |
 | Trace3 | Software Engineer Intern 🇺🇸 | Software | Colorado Springs, CO | No skills listed | Dec 07, 2026 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690) |
 | XPENG Motors | Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL | Data & ML/AI | Santa Clara, CA | PyTorch, LLMs | Dec 07, 2026 | [Apply](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002) |
@@ -581,7 +585,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,516 of 5,855 registered boards returned successfully across 16 ATS platforms (96% of boards attempted, 60% of the full registry) · completed in 146.0s · 125 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,568 of 5,866 registered boards returned successfully across 16 ATS platforms (97% of boards attempted, 60% of the full registry) · completed in 139.7s · 126 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

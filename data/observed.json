@@ -914,9 +914,10 @@
     "Summer 2027": {
      "first_posted": "2026-11-10",
      "role_ids": [
+      "ashby:beli:6650a9e5-30e8-4742-979c-7bc3efe0845b",
       "breezy:beli:2fc40eefdc15"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -7735,5 +7736,5 @@
    }
   }
  },
- "updated_at": "2026-12-29T10:46:21Z"
+ "updated_at": "2026-12-29T18:44:48Z"
 }
