@@ -5,8 +5,40 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-28T19:59:49Z</updated>
+  <updated>2026-12-29T02:55:45Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:lever:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9</id>
+    <title>Cologix: Data Center AI and Software Development Intern 🛂</title>
+    <link href="https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9"/>
+    <updated>2026-12-29T02:55:45Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Columbus, OH · 23 USD/hr · Python, SQL, LLMs, Git · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:ifm-us:4438cd6d-44cd-4945-a861-311c0b4015b8</id>
+    <title>Institute of Foundation Models: AI Research Intern - Product</title>
+    <link href="https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8"/>
+    <updated>2026-12-29T02:55:45Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA · 100,000–140,000 USD/yr · Python, C++, PyTorch, LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:codalinc:5520773008</id>
+    <title>Codal: Full Stack Software Engineer Intern - Summer 2027 Internship</title>
+    <link href="http://codal.jobs?gh_jid=5520773008"/>
+    <updated>2026-12-29T02:55:45Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Chicago, IL · Python, JavaScript, SQL, LLMs, React</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:mii:/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6</id>
+    <title>MiTek: AI Intern</title>
+    <link href="https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6"/>
+    <updated>2026-12-29T02:55:45Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Greenwood Village, CO, USA</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:hyvee:/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755</id>
     <title>Midwest Heritage: Financial Data Analyst Internship Summer 2027</title>
@@ -774,37 +806,5 @@
     <updated>2026-12-16T18:52:59Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · United States</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:nwis:/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348</id>
-    <title>Nightwing Intelligence Solutions: Software Developer Intern/Coop 🇺🇸</title>
-    <link href="https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348"/>
-    <updated>2026-12-16T18:52:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · AL600: 600 Boulevard South, Huntsville, AL · Python, C++, Linux, Git · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411</id>
-    <title>Vertex Pharmaceuticals: Summer 2027 Intern, Statistical Programming 🛂</title>
-    <link href="https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411"/>
-    <updated>2026-12-16T18:52:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Boston, MA · Python, LLMs, Azure, Git · sponsorship: no-sponsorship · H-1B track record: ~171 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:corcepttherapeutics:6290315004</id>
-    <title>Corcept Therapeutics: Oncology Data Strategy, Digital &amp; Infrastructure Intern</title>
-    <link href="https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004"/>
-    <updated>2026-12-16T08:00:31Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Redwood City, California, United States · $27/hr · SQL</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:esrtreit:86ac6ccc-33d8-4130-8cf2-969a9a78c18d</id>
-    <title>Empire State Realty Trust: AI Intern</title>
-    <link href="https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d"/>
-    <updated>2026-12-16T08:00:31Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · New York, New York, United States · 22 USD/hr · Python, Java, JavaScript, LLMs, GraphQL</summary>
   </entry>
 </feed>
