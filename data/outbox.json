@@ -1,22 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "lever:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
-      "lever:ifm-us:4438cd6d-44cd-4945-a861-311c0b4015b8",
-      "greenhouse:codalinc:5520773008",
-      "workday:mii:/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6"
-    ],
-    "telegram": [
-      "lever:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
-      "lever:ifm-us:4438cd6d-44cd-4945-a861-311c0b4015b8",
-      "greenhouse:codalinc:5520773008",
-      "workday:mii:/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6"
-    ],
-    "personal_email": [
-      "lever:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
-      "lever:ifm-us:4438cd6d-44cd-4945-a861-311c0b4015b8",
-      "greenhouse:codalinc:5520773008",
-      "workday:mii:/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
