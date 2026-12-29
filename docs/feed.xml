@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-29T02:55:45Z</updated>
+  <updated>2026-12-29T10:46:21Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:greenhouse:codalinc:5520773008</id>
+    <title>Codal: Full Stack Software Engineer Intern - Summer 2027 Internship</title>
+    <link href="http://codal.jobs?gh_jid=5520773008"/>
+    <updated>2026-12-29T02:55:45Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Chicago, IL · Python, JavaScript, SQL, LLMs, React</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:lever:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9</id>
     <title>Cologix: Data Center AI and Software Development Intern 🛂</title>
@@ -22,14 +30,6 @@
     <updated>2026-12-29T02:55:45Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA · 100,000–140,000 USD/yr · Python, C++, PyTorch, LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:codalinc:5520773008</id>
-    <title>Codal: Full Stack Software Engineer Intern - Summer 2027 Internship</title>
-    <link href="http://codal.jobs?gh_jid=5520773008"/>
-    <updated>2026-12-29T02:55:45Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Chicago, IL · Python, JavaScript, SQL, LLMs, React</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:mii:/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6</id>
