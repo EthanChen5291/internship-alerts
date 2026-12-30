@@ -5,8 +5,56 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-30T15:03:30Z</updated>
+  <updated>2026-12-30T21:22:26Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:rippling:loop:0919abc2-5aad-45ef-8139-da04aea0d0b1</id>
+    <title>Loop: 2027 Summer Intern | AI Software Engineer (Chicago)</title>
+    <link href="https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1"/>
+    <updated>2026-12-30T21:22:26Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Chicago, IL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:rippling:loop:7acccfe9-1876-46a5-b8d3-c83fd0451cbe</id>
+    <title>Loop: 2027 Summer Intern | AI Software Engineer (NY)</title>
+    <link href="https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe"/>
+    <updated>2026-12-30T21:22:26Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · New York, NY</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:rippling:loop:16667b24-c2c9-4d08-813c-00a8339ae706</id>
+    <title>Loop: 2027 Summer Intern | AI Software Engineer (SF)</title>
+    <link href="https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706"/>
+    <updated>2026-12-30T21:22:26Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:woven-by-toyota:8a2a89e6-21ea-48ae-b62e-fec680b8aedd</id>
+    <title>Woven: Software Engineer, Full Stack (Internship)</title>
+    <link href="https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd"/>
+    <updated>2026-12-30T21:22:26Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Ann Arbor, MI · Python, TypeScript, JavaScript, SQL, React</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:asteraearlycareer2027:4767506005</id>
+    <title>Astera Labs: MRP Data Analyst Intern</title>
+    <link href="https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005"/>
+    <updated>2026-12-30T21:22:26Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · San Jose, CA · $35/hr · H-1B track record: ~29 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:ucar:/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2</id>
+    <title>University Corporation for Atmospheric Research: 2027 EOL Summer Undergraduate Program for Engineering Research (SUPER) Internship - Benchmark  Application Programming Interface (API) for weather radar products 🛂</title>
+    <link href="https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2"/>
+    <updated>2026-12-30T21:22:26Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Boulder, CO · Python · sponsorship: no-sponsorship</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:sharpelectronics:4562130009</id>
     <title>Sharp Electronics: AI &amp; Automation Summer Intern 🛂</title>
@@ -758,53 +806,5 @@
     <updated>2026-12-22T03:51:01Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · Sunnyvale, CA, United States · Python, C++, Kubernetes, Docker, Linux · status: closed · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:amainc:/job/Hampton-VA/Cyber-Security-Intern_R-100892</id>
-    <title>Analytical Mechanics Associates: Cyber Security Intern</title>
-    <link href="https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Hampton-VA/Cyber-Security-Intern_R-100892"/>
-    <updated>2026-12-17T19:17:06Z</updated>
-    <category term="Winter 2027"/>
-    <summary>Winter 2027 · Security · Hampton, VA · Python, Linux, Git, PostgreSQL · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:monolithicpower:/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190</id>
-    <title>Monolithic Power Systems: iOS / iPadOS Engineering Intern</title>
-    <link href="https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190"/>
-    <updated>2026-12-17T19:17:06Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · San Jose - California · Swift, LLMs, Git · H-1B track record: ~20 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774</id>
-    <title>Handshake: Software Engineer Intern</title>
-    <link href="https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774"/>
-    <updated>2026-12-17T07:06:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Francisco, CA · $49 per hour · Python, TypeScript, JavaScript, Ruby, React</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:terrapowerllc:4557005009</id>
-    <title>TerraPower: AI Developer Intern</title>
-    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009"/>
-    <updated>2026-12-17T07:06:59Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, LLMs, React, Azure, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:amazon:amazon:10631376</id>
-    <title>Amazon: NLP Engineer Intern - Summer 2027, Artificial General Intelligence</title>
-    <link href="https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence"/>
-    <updated>2026-12-17T00:54:28Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Boston, Massachusetts, USA · Python, PyTorch, TensorFlow, scikit-learn, LLMs · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:andurilindustries:5275839007</id>
-    <title>Anduril: 2027 Software Engineer Intern - Connected Warfare</title>
-    <link href="https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007"/>
-    <updated>2026-12-17T00:54:28Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Washington, District of Columbia, United States · Python, Java, C++, Rust, Computer Vision</summary>
   </entry>
 </feed>

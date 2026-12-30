@@ -7076,6 +7076,18 @@
     }
    }
   },
+  "university corporation for atmospheric research": {
+   "name": "University Corporation for Atmospheric Research",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-03",
+     "role_ids": [
+      "workday:ucar:/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2"
+     ],
+     "count": 1
+    }
+   }
+  },
   "upbound group": {
    "name": "Upbound Group",
    "cycles": {
@@ -7736,5 +7748,5 @@
    }
   }
  },
- "updated_at": "2026-12-30T15:03:30Z"
+ "updated_at": "2026-12-30T21:22:26Z"
 }

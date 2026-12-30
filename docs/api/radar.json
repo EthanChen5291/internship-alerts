@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T15:03:30Z",
- "data_as_of": "2026-12-30T15:03:30Z",
- "rendered_at": "2026-12-30T15:03:30Z",
+ "generated_at": "2026-12-30T21:22:26Z",
+ "data_as_of": "2026-12-30T21:22:26Z",
+ "rendered_at": "2026-12-30T21:22:26Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -4623,25 +4623,6 @@
    }
   },
   {
-   "company": "Pebl",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-19",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-19",
-   "days_until": -41,
-   "status": "open",
-   "url": "https://jobs.ashbyhq.com/pebl/10c7b7d7-835c-46a9-b107-81577ed3c4a0",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-19"
-   }
-  },
-  {
    "company": "Ralliant",
    "last_cycle_posted": "",
    "posted_on": "2026-11-19",
@@ -4938,6 +4919,25 @@
    "days_until": -27,
    "status": "open",
    "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Infrastructure-Intern---Information-Services--Summer-2027-_R12475",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-03"
+   }
+  },
+  {
+   "company": "University Corporation for Atmospheric Research",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-03",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-03",
+   "days_until": -27,
+   "status": "open",
+   "url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -5548,6 +5548,24 @@
    "provenance": {
     "type": "live-role",
     "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"
+   }
+  },
+  {
+   "company": "Loop",
+   "last_cycle_posted": "",
+   "posted_on": "",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "",
+   "days_until": null,
+   "status": "open",
+   "url": "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1",
+   "note": "",
+   "provenance": {
+    "type": "live-role",
+    "url": "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1"
    }
   },
   {
@@ -10814,6 +10832,25 @@
    }
   },
   {
+   "company": "Pebl",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-19",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-19",
+   "days_until": -41,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-19"
+   }
+  },
+  {
    "company": "Scout Space",
    "last_cycle_posted": "",
    "posted_on": "2026-11-19",
@@ -11023,5 +11060,5 @@
    }
   }
  ],
- "count": 580
+ "count": 582
 }
