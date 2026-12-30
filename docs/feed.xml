@@ -5,15 +5,15 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-29T18:44:48Z</updated>
+  <updated>2026-12-30T00:24:58Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
   <entry>
-    <id>urn:intern-engine:lever:acds:b0349ef4-15e9-4a0f-873f-b6a10fac1e59</id>
-    <title>ACDS: Part-Time AI Operations Intern</title>
-    <link href="https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59"/>
-    <updated>2026-12-29T18:44:48Z</updated>
+    <id>urn:intern-engine:greenhouse:sharpelectronics:4562130009</id>
+    <title>Sharp Electronics: AI &amp; Automation Summer Intern 🛂</title>
+    <link href="https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009"/>
+    <updated>2026-12-30T00:24:58Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Lowell, AR · 15 USD/hr</summary>
+    <summary>Not stated · Data &amp; ML/AI · Montvale, New Jersey, United States · Python, JavaScript, LLMs · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:beli:6650a9e5-30e8-4742-979c-7bc3efe0845b</id>
@@ -24,12 +24,20 @@
     <summary>Summer 2027 · Software · New York City · Python, TypeScript, JavaScript, Angular, Django</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:lever:woven-by-toyota:a732926c-44b0-460a-81da-e68eb4e73f02</id>
-    <title>Woven: Software Engineer, Embedded (Internship)</title>
-    <link href="https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02"/>
+    <id>urn:intern-engine:greenhouse:engineersgate:8521152</id>
+    <title>Engineers Gate: Quantitative Researcher Intern</title>
+    <link href="https://job-boards.greenhouse.io/engineersgate/jobs/8521152"/>
     <updated>2026-12-29T18:44:48Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · Ann Arbor, MI · $30–$55/hr · C++, Docker, Linux, Git</summary>
+    <summary>Not stated · Quant · New York · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:acds:b0349ef4-15e9-4a0f-873f-b6a10fac1e59</id>
+    <title>ACDS: Part-Time AI Operations Intern</title>
+    <link href="https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59"/>
+    <updated>2026-12-29T18:44:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Lowell, AR · 15 USD/hr</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:woven-by-toyota:2560d437-1b0f-4fdf-80be-c2e9a1b13296</id>
@@ -40,12 +48,12 @@
     <summary>Not stated · Software · Ann Arbor, MI · Python, C++, Rust, JavaScript, AWS</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:engineersgate:8521152</id>
-    <title>Engineers Gate: Quantitative Researcher Intern</title>
-    <link href="https://job-boards.greenhouse.io/engineersgate/jobs/8521152"/>
+    <id>urn:intern-engine:lever:woven-by-toyota:a732926c-44b0-460a-81da-e68eb4e73f02</id>
+    <title>Woven: Software Engineer, Embedded (Internship)</title>
+    <link href="https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02"/>
     <updated>2026-12-29T18:44:48Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Quant · New York · Python</summary>
+    <summary>Not stated · Software · Ann Arbor, MI · $30–$55/hr · C++, Docker, Linux, Git</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:OurNationalConversation:744000169149440</id>
@@ -65,7 +73,7 @@
   </entry>
   <entry>
     <id>urn:intern-engine:lever:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9</id>
-    <title>Cologix: Data Center AI and Software Development Intern 🛂</title>
+    <title>Cologix: Summer Internship - Data Center AI and Software Development 🛂</title>
     <link href="https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9"/>
     <updated>2026-12-29T02:55:45Z</updated>
     <category term="Summer 2027"/>
@@ -453,7 +461,7 @@
     <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335"/>
     <updated>2026-12-21T16:05:59Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · Dallas, TX - Headquarters · Python, Java, TypeScript, JavaScript, SQL · H-1B track record: ~83 approvals (FY2022–2023)</summary>
+    <summary>2 openings · Not stated · Software · Dallas, TX - Headquarters · Python, Java, TypeScript, JavaScript, SQL · H-1B track record: ~83 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:racetrac:/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038</id>
@@ -798,13 +806,5 @@
     <updated>2026-12-17T00:54:28Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Washington, District of Columbia, United States · Python, Java, C++, Rust, Computer Vision</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:figureai:4736955006</id>
-    <title>Figure: Developer Productivity Intern [Summer 2027]</title>
-    <link href="https://job-boards.greenhouse.io/figureai/jobs/4736955006"/>
-    <updated>2026-12-17T00:54:28Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Jose, CA · $40–$45/hr · Python, C++, Rust, LLMs, AWS</summary>
   </entry>
 </feed>
