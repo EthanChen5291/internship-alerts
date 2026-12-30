@@ -8,6 +8,7 @@
   "ashby:ramp",
   "ashby:snowflake",
   "atlassian:atlassian",
+  "breezy:confluent",
   "eightfold:netflix",
   "google:google",
   "greenhouse:affirm",
@@ -530,5 +531,5 @@
   "smartrecruiters:ServiceNow:744000161594249",
   "smartrecruiters:ServiceNow:744000162827365"
  ],
- "updated_at": "2026-12-30T16:03:29Z"
+ "updated_at": "2026-12-30T17:24:13Z"
 }
