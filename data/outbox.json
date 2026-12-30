@@ -1,16 +1,7 @@
 {
   "pending": {
-    "discord": [
-      "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572",
-      "greenhouse:sharpelectronics:4562130009"
-    ],
-    "telegram": [
-      "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572",
-      "greenhouse:sharpelectronics:4562130009"
-    ],
-    "personal_email": [
-      "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572",
-      "greenhouse:sharpelectronics:4562130009"
-    ]
+    "discord": [],
+    "telegram": [],
+    "personal_email": []
   }
 }
