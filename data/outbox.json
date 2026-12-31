@@ -1,7 +1,13 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "greenhouse:nuro:8470421"
+    ],
+    "telegram": [
+      "greenhouse:nuro:8470421"
+    ],
+    "personal_email": [
+      "greenhouse:nuro:8470421"
+    ]
   }
 }

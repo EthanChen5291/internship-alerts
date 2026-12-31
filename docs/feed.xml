@@ -5,31 +5,23 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-30T21:22:26Z</updated>
+  <updated>2026-12-31T01:55:49Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
   <entry>
-    <id>urn:intern-engine:rippling:loop:0919abc2-5aad-45ef-8139-da04aea0d0b1</id>
-    <title>Loop: 2027 Summer Intern | AI Software Engineer (Chicago)</title>
-    <link href="https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1"/>
-    <updated>2026-12-30T21:22:26Z</updated>
+    <id>urn:intern-engine:greenhouse:nuro:8470421</id>
+    <title>Nuro: 2027 Summer Intern, Embedded Software Engineer</title>
+    <link href="https://nuro.ai/careersitem?gh_jid=8470421"/>
+    <updated>2026-12-31T01:55:49Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Chicago, IL</summary>
+    <summary>Summer 2027 · Software · Mountain View, California (HQ) · C++ · H-1B track record: ~137 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:rippling:loop:7acccfe9-1876-46a5-b8d3-c83fd0451cbe</id>
-    <title>Loop: 2027 Summer Intern | AI Software Engineer (NY)</title>
-    <link href="https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe"/>
+    <id>urn:intern-engine:greenhouse:asteraearlycareer2027:4767506005</id>
+    <title>Astera Labs: MRP Data Analyst Intern</title>
+    <link href="https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005"/>
     <updated>2026-12-30T21:22:26Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · New York, NY</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:rippling:loop:16667b24-c2c9-4d08-813c-00a8339ae706</id>
-    <title>Loop: 2027 Summer Intern | AI Software Engineer (SF)</title>
-    <link href="https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706"/>
-    <updated>2026-12-30T21:22:26Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA</summary>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · San Jose, CA · $35/hr · H-1B track record: ~29 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:woven-by-toyota:8a2a89e6-21ea-48ae-b62e-fec680b8aedd</id>
@@ -40,12 +32,28 @@
     <summary>Not stated · Software · Ann Arbor, MI · Python, TypeScript, JavaScript, SQL, React</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:asteraearlycareer2027:4767506005</id>
-    <title>Astera Labs: MRP Data Analyst Intern</title>
-    <link href="https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005"/>
+    <id>urn:intern-engine:rippling:loop:0919abc2-5aad-45ef-8139-da04aea0d0b1</id>
+    <title>Loop: 2027 Summer Intern | AI Software Engineer (Chicago)</title>
+    <link href="https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1"/>
     <updated>2026-12-30T21:22:26Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · San Jose, CA · $35/hr · H-1B track record: ~29 approvals (FY2022–2023)</summary>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Chicago, IL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:rippling:loop:16667b24-c2c9-4d08-813c-00a8339ae706</id>
+    <title>Loop: 2027 Summer Intern | AI Software Engineer (SF)</title>
+    <link href="https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706"/>
+    <updated>2026-12-30T21:22:26Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:rippling:loop:7acccfe9-1876-46a5-b8d3-c83fd0451cbe</id>
+    <title>Loop: 2027 Summer Intern | AI Software Engineer (NY)</title>
+    <link href="https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe"/>
+    <updated>2026-12-30T21:22:26Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · New York, NY</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:ucar:/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2</id>
@@ -798,13 +806,5 @@
     <updated>2026-12-17T19:17:06Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Detroit, MI</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Intuitive:744000167742699</id>
-    <title>Intuitive Surgical: Software Engineering Intern</title>
-    <link href="https://jobs.smartrecruiters.com/Intuitive/744000167742699"/>
-    <updated>2026-12-22T03:51:01Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Sunnyvale, CA, United States · Python, C++, Kubernetes, Docker, Linux · status: closed · H-1B track record: ~14 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
