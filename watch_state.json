@@ -76,6 +76,16 @@
  ],
  "recent": [
   {
+   "category": "Software",
+   "company": "Nuro",
+   "first_seen_at": "2026-12-31T01:28:56Z",
+   "id": "greenhouse:nuro:8470421",
+   "location": "Mountain View, California (HQ)",
+   "season": "Summer 2027",
+   "title": "2027 Summer Intern, Embedded Software Engineer",
+   "url": "https://nuro.ai/careersitem?gh_jid=8470421"
+  },
+  {
    "category": "Data & ML/AI",
    "company": "Amazon",
    "first_seen_at": "2026-12-16T22:47:15Z",
@@ -481,6 +491,7 @@
   "greenhouse:mongodb:8209134",
   "greenhouse:mongodb:8346138",
   "greenhouse:mongodb:8462940",
+  "greenhouse:nuro:8470421",
   "greenhouse:pinterest:7838577",
   "greenhouse:pinterest:8138090",
   "greenhouse:pinterest:8443043",
@@ -531,5 +542,5 @@
   "smartrecruiters:ServiceNow:744000161594249",
   "smartrecruiters:ServiceNow:744000162827365"
  ],
- "updated_at": "2026-12-31T00:16:46Z"
+ "updated_at": "2026-12-31T01:28:56Z"
 }
