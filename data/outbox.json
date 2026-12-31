@@ -1,7 +1,13 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": [],
-    "personal_email": []
+    "discord": [
+      "oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:388028"
+    ],
+    "telegram": [
+      "oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:388028"
+    ],
+    "personal_email": [
+      "oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:388028"
+    ]
   }
 }
