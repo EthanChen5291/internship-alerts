@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-31T09:21:13Z</updated>
+  <updated>2026-12-31T17:30:35Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:9001225002</id>
+    <title>Samsung Research America: 2027 Summer Intern, AI Wireless Research</title>
+    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002"/>
+    <updated>2026-12-31T17:30:35Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 · Python, PyTorch, scikit-learn, Pandas · H-1B track record: ~98 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:nuro:8470421</id>
     <title>Nuro: 2027 Summer Intern, Embedded Software Engineer</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-17T19:17:06Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · Atlanta, GA, United States · $20/hr · Python, Java, C++</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:rippling:greenlancer:2881d279-dd39-48d8-a046-e970829c6bdc</id>
-    <title>GreenLancer: Software Engineer Intern - Summer 2027 Internship</title>
-    <link href="https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"/>
-    <updated>2026-12-17T19:17:06Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Detroit, MI</summary>
   </entry>
 </feed>
