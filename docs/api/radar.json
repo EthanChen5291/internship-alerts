@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T12:36:43Z",
- "data_as_of": "2027-01-01T12:36:43Z",
- "rendered_at": "2027-01-01T12:36:43Z",
+ "generated_at": "2027-01-01T20:26:32Z",
+ "data_as_of": "2027-01-01T20:26:32Z",
+ "rendered_at": "2027-01-01T20:26:32Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -2362,25 +2362,6 @@
    }
   },
   {
-   "company": "Robinhood",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-14",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-14",
-   "days_until": -109,
-   "status": "open",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-   "note": "opens fall",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-14"
-   }
-  },
-  {
    "company": "SingleStore",
    "last_cycle_posted": "",
    "posted_on": "2026-09-14",
@@ -3806,25 +3787,6 @@
    }
   },
   {
-   "company": "Hive Financial Systems",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-26",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-26",
-   "days_until": -67,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-26"
-   }
-  },
-  {
    "company": "PTC",
    "last_cycle_posted": "",
    "posted_on": "2026-10-26",
@@ -4729,6 +4691,25 @@
    "days_until": -31,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/eginterns/jobs/8770427002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-01"
+   }
+  },
+  {
+   "company": "Ebfr",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-01",
+   "days_until": -31,
+   "status": "open",
+   "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11988",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -9236,6 +9217,25 @@
    }
   },
   {
+   "company": "Robinhood",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-14",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-14",
+   "days_until": -109,
+   "status": "dropped",
+   "url": "",
+   "note": "opens fall",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-14"
+   }
+  },
+  {
    "company": "Schroders",
    "last_cycle_posted": "",
    "posted_on": "2026-09-14",
@@ -10452,6 +10452,25 @@
    }
   },
   {
+   "company": "Hive Financial Systems",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-26",
+   "days_until": -67,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-26"
+   }
+  },
+  {
    "company": "Commonwealth Fusion Systems",
    "last_cycle_posted": "",
    "posted_on": "2026-10-27",
@@ -11079,5 +11098,5 @@
    }
   }
  ],
- "count": 583
+ "count": 584
 }

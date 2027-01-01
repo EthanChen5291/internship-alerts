@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2027-01-01T12:36:43Z</updated>
+  <updated>2027-01-01T20:26:32Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:ebfr.fa.us2.oraclecloud.com:11988</id>
+    <title>Ebfr: 2027 Software Engineering Intern</title>
+    <link href="https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11988"/>
+    <updated>2027-01-01T20:26:32Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Hanover, MD, United States · $30/hr · Python, Java, C++, C#, React</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:9001225002</id>
     <title>Samsung Research America: 2027 Summer Intern, AI Wireless Research</title>
@@ -387,9 +395,9 @@
     <id>urn:intern-engine:workday:spscommerce:/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1</id>
     <title>SPS Commerce: Software Engineer Intern</title>
     <link href="https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1"/>
-    <updated>2026-12-23T17:53:22Z</updated>
+    <updated>2027-01-01T20:26:32Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · US MN Minneapolis Office · Python, Java, JavaScript, React, AWS</summary>
+    <summary>Not stated · Software · US MN Minneapolis Office · Python, Java, JavaScript, React, AWS · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:tapestryenergy:8995772002</id>
@@ -638,14 +646,6 @@
     <updated>2026-12-18T14:56:24Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Milpitas, CA, United States · $30/hr · TypeScript, JavaScript, React, Next.js, HTML/CSS</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9043</id>
-    <title>Corsair: AI Innovation Intern</title>
-    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043"/>
-    <updated>2026-12-21T22:58:46Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, JavaScript, SQL · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9045</id>

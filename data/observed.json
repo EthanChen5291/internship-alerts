@@ -2264,6 +2264,18 @@
     }
    }
   },
+  "ebfr": {
+   "name": "Ebfr",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-01",
+     "role_ids": [
+      "oracle:ebfr.fa.us2.oraclecloud.com:11988"
+     ],
+     "count": 1
+    }
+   }
+  },
   "ellipsis labs": {
    "name": "Ellipsis Labs",
    "cycles": {
@@ -7761,5 +7773,5 @@
    }
   }
  },
- "updated_at": "2027-01-01T12:36:43Z"
+ "updated_at": "2027-01-01T20:26:32Z"
 }
