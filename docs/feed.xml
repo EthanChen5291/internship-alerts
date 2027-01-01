@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2026-12-31T22:51:33Z</updated>
+  <updated>2027-01-01T03:45:37Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
   <entry>
     <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:9001225002</id>
@@ -744,14 +744,6 @@
     <summary>Not stated · Data &amp; ML/AI · Charlotte, NC, United States · Python, SQL, LLMs, Azure, Git · sponsorship: citizens-only</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:spscommerce:/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621</id>
-    <title>SPS Commerce: Software Engineer Intern</title>
-    <link href="https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621"/>
-    <updated>2026-12-21T22:58:46Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · US MN Minneapolis Office · Python, Java, JavaScript, React, AWS · status: closed</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:planetlabs:8458485</id>
     <title>Planet: Intern, Geometric Software Engineer</title>
     <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8458485"/>
@@ -806,5 +798,13 @@
     <updated>2026-12-17T19:17:06Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · Atlanta, GA, United States · $20/hr · Python, Java, C++</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:rippling:greenlancer:2881d279-dd39-48d8-a046-e970829c6bdc</id>
+    <title>GreenLancer: Software Engineer Intern - Summer 2027 Internship</title>
+    <link href="https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"/>
+    <updated>2026-12-17T19:17:06Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Detroit, MI</summary>
   </entry>
 </feed>
