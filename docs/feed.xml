@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://ethanchen5291.github.io/internship-alerts/feed.xml" rel="self"/>
   <link href="https://github.com/EthanChen5291/internship-alerts"/>
-  <updated>2027-01-02T08:24:47Z</updated>
+  <updated>2027-01-02T15:46:09Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/EthanChen5291/internship-alerts</uri></author>
   <entry>
     <id>urn:intern-engine:oracle:ebfr.fa.us2.oraclecloud.com:11988</id>
@@ -576,14 +576,6 @@
     <summary>Summer 2027 · Software · Boston, MA · sponsorship: no-sponsorship · H-1B track record: ~171 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:lever:exowatt:dd76f84c-43c2-457b-b0ed-71ca14481d3e</id>
-    <title>Exowatt: Physical Systems &amp; AI Spring Intern (Austin)</title>
-    <link href="https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e"/>
-    <updated>2026-12-19T14:34:32Z</updated>
-    <category term="Spring 2027"/>
-    <summary>Spring 2027 · Data &amp; ML/AI · Austin, TX · Git · status: closed</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:ambiqmicroinc:4469944009</id>
     <title>Ambiq: MCU Software Security Summer Intern 🛂</title>
     <link href="https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009"/>
@@ -806,5 +798,13 @@
     <updated>2026-12-17T19:17:06Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Detroit, MI</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:monolithicpower:/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190</id>
+    <title>Monolithic Power Systems: iOS / iPadOS Engineering Intern</title>
+    <link href="https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190"/>
+    <updated>2026-12-17T19:17:06Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · San Jose - California · Swift, LLMs, Git · H-1B track record: ~20 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
