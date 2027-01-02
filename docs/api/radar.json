@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-02T01:33:52Z",
- "data_as_of": "2027-01-02T01:33:52Z",
- "rendered_at": "2027-01-02T01:33:52Z",
+ "generated_at": "2027-01-02T08:24:47Z",
+ "data_as_of": "2027-01-02T08:24:47Z",
+ "rendered_at": "2027-01-02T08:24:47Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/EthanChen5291/internship-alerts",
  "companies": [
@@ -3343,25 +3343,6 @@
    "status": "open",
    "url": "https://jobs.lever.co/field-ai/ef35c537-b864-479f-9dbe-b30429ac7704",
    "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-13"
-   }
-  },
-  {
-   "company": "Netflix",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-13",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-13",
-   "days_until": -81,
-   "status": "open",
-   "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
-   "note": "opens early fall for next summer",
    "provenance": {
     "type": "engine-observed",
     "cycle": "Summer 2027",
@@ -10179,6 +10160,25 @@
    "status": "dropped",
    "url": "",
    "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-13"
+   }
+  },
+  {
+   "company": "Netflix",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-13",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-13",
+   "days_until": -81,
+   "status": "dropped",
+   "url": "",
+   "note": "opens early fall for next summer",
    "provenance": {
     "type": "engine-observed",
     "cycle": "Summer 2027",
